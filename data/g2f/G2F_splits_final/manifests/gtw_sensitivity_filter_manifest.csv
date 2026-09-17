@@ -1,0 +1,7 @@
+sensitivity_id,trait,trait_slug,target_column,target_unit,filter_expression,lower_bound,lower_inclusive,upper_bound,upper_inclusive,exclude_zero,historical_input_rows,historical_retained_rows,historical_excluded_rows,external2022_input_rows,external2022_retained_rows,external2022_excluded_rows,formal_main_analysis,auto_submit,selection_basis,notes
+gtw_exclude_zero_only,GTW,grain_test_weight,"Twt
+(kg/m3)",kg/m3,target != 0,,,false,,true,70693,70665,28,5994,5994,0,false,false,Diagnostic threshold from the quality audit; no authoritative cleaning rule was found,Optional sensitivity only; the formal main analysis retains all original values
+gtw_keep_400_to_1000,GTW,grain_test_weight,"Twt
+(kg/m3)",kg/m3,400 <= target <= 1000,400,true,1000,true,false,70693,69353,1340,5994,5990,4,false,false,Diagnostic threshold from the quality audit; no authoritative cleaning rule was found,Optional sensitivity only; fixed bounds must be applied independently after each split and never selected using validation/test performance
+gtw_keep_400_to_1500,GTW,grain_test_weight,"Twt
+(kg/m3)",kg/m3,400 <= target <= 1500,400,true,1500,true,false,70693,69430,1263,5994,5990,4,false,false,Diagnostic threshold from the quality audit; no authoritative cleaning rule was found,Optional sensitivity only; fixed bounds must be applied independently after each split and never selected using validation/test performance

@@ -1,0 +1,1777 @@
+{
+  "HGR_template_trait": "height",
+  "available_tasks": 116,
+  "definition": "Metadata regenerated from current summaries only; CSV membership unchanged",
+  "excluded_environment": "FPWW024",
+  "public_scenario_names": {
+    "M2": "EnvGen",
+    "M3": "G&EGen"
+  },
+  "seed": 3407,
+  "supported_scenarios": [
+    "M2",
+    "M3"
+  ],
+  "task_count": 120,
+  "tasks": [
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 274,
+        "train": 665,
+        "validation": 73
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW012",
+      "task_id": "height_m2_FPWW012",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 276,
+        "train": 672,
+        "validation": 70
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW018",
+      "task_id": "height_m2_FPWW018",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 272,
+        "train": 667,
+        "validation": 75
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW022",
+      "task_id": "height_m2_FPWW022",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 39,
+        "train": 905,
+        "validation": 98
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW028",
+      "task_id": "height_m2_FPWW028",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 36,
+        "train": 903,
+        "validation": 102
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW032",
+      "task_id": "height_m2_FPWW032",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 44,
+        "train": 896,
+        "validation": 99
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW033",
+      "task_id": "height_m2_FPWW033",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 102,
+        "train": 447,
+        "validation": 49
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "height_m3_FPWW012_fold_00",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 102,
+        "train": 446,
+        "validation": 48
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "height_m3_FPWW012_fold_01",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 103,
+        "train": 438,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "height_m3_FPWW012_fold_02",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 101,
+        "train": 434,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "height_m3_FPWW018_fold_00",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 101,
+        "train": 450,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "height_m3_FPWW018_fold_01",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 101,
+        "train": 458,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "height_m3_FPWW018_fold_02",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 101,
+        "train": 442,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "height_m3_FPWW022_fold_00",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 101,
+        "train": 448,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "height_m3_FPWW022_fold_01",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 101,
+        "train": 449,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "height_m3_FPWW022_fold_02",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 14,
+        "train": 860,
+        "validation": 89
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW028",
+      "task_id": "height_m3_FPWW028_fold_00",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 14,
+        "train": 848,
+        "validation": 97
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW028",
+      "task_id": "height_m3_FPWW028_fold_01",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 14,
+        "train": 849,
+        "validation": 94
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW028",
+      "task_id": "height_m3_FPWW028_fold_02",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 13,
+        "train": 853,
+        "validation": 95
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW032",
+      "task_id": "height_m3_FPWW032_fold_00",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 14,
+        "train": 849,
+        "validation": 94
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW032",
+      "task_id": "height_m3_FPWW032_fold_01",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 13,
+        "train": 855,
+        "validation": 95
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW032",
+      "task_id": "height_m3_FPWW032_fold_02",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 17,
+        "train": 830,
+        "validation": 93
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW033",
+      "task_id": "height_m3_FPWW033_fold_00",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 16,
+        "train": 837,
+        "validation": 91
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW033",
+      "task_id": "height_m3_FPWW033_fold_01",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 17,
+        "train": 831,
+        "validation": 91
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW033",
+      "task_id": "height_m3_FPWW033_fold_02",
+      "trait": "height"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 274,
+        "train": 665,
+        "validation": 73
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW012",
+      "task_id": "height_max_growth_rate_m2_FPWW012",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 276,
+        "train": 672,
+        "validation": 70
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW018",
+      "task_id": "height_max_growth_rate_m2_FPWW018",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 272,
+        "train": 667,
+        "validation": 75
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW022",
+      "task_id": "height_max_growth_rate_m2_FPWW022",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 39,
+        "train": 905,
+        "validation": 98
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW028",
+      "task_id": "height_max_growth_rate_m2_FPWW028",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 36,
+        "train": 903,
+        "validation": 102
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW032",
+      "task_id": "height_max_growth_rate_m2_FPWW032",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 44,
+        "train": 896,
+        "validation": 99
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW033",
+      "task_id": "height_max_growth_rate_m2_FPWW033",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 102,
+        "train": 447,
+        "validation": 49
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "height_max_growth_rate_m3_FPWW012_fold_00",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 102,
+        "train": 446,
+        "validation": 48
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "height_max_growth_rate_m3_FPWW012_fold_01",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 103,
+        "train": 438,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "height_max_growth_rate_m3_FPWW012_fold_02",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 101,
+        "train": 434,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "height_max_growth_rate_m3_FPWW018_fold_00",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 101,
+        "train": 450,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "height_max_growth_rate_m3_FPWW018_fold_01",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 101,
+        "train": 458,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "height_max_growth_rate_m3_FPWW018_fold_02",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 101,
+        "train": 442,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "height_max_growth_rate_m3_FPWW022_fold_00",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 101,
+        "train": 448,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "height_max_growth_rate_m3_FPWW022_fold_01",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 101,
+        "train": 449,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "height_max_growth_rate_m3_FPWW022_fold_02",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 14,
+        "train": 860,
+        "validation": 89
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW028",
+      "task_id": "height_max_growth_rate_m3_FPWW028_fold_00",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 14,
+        "train": 848,
+        "validation": 97
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW028",
+      "task_id": "height_max_growth_rate_m3_FPWW028_fold_01",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 14,
+        "train": 849,
+        "validation": 94
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW028",
+      "task_id": "height_max_growth_rate_m3_FPWW028_fold_02",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 13,
+        "train": 853,
+        "validation": 95
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW032",
+      "task_id": "height_max_growth_rate_m3_FPWW032_fold_00",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 14,
+        "train": 849,
+        "validation": 94
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW032",
+      "task_id": "height_max_growth_rate_m3_FPWW032_fold_01",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 13,
+        "train": 855,
+        "validation": 95
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW032",
+      "task_id": "height_max_growth_rate_m3_FPWW032_fold_02",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 17,
+        "train": 830,
+        "validation": 93
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW033",
+      "task_id": "height_max_growth_rate_m3_FPWW033_fold_00",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 16,
+        "train": 837,
+        "validation": 91
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW033",
+      "task_id": "height_max_growth_rate_m3_FPWW033_fold_01",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 17,
+        "train": 831,
+        "validation": 91
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW033",
+      "task_id": "height_max_growth_rate_m3_FPWW033_fold_02",
+      "trait": "height_max_growth_rate"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 273,
+        "train": 391,
+        "validation": 44
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "protein_m2_FPWW012",
+      "trait": "protein"
+    },
+    {
+      "available": false,
+      "partition_counts": {
+        "test": 0,
+        "train": 667,
+        "validation": 75
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "unavailable_below_12_test_records",
+      "target_environment": "FPWW018",
+      "task_id": "protein_m2_FPWW018",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 272,
+        "train": 395,
+        "validation": 44
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "protein_m2_FPWW022",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 36,
+        "train": 630,
+        "validation": 70
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW028",
+      "task_id": "protein_m2_FPWW028",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 35,
+        "train": 634,
+        "validation": 68
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW032",
+      "task_id": "protein_m2_FPWW032",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 45,
+        "train": 622,
+        "validation": 70
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW033",
+      "task_id": "protein_m2_FPWW033",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 102,
+        "train": 262,
+        "validation": 30
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "protein_m3_FPWW012_fold_00",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 102,
+        "train": 261,
+        "validation": 29
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "protein_m3_FPWW012_fold_01",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 103,
+        "train": 261,
+        "validation": 29
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "protein_m3_FPWW012_fold_02",
+      "trait": "protein"
+    },
+    {
+      "available": false,
+      "fold": 0,
+      "partition_counts": {
+        "test": 0,
+        "train": 667,
+        "validation": 75
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unavailable_below_12_test_records",
+      "target_environment": "FPWW018",
+      "task_id": "protein_m3_FPWW018_fold_00",
+      "trait": "protein"
+    },
+    {
+      "available": false,
+      "fold": 1,
+      "partition_counts": {
+        "test": 0,
+        "train": 668,
+        "validation": 74
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unavailable_below_12_test_records",
+      "target_environment": "FPWW018",
+      "task_id": "protein_m3_FPWW018_fold_01",
+      "trait": "protein"
+    },
+    {
+      "available": false,
+      "fold": 2,
+      "partition_counts": {
+        "test": 0,
+        "train": 667,
+        "validation": 75
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unavailable_below_12_test_records",
+      "target_environment": "FPWW018",
+      "task_id": "protein_m3_FPWW018_fold_02",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 101,
+        "train": 271,
+        "validation": 31
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "protein_m3_FPWW022_fold_00",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 101,
+        "train": 268,
+        "validation": 30
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "protein_m3_FPWW022_fold_01",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 101,
+        "train": 258,
+        "validation": 28
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "protein_m3_FPWW022_fold_02",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 14,
+        "train": 587,
+        "validation": 67
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW028",
+      "task_id": "protein_m3_FPWW028_fold_00",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 14,
+        "train": 592,
+        "validation": 68
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW028",
+      "task_id": "protein_m3_FPWW028_fold_01",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 14,
+        "train": 590,
+        "validation": 66
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW028",
+      "task_id": "protein_m3_FPWW028_fold_02",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 13,
+        "train": 590,
+        "validation": 65
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW032",
+      "task_id": "protein_m3_FPWW032_fold_00",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 13,
+        "train": 594,
+        "validation": 64
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW032",
+      "task_id": "protein_m3_FPWW032_fold_01",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 14,
+        "train": 591,
+        "validation": 66
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW032",
+      "task_id": "protein_m3_FPWW032_fold_02",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 17,
+        "train": 574,
+        "validation": 64
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW033",
+      "task_id": "protein_m3_FPWW033_fold_00",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 16,
+        "train": 573,
+        "validation": 66
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW033",
+      "task_id": "protein_m3_FPWW033_fold_01",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 17,
+        "train": 571,
+        "validation": 64
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW033",
+      "task_id": "protein_m3_FPWW033_fold_02",
+      "trait": "protein"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 273,
+        "train": 663,
+        "validation": 75
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "spike_count_final_m2_FPWW012",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 272,
+        "train": 667,
+        "validation": 75
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "spike_count_final_m2_FPWW018",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 272,
+        "train": 667,
+        "validation": 75
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "spike_count_final_m2_FPWW022",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 39,
+        "train": 899,
+        "validation": 104
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW028",
+      "task_id": "spike_count_final_m2_FPWW028",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 37,
+        "train": 905,
+        "validation": 100
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW032",
+      "task_id": "spike_count_final_m2_FPWW032",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 44,
+        "train": 894,
+        "validation": 101
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW033",
+      "task_id": "spike_count_final_m2_FPWW033",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 103,
+        "train": 442,
+        "validation": 44
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "spike_count_final_m3_FPWW012_fold_00",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 102,
+        "train": 443,
+        "validation": 49
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "spike_count_final_m3_FPWW012_fold_01",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 102,
+        "train": 449,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "spike_count_final_m3_FPWW012_fold_02",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 101,
+        "train": 446,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "spike_count_final_m3_FPWW018_fold_00",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 101,
+        "train": 442,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "spike_count_final_m3_FPWW018_fold_01",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 101,
+        "train": 453,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "spike_count_final_m3_FPWW018_fold_02",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 101,
+        "train": 457,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "spike_count_final_m3_FPWW022_fold_00",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 101,
+        "train": 436,
+        "validation": 47
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "spike_count_final_m3_FPWW022_fold_01",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 101,
+        "train": 450,
+        "validation": 52
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "spike_count_final_m3_FPWW022_fold_02",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 14,
+        "train": 856,
+        "validation": 95
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW028",
+      "task_id": "spike_count_final_m3_FPWW028_fold_00",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 14,
+        "train": 848,
+        "validation": 96
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW028",
+      "task_id": "spike_count_final_m3_FPWW028_fold_01",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 14,
+        "train": 845,
+        "validation": 97
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW028",
+      "task_id": "spike_count_final_m3_FPWW028_fold_02",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 13,
+        "train": 860,
+        "validation": 92
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW032",
+      "task_id": "spike_count_final_m3_FPWW032_fold_00",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 13,
+        "train": 852,
+        "validation": 95
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW032",
+      "task_id": "spike_count_final_m3_FPWW032_fold_01",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 14,
+        "train": 848,
+        "validation": 94
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW032",
+      "task_id": "spike_count_final_m3_FPWW032_fold_02",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 16,
+        "train": 831,
+        "validation": 93
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW033",
+      "task_id": "spike_count_final_m3_FPWW033_fold_00",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 17,
+        "train": 827,
+        "validation": 93
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW033",
+      "task_id": "spike_count_final_m3_FPWW033_fold_01",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 17,
+        "train": 838,
+        "validation": 91
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "unstable_small_n",
+      "target_environment": "FPWW033",
+      "task_id": "spike_count_final_m3_FPWW033_fold_02",
+      "trait": "spike_count_final"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 273,
+        "train": 663,
+        "validation": 75
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW012",
+      "task_id": "yield_m2_FPWW012",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 273,
+        "train": 668,
+        "validation": 74
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW018",
+      "task_id": "yield_m2_FPWW018",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 273,
+        "train": 668,
+        "validation": 74
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW022",
+      "task_id": "yield_m2_FPWW022",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 39,
+        "train": 900,
+        "validation": 103
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW028",
+      "task_id": "yield_m2_FPWW028",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 36,
+        "train": 905,
+        "validation": 100
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW032",
+      "task_id": "yield_m2_FPWW032",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "partition_counts": {
+        "test": 43,
+        "train": 896,
+        "validation": 99
+      },
+      "scenario": "M2",
+      "seed": 3407,
+      "target_environment": "FPWW033",
+      "task_id": "yield_m2_FPWW033",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 103,
+        "train": 438,
+        "validation": 50
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "yield_m3_FPWW012_fold_00",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 102,
+        "train": 447,
+        "validation": 49
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "yield_m3_FPWW012_fold_01",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 102,
+        "train": 448,
+        "validation": 46
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW012",
+      "task_id": "yield_m3_FPWW012_fold_02",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 101,
+        "train": 446,
+        "validation": 49
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "yield_m3_FPWW018_fold_00",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 101,
+        "train": 457,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "yield_m3_FPWW018_fold_01",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 101,
+        "train": 446,
+        "validation": 43
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW018",
+      "task_id": "yield_m3_FPWW018_fold_02",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 101,
+        "train": 449,
+        "validation": 51
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "yield_m3_FPWW022_fold_00",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 101,
+        "train": 449,
+        "validation": 49
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "yield_m3_FPWW022_fold_01",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 101,
+        "train": 446,
+        "validation": 48
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "standard",
+      "target_environment": "FPWW022",
+      "task_id": "yield_m3_FPWW022_fold_02",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 14,
+        "train": 849,
+        "validation": 96
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW028",
+      "task_id": "yield_m3_FPWW028_fold_00",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 14,
+        "train": 848,
+        "validation": 94
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW028",
+      "task_id": "yield_m3_FPWW028_fold_01",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 14,
+        "train": 853,
+        "validation": 97
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW028",
+      "task_id": "yield_m3_FPWW028_fold_02",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 14,
+        "train": 851,
+        "validation": 94
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW032",
+      "task_id": "yield_m3_FPWW032_fold_00",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 13,
+        "train": 854,
+        "validation": 95
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW032",
+      "task_id": "yield_m3_FPWW032_fold_01",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 13,
+        "train": 853,
+        "validation": 94
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW032",
+      "task_id": "yield_m3_FPWW032_fold_02",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 0,
+      "partition_counts": {
+        "test": 17,
+        "train": 831,
+        "validation": 95
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW033",
+      "task_id": "yield_m3_FPWW033_fold_00",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 1,
+      "partition_counts": {
+        "test": 16,
+        "train": 834,
+        "validation": 93
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW033",
+      "task_id": "yield_m3_FPWW033_fold_01",
+      "trait": "yield"
+    },
+    {
+      "available": true,
+      "fold": 2,
+      "partition_counts": {
+        "test": 17,
+        "train": 829,
+        "validation": 91
+      },
+      "scenario": "M3",
+      "seed": 3407,
+      "status": "low_sample_12_to_19",
+      "target_environment": "FPWW033",
+      "task_id": "yield_m3_FPWW033_fold_02",
+      "trait": "yield"
+    }
+  ],
+  "trait_order": [
+    "yield",
+    "height",
+    "protein",
+    "spike_count_final",
+    "height_max_growth_rate"
+  ]
+}

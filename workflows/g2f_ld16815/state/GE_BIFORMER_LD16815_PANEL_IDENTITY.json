@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "panel_name": "ld16815",
+  "selected_snps": 16815,
+  "source_snps": 427478,
+  "seed": 3407,
+  "method": {
+    "ld_population": "train hybrids only",
+    "maf_filter": null,
+    "missing_rate_filter": null,
+    "ld_window_variants": 1000,
+    "ld_step_variants": 50,
+    "selected_r2_threshold": 0.5,
+    "ld_candidate_count_raw": 55285,
+    "ld_candidate_count": 55285,
+    "exact_selection": "chromosome-proportional deterministic spatial thinning",
+    "r2_grid_counts": {
+      "0.05": 4386,
+      "0.1": 8516,
+      "0.2": 16580,
+      "0.5": 55285
+    },
+    "chromosome_quotas": {
+      "1": 2672,
+      "2": 2041,
+      "3": 1788,
+      "4": 1825,
+      "5": 2003,
+      "6": 1296,
+      "7": 1386,
+      "8": 1485,
+      "9": 1326,
+      "10": 993
+    }
+  },
+  "panel_csv_sha256": "65cde8f9b2d39932ddb5f3f3f3e943aebc2a020f0d0aa588cf4ec682bc3ff00a",
+  "selected_indices_sha256": "08196c1b769890dedb1cff0260dad592d0c3ff87037da325273e339172c52680",
+  "source_meta_sha256": "a0414f43f26bfa6e9770780ade63b29ca522a7811cbb2a78cc62e95319896bfe",
+  "train_memmap_sha256": "0e8777fba18bf2016b7bfa794f322990c76aaceb4402e9d8780b97ed7520c304",
+  "test_memmap_sha256": "a4fc99c83f85384b8f5f2d0a6ae999e540e1d16e558e691152273aead7462bb3",
+  "all_selected_values_finite_after_median_imputation": true,
+  "chromosome_counts": {
+    "1": 2672,
+    "10": 993,
+    "2": 2041,
+    "3": 1788,
+    "4": 1825,
+    "5": 2003,
+    "6": 1296,
+    "7": 1386,
+    "8": 1485,
+    "9": 1326
+  }
+}

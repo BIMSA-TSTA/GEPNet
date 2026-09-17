@@ -1,0 +1,4 @@
+analysis=fip_hgr_all_snp_factor_hssi_sensitivity
+revision=2026-08-31-fip-all-snp-factor-hssi-sensitivity-v15
+artifact=fig5_interpretability_fip_allsnp_hssi_sensitivity_v15.zip
+role=exploratory sensitivity analysis; locked primary top-100 analysis unchanged

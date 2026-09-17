@@ -1,0 +1,34 @@
+{
+  "trait": "GTW",
+  "trait_slug": "grain_test_weight",
+  "scenario": "M2",
+  "task_id": "grain_test_weight__m2__cluster_06",
+  "cluster_id": "cluster_06",
+  "seed": 3407,
+  "train_n": 57541,
+  "validation_n": 10153,
+  "test_n": 2999,
+  "train_hybrid_n": 3761,
+  "validation_hybrid_n": 2987,
+  "test_hybrid_n": 783,
+  "train_environment_n": 104,
+  "validation_environment_n": 104,
+  "test_environment_n": 5,
+  "test_environment_list": [
+    "MIH1_2018",
+    "MIH1_2020",
+    "WIH1_2020",
+    "WIH3_2020",
+    "WIH3_2021"
+  ],
+  "missing_target_excluded_n": 0,
+  "unmatched_identity_n": 0,
+  "leakage_check": {
+    "train_test_environment_overlap": 0,
+    "validation_test_environment_overlap": 0,
+    "historical_test_hybrid_overlap": null,
+    "passed": true
+  },
+  "source_yield_split": "yield_slim:m2_splits/splits/cluster_06/scenario_split.csv",
+  "source_yield_split_sha256": "6a7face466726763c41e28b55d1b3262cb839198384980e34053ac6431e99fa4"
+}

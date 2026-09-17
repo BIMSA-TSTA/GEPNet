@@ -1,0 +1,6 @@
+fig5_interpretability_seed3407_revised
+revision=2026-09-01-fip-top1-stable99-p001-hssi-v20
+artifact=fig5_interpretability_seed3407_revised_fip_stable99_hssi_v20.zip
+thresholds=High exact top1%; Stable bootstrap top1% frequency>=0.99; global-label p<0.01
+figure=panel D displays final candidates only; failed cells are not plotted
+reused=v19 top1 bootstrap frequency and R=100 global-label p-values

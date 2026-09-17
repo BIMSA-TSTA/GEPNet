@@ -1,0 +1,60 @@
+{
+  "task_id": "protein_m2_FPWW033",
+  "trait": "protein",
+  "scenario": "M2",
+  "target_environment": "FPWW033",
+  "seed": 3407,
+  "definition": "seen genotypes in one unseen environment",
+  "train": {
+    "records": 622,
+    "materials": 277,
+    "environments": 4,
+    "records_by_environment": {
+      "FPWW012": 276,
+      "FPWW022": 272,
+      "FPWW028": 38,
+      "FPWW032": 36
+    }
+  },
+  "validation": {
+    "records": 70,
+    "materials": 31,
+    "environments": 4,
+    "records_by_environment": {
+      "FPWW012": 31,
+      "FPWW022": 31,
+      "FPWW028": 4,
+      "FPWW032": 4
+    }
+  },
+  "test": {
+    "records": 45,
+    "materials": 45,
+    "environments": 1,
+    "records_by_environment": {
+      "FPWW033": 45
+    }
+  },
+  "excluded_unseen_genotypes": {
+    "records": 5,
+    "materials": 5,
+    "environments": 1,
+    "records_by_environment": {
+      "FPWW033": 5
+    }
+  },
+  "exclusion_reasons": {
+    "held_out_for_grouped_validation": 5
+  },
+  "old_split_used": false,
+  "available": true,
+  "stability_flag": "standard",
+  "status": "standard",
+  "file_sha256": {
+    "train": "9ba0c06ab972c886cb8d4a05cec1c89867493c8f849c3052d27dd0123362d240",
+    "validation": "25bbd34611b66900fd920471b3a352cb63cb4083837b19e42d1bf4bea6379aa8",
+    "test": "29d15dd202899c1659b1e0c60d42bbe3350fc129eafd49da5130784458c082a9",
+    "excluded_unseen_genotypes": "792a0486dc65c699f4c7504af7f61071e080c71fac9be54c08807eebb4b430d2"
+  },
+  "deterministic_content_hash": "fb623fcc5caba7761026c2999e9052cee7375c6670e8ca336341bb09973fe270"
+}

@@ -1,0 +1,9 @@
+{
+  "built_from": {
+    "overall_g2f_scaffold": "v16_overall_fip_g2f_m2_m3_seed3407.zip",
+    "V21": "v21_fip_v15ca_envhead_fixeddh_5traits_m2_m3_seed3407.zip",
+    "GQ_no_residual": "v18_fip_directca_envhead_5traits_m2_m3_seed3407.zip",
+    "EQ_no_residual": "v25_fip_envmlp_ca_concat_finalhead_4way_5traits_m2_m3_seed3407.zip / EQ_GKV_ENVMLP_FUSION"
+  },
+  "scope": "G2F Overall M2/M3 only; no Temporal/Spatial/Spatiotemporal task family"
+}

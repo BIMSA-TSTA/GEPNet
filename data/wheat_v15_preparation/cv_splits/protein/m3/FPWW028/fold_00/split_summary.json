@@ -1,0 +1,49 @@
+{
+  "task_id": "protein_m3_FPWW028_fold_00",
+  "trait": "protein",
+  "scenario": "M3",
+  "target_environment": "FPWW028",
+  "fold": 0,
+  "seed": 3407,
+  "definition": "unseen genotype group in one unseen environment",
+  "train": {
+    "records": 587,
+    "materials": 264,
+    "environments": 4,
+    "records_by_environment": {
+      "FPWW012": 263,
+      "FPWW022": 259,
+      "FPWW032": 29,
+      "FPWW033": 36
+    }
+  },
+  "validation": {
+    "records": 67,
+    "materials": 30,
+    "environments": 4,
+    "records_by_environment": {
+      "FPWW012": 30,
+      "FPWW022": 30,
+      "FPWW032": 3,
+      "FPWW033": 4
+    }
+  },
+  "test": {
+    "records": 14,
+    "materials": 14,
+    "environments": 1,
+    "records_by_environment": {
+      "FPWW028": 14
+    }
+  },
+  "old_split_used": false,
+  "available": true,
+  "stability_flag": "unstable_small_n",
+  "status": "unstable_small_n",
+  "file_sha256": {
+    "train": "26d0495aebc6fa571c9564397f19503d3530b089aefe88afef57dd0e6c17d98c",
+    "validation": "00f7df2944b04e5dff6b674c5d0b4f8ac54a775f75492bd9d6e8a0bda35149a5",
+    "test": "17cf166612b158e5e201bf85e9c70e2b0e90c85689d4b02601823dde249c29bd"
+  },
+  "deterministic_content_hash": "06f76aa46c1066249fb07c684347e4166b73068a251328de9bad161dddc5a8bb"
+}

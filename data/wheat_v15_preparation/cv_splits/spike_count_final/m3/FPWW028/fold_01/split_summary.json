@@ -1,0 +1,51 @@
+{
+  "task_id": "spike_count_final_m3_FPWW028_fold_01",
+  "trait": "spike_count_final",
+  "scenario": "M3",
+  "target_environment": "FPWW028",
+  "fold": 1,
+  "seed": 3407,
+  "definition": "unseen genotype group in one unseen environment",
+  "train": {
+    "records": 848,
+    "materials": 264,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 264,
+      "FPWW018": 260,
+      "FPWW022": 260,
+      "FPWW032": 28,
+      "FPWW033": 36
+    }
+  },
+  "validation": {
+    "records": 96,
+    "materials": 30,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 29,
+      "FPWW018": 29,
+      "FPWW022": 29,
+      "FPWW032": 4,
+      "FPWW033": 5
+    }
+  },
+  "test": {
+    "records": 14,
+    "materials": 14,
+    "environments": 1,
+    "records_by_environment": {
+      "FPWW028": 14
+    }
+  },
+  "old_split_used": false,
+  "available": true,
+  "stability_flag": "unstable_small_n",
+  "status": "unstable_small_n",
+  "file_sha256": {
+    "train": "0de6a7f0d9891b79ede2ee1c2edf6467265a205342db5bd0387a8a54c78c50f2",
+    "validation": "98be727e150d91c144f3d9f459c98a9a1b1bedb581d4fd0e16da99c0ca2fa2f5",
+    "test": "bbc8dc2cb7db4626259a31172bde4d7b0a7d73e9e07cd3afa14be157b26b57af"
+  },
+  "deterministic_content_hash": "88cfbb9f1ac29c758ceffe0b08d9b484a47f9561f31b0ccbdac1da2cb3834142"
+}

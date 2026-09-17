@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "species": "Zea mays",
+  "assembly": "B73 RefGen_v4",
+  "assembly_accession": "GCF_000005005.2",
+  "annotation_release": "NCBI Zea mays Annotation Release 102",
+  "source_gff": "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/005/005/GCF_000005005.2_B73_RefGen_v4/GCF_000005005.2_B73_RefGen_v4_genomic.gff.gz",
+  "download_date": "2026-09-11",
+  "mapping_rule": "gene overlap first; otherwise nearest protein-coding gene on the same chromosome; distance_bp is zero for overlap and edge-to-SNP distance otherwise",
+  "warning": "Nearest-gene assignment is positional candidate annotation, not functional proof and not an LD-based assignment."
+}

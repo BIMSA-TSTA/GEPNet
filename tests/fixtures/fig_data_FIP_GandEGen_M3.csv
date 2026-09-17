@@ -1,0 +1,6 @@
+model,trait,pcc_mean
+Ours,yield,0.61
+Ours,height,0.63
+Ours,protein,0.54
+Ours,spike_count_final,0.57
+Ours,height_max_growth_rate,0.59

@@ -1,0 +1,15 @@
+data/
+results/
+logs/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.DS_Store
+*.pt
+*.pth
+*.npy
+*.npz
+*.memmap
+*.out
+*.err

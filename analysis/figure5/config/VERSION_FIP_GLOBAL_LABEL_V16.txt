@@ -1,0 +1,8 @@
+fig5_interpretability_seed3407_revised
+revision=2026-08-31-fip-global-label-hssi-v16
+artifact=fig5_interpretability_seed3407_revised_fip_global_label_hssi_v16.zip
+null=global phenotype permutation across all 1,048 FIP HGR records
+prediction_scenario=fixed-epoch full-data explanatory refit; M2/M3 not used
+source_scope=v15 all-SNP top5% AND material-bootstrap stability>=0.95
+permutation=100 cellwise replicates; p<0.05; no maxT; no FWER claim
+gpu=one GPU per task; maximum four concurrent; nodes 04/05 excluded

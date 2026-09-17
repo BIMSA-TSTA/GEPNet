@@ -1,0 +1,6 @@
+{
+  "description": "Methods-locked one-dimensional grid for Eq. 12. Each lambda maps to pcc_loss_weight=2*lambda and mse_loss_weight=2*(1-lambda). Selection uses validation MacroPCC; the test set is never evaluated during search.",
+  "parameters": {
+    "loss_lambda": [0.5, 0.6, 0.7, 0.75, 0.8, 0.9]
+  }
+}

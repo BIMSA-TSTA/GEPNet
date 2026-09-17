@@ -1,0 +1,29 @@
+{
+  "release": "GEPNet-v1.2.0",
+  "status": "PASS_WITH_EXTERNAL_RUNTIME_BOUNDARY",
+  "checks": {
+    "python_compileall": "PASS",
+    "source_layout_package_tests": "PASS_4_OF_4",
+    "wheel_build_and_clean_install": "PASS",
+    "installed_cli_entry_points": "PASS",
+    "fip_loss_candidates": "PASS_6_PAIRED_CANDIDATES",
+    "fip_frozen_split_audit": "PASS_120_TASKS_3593_CHECKS",
+    "g2f_full427478_static_contract": "PASS",
+    "g2f_ld16815_manifest": "PASS_55_TASKS",
+    "g2f_ld16815_static_contract": "PASS",
+    "g2f_prior_panel_order_guard": "PASS",
+    "g2f_figure5_python_compile": "PASS"
+  },
+  "scientific_source_audit": {
+    "g2f_full427478_scientific_files_byte_identical": 8,
+    "g2f_full427478_wrapper_changes": "explicit resource paths, V21-only selection, canonical metadata and packaging only",
+    "comparison_scripts_included": false,
+    "v18_or_v25_files_included": false
+  },
+  "not_run": {
+    "full_fip_gpu_training": "external model-ready data and CUDA required",
+    "full_g2f_427478_gpu_training": "external 427,478-SNP model-ready data, train-only prior arrays and CUDA required",
+    "full_g2f_ld16815_gpu_training": "external model-ready data and CUDA required",
+    "g2f_figure5_attribution_unit_test": "PyTorch is not installed in the packaging environment"
+  }
+}

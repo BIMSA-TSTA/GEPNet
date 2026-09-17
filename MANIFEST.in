@@ -1,0 +1,14 @@
+include README.md
+include RELEASE_SCOPE.md
+include MISSING_EXTERNAL_INPUTS.md
+include PACKAGING_CHANGE_AUDIT.md
+include requirements.txt
+recursive-include config *.json *.csv
+recursive-include data *.json *.csv
+recursive-include docs *.md
+recursive-include workflows *.py *.R *.sh *.slurm *.csv *.json *.txt *.md
+recursive-include analysis *.py *.R *.md *.sh *.slurm *.csv *.json *.txt
+recursive-include preprocessing_reference *.py
+recursive-include provenance *.json *.txt *.md
+recursive-include slurm *.slurm
+recursive-include vendor *.py
