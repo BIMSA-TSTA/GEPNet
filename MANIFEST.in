@@ -1,4 +1,8 @@
 include README.md
+include LICENSE
+include CITATION.cff
+include CHANGELOG.md
+include RELEASE_NOTES_v1.2.0.md
 include RELEASE_SCOPE.md
 include MISSING_EXTERNAL_INPUTS.md
 include PACKAGING_CHANGE_AUDIT.md

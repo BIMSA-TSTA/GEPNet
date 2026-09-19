@@ -3,6 +3,8 @@
 Unified installable Python package and ordered reproducibility workflows for
 the FIP and G2F analyses.
 
+Repository: https://github.com/BIMSA-TSTA/GEPNet
+
 The main released paths are:
 
 - FIP training, held-out evaluation, Figure 4 and Figure 5;
@@ -105,5 +107,15 @@ Package conversion changes imports, resource discovery, entry points and
 workflow organization only. The supplied scientific equations, architecture,
 sampling rules, split membership and association calculations are retained.
 
-Before public release, add the license you are authorized to use and confirm
-redistribution rights for split files and bundled architecture sources.
+## Citation
+
+If you use this software, cite the associated article and the archived software
+release. Citation metadata are provided in `CITATION.cff`; the Zenodo DOI will
+be added after deposition.
+
+## License
+
+Copyright (c) 2026 BIMSA-TSTA. Released under the MIT License; see `LICENSE`.
+
+Redistribution rights for study data and bundled sources should be considered
+separately from the software license.

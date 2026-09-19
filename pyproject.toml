@@ -7,6 +7,7 @@ name = "gepnet-research"
 version = "1.2.0"
 description = "GEPNet implementation and reproducibility workflows for FIP and G2F"
 readme = "README.md"
+license = {file = "LICENSE"}
 requires-python = ">=3.10"
 dependencies = [
   "numpy>=1.24",
@@ -20,8 +21,14 @@ classifiers = [
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
   "Topic :: Scientific/Engineering :: Bio-Informatics",
 ]
+
+[project.urls]
+Homepage = "https://github.com/BIMSA-TSTA/GEPNet"
+Repository = "https://github.com/BIMSA-TSTA/GEPNet"
+Issues = "https://github.com/BIMSA-TSTA/GEPNet/issues"
 
 [project.scripts]
 gepnet-info = "gepnet.cli:main"

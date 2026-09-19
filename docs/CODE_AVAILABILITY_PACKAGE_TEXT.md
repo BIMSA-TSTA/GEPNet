@@ -1,7 +1,9 @@
 # Suggested Code and Data Availability wording
 
 > The GEPNet source code and reproducibility workflows are available as an
-> installable Python package at [GitHub URL], and the exact release used for
+> installable Python package at
+> [https://github.com/BIMSA-TSTA/GEPNet](https://github.com/BIMSA-TSTA/GEPNet),
+> and the exact release used for
 > this study is archived at [Zenodo DOI]. The release contains the FIP
 > preprocessing interfaces, fixed split indices, association-derived SNP and
 > SNP–environment weighting procedures, loss-weight search, model training and
@@ -15,4 +17,4 @@
 > requirements and fixed data-split files are included. Baseline-model and
 > external-model comparison workflows are not included.
 
-Replace `[GitHub URL]` and `[Zenodo DOI]` after deposition.
+Replace `[Zenodo DOI]` after deposition.
