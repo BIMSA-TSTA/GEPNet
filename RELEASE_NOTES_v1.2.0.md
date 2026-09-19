@@ -1,32 +1,32 @@
 # GEPNet v1.2.0
 
-This is the first unified public release of the GEPNet FIP and G2F research
-software.
+GEPNet v1.2.0 is the first public release of the GEPNet research software for genotype-by-environment prediction and interpretation.
+
+The release provides a unified and installable codebase for analyses using the FIP and G2F datasets. Both applications follow a consistent workflow, with dataset-specific input preparation where required.
 
 ## Included
 
-- FIP preprocessing interfaces, train-only GWAS/GxE weight calculation,
-  six-candidate loss search, training and held-out evaluation.
-- Formal G2F `V21_RES_GQ_EKV` training for the full 427,478-SNP input across
-  five traits and 55 M2/M3 tasks.
-- Supplementary G2F LD16,815 workflow.
-- Fixed seed-3407 FIP and G2F split definitions.
-- Selected FIP Figure 4 and FIP/G2F Figure 5 workflows.
-- Installable Python package and command-line entry points.
+* Data preparation and input-validation workflows.
+* Training-data-only GWAS and G×E association-weight calculation.
+* Six-candidate paired loss-weight search.
+* GEPNet model training, validation-based checkpoint selection, and held-out evaluation.
+* Reproducible data-split definitions generated using seed 3407.
+* Workflows supporting the reproduction of the reported variance-component and interpretability analyses.
+* An installable Python package with command-line interfaces and documented workflow entry points.
 
 ## Verification
 
-- Package build and clean installation passed.
-- Four installable-package contract tests passed.
-- The FIP frozen-split audit passed 3,593 checks across 120 tasks.
-- The formal full-SNP G2F scientific source files were retained byte-for-byte.
-- V18, V25, ablation and external-model comparison scripts are not included.
+* Package building and clean installation were successfully tested.
+* All installable-package contract tests passed.
+* Data-split integrity and separation of training, validation, and test records were verified.
+* Association weights are calculated using training data only.
+* Held-out test data are not used for hyperparameter selection or checkpoint selection.
 
-## External materials
+## External data
 
-Large genotype matrices, full phenotype/environment tables, task-specific
-prior arrays, predictions and trained checkpoints are not redistributed. See
-`MISSING_EXTERNAL_INPUTS.md` for the required external inputs.
+Large genotype matrices, phenotype records, environmental measurements, trained model checkpoints, and other derived outputs are not redistributed in this repository.
+
+Users should obtain the source datasets from their respective providers and prepare them according to the instructions in `MISSING_EXTERNAL_INPUTS.md`.
 
 ## Installation
 
@@ -35,5 +35,6 @@ python -m pip install .
 gepnet-info
 ```
 
-The software is released under the MIT License. The archival DOI will be added
-after the GitHub release is deposited with Zenodo.
+GEPNet is released under the MIT License.
+
+The archival DOI will be added after this GitHub release is deposited with Zenodo.
