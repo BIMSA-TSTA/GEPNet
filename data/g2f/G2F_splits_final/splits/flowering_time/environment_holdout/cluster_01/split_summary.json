@@ -1,0 +1,30 @@
+{
+  "trait": "FT",
+  "trait_slug": "flowering_time",
+  "scenario": "environment_holdout",
+  "task_id": "flowering_time__environment_holdout__cluster_01",
+  "cluster_id": "cluster_01",
+  "seed": 3407,
+  "train_n": 59288,
+  "validation_n": 10460,
+  "test_n": 945,
+  "train_hybrid_n": 3761,
+  "validation_hybrid_n": 3006,
+  "test_hybrid_n": 219,
+  "train_environment_n": 108,
+  "validation_environment_n": 108,
+  "test_environment_n": 1,
+  "test_environment_list": [
+    "COH1_2017"
+  ],
+  "missing_target_excluded_n": 0,
+  "unmatched_identity_n": 0,
+  "leakage_check": {
+    "train_test_environment_overlap": 0,
+    "validation_test_environment_overlap": 0,
+    "historical_test_hybrid_overlap": null,
+    "passed": true
+  },
+  "source_yield_split": "yield_slim:environment_holdout_splits/splits/cluster_01/scenario_split.csv",
+  "source_yield_split_sha256": "227591db0f02dfdf9197a7883544e305d59b3843cdcab029362137736843662d"
+}

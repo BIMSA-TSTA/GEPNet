@@ -15,6 +15,17 @@ REQUIRED_INPUTS = ['genotype_mapped_only/genotype_allele2_count.npz', 'genotype_
 OPTIONAL_INPUTS = ['genotype_mapped_only/material_id_index.csv', 'training_master_long.csv']
 
 
+def source_preparation_directory(source_root: Path) -> Path:
+    """Resolve the public layout or the historical server-side layout."""
+    public_layout = source_root / 'wheat_preparation'
+    historical_layout = source_root / ('wheat_' + 'v15' + '_preparation')
+    if public_layout.is_dir():
+        return public_layout
+    if historical_layout.is_dir():
+        return historical_layout
+    return public_layout
+
+
 def copy_identical_or_new(source: Path, destination: Path):
     if destination.exists():
         if common.sha256_file(source) != common.sha256_file(destination):
@@ -37,6 +48,7 @@ def main():
                         help='If the preferred job is absent, permit only byte-identical completed prior pairs, following the original resolver')
     args = parser.parse_args()
     source_root = args.source_root.resolve()
+    source_preparation = source_preparation_directory(source_root)
     selected_tasks = all_tasks()
     if args.task_ids is not None:
         if len(set(args.task_ids)) != len(args.task_ids):
@@ -46,7 +58,7 @@ def main():
         if unknown:
             parser.error('Unavailable task IDs: ' + ', '.join(map(str, unknown)))
         selected_tasks = [by_id[task_id] for task_id in args.task_ids]
-    source_priors = source_root / 'wheat_v15_preparation/nucleotide_baselines/outputs/trainonly_emmax_weights'
+    source_priors = source_preparation / 'nucleotide_baselines/outputs/trainonly_emmax_weights'
     if args.inspect_only:
         if not args.include_legacy_priors or args.task_ids is None:
             parser.error('--inspect-only requires --include-legacy-priors and explicit --task-ids')
@@ -77,7 +89,7 @@ def main():
                         entry['audit_read_error'] = str(error)
                 directories.append(entry)
             inspection.append({'task_id': task.task_id, 'trait': task.trait,
-                               'setting': {'M2': 'EnvGen', 'M3': 'G&EGen'}[task.scenario],
+                               'setting': {'environment_holdout': 'EnvGen', 'joint_holdout': 'G&EGen'}[task.scenario],
                                'target_environment': task.target_environment,
                                'parent_directory': str(parent), 'parent_exists': parent.is_dir(),
                                'directories': directories})
@@ -87,14 +99,14 @@ def main():
                           'files_copied': 0, 'source_files_modified': False,
                           'model_computation_performed': False, 'tasks': inspection}, indent=2))
         return
-    source_ready = source_root / 'wheat_v15_preparation/server_ready'
-    target_ready = common.PROJECT_ROOT / 'wheat_v15_preparation/server_ready'
+    source_ready = source_preparation / 'server_ready'
+    target_ready = common.PROJECT_ROOT / 'wheat_preparation/server_ready'
     missing = [str(source_ready / p) for p in REQUIRED_INPUTS if not (source_ready / p).is_file()]
     if missing:
         raise FileNotFoundError('Missing exact input files: ' + ', '.join(missing))
     selected_priors = []
     if args.include_legacy_priors:
-        source_priors = source_root / 'wheat_v15_preparation/nucleotide_baselines/outputs/trainonly_emmax_weights'
+        source_priors = source_preparation / 'nucleotide_baselines/outputs/trainonly_emmax_weights'
         for task in selected_tasks:
             parent = source_priors / f'task_{task.task_id}'
             completed = [p for p in parent.iterdir() if p.is_dir()

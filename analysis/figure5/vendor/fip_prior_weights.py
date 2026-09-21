@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# vendored from v15_pcc3_component_ablation_fip_g2f_m2_m3_seed3407 (Fig5: D enabled)
+# vendored from v15_pcc3_component_ablation_fip_g2f_environment_holdout_joint_holdout_seed3407 (Fig5: D enabled)
 from __future__ import annotations
 
 import argparse
@@ -27,8 +27,8 @@ PROJECT = ROOT / "GE_model_three_model_comparison"
 PACKAGE_ROOT = Path(__file__).resolve().parent
 # The original archive carried a byte-identical second architecture copy under
 # vendor/g2f_trainer.  The minimal package keeps the single copy below vendor.
-ARCHITECTURE_DIR = PACKAGE_ROOT / "v15_architecture"
-V15_SCRIPT = ARCHITECTURE_DIR / "train_predict_v15_cross_attention_pseudom3_refit.py"
+ARCHITECTURE_DIR = PACKAGE_ROOT / "architecture"
+V15_SCRIPT = ARCHITECTURE_DIR / "cross_attention_model.py"
 
 TRAIN_MASTER = (
     PROJECT / "data/paper109"
@@ -110,7 +110,7 @@ def load_patched_v15_base(args):
     if not ARCHITECTURE_DIR.is_dir():
         raise FileNotFoundError(ARCHITECTURE_DIR)
     sys.path.insert(0, str(ARCHITECTURE_DIR))
-    import train_predict_v15_fusion_ablation as fusion
+    import fusion_model as fusion
 
     # Enforce the final full V15-A branch configuration.
     fusion.original.CFG = replace(
@@ -252,7 +252,7 @@ def read_fold_split(
     return split, train_idx, validation_idx
 
 
-def read_m2_split(
+def read_environment_holdout_split(
     split_path: Path,
     train_master: pd.DataFrame,
     train_df: pd.DataFrame,
@@ -278,12 +278,12 @@ def read_m2_split(
 
     if missing:
         raise ValueError(
-            f"M2划分文件缺少列：{sorted(missing)}"
+            f"environment_holdout划分文件缺少列：{sorted(missing)}"
         )
 
     if len(split) != len(train_master):
         raise ValueError(
-            f"M2划分行数={len(split)}，"
+            f"environment_holdout划分行数={len(split)}，"
             f"历史master行数={len(train_master)}"
         )
 
@@ -295,12 +295,12 @@ def read_m2_split(
         expected,
     ):
         raise ValueError(
-            "M2 row_index没有完整覆盖0到n-1"
+            "environment_holdout row_index没有完整覆盖0到n-1"
         )
 
     if len(train_df) != len(train_master):
         raise RuntimeError(
-            "M2要求每个历史记录均有表型并成功匹配SNP。"
+            "environment_holdout要求每个历史记录均有表型并成功匹配SNP。"
         )
 
     if not np.array_equal(
@@ -308,24 +308,24 @@ def read_m2_split(
         expected,
     ):
         raise RuntimeError(
-            "M2历史数据行顺序发生变化。"
+            "environment_holdout历史数据行顺序发生变化。"
         )
 
     if not np.array_equal(
         split[env_col].astype(str).to_numpy(),
         train_master[env_col].astype(str).to_numpy(),
     ):
-        raise ValueError("M2 Env与历史master不一致")
+        raise ValueError("environment_holdout Env与历史master不一致")
 
     if not np.array_equal(
         split[hybrid_col].astype(str).to_numpy(),
         train_master[hybrid_col].astype(str).to_numpy(),
     ):
-        raise ValueError("M2 Hybrid与历史master不一致")
+        raise ValueError("environment_holdout Hybrid与历史master不一致")
 
     if set(split["target_env"].astype(str)) != {target_env}:
         raise ValueError(
-            "M2 split中的target_env与命令行不一致"
+            "environment_holdout split中的target_env与命令行不一致"
         )
 
     train_idx = np.flatnonzero(split["split"].eq("train"))
@@ -344,7 +344,7 @@ def read_m2_split(
         len(target_idx),
     ) == 0:
         raise ValueError(
-            "M2 train、inner_validation或target_test为空"
+            "environment_holdout train、inner_validation或target_test为空"
         )
 
     train_envs = set(
@@ -376,7 +376,7 @@ def read_m2_split(
 
     if target_envs != {target_env}:
         raise RuntimeError(
-            f"M2 target_test环境错误：{sorted(target_envs)}"
+            f"environment_holdout target_test环境错误：{sorted(target_envs)}"
         )
 
     return split, train_idx, validation_idx, target_idx
@@ -860,7 +860,7 @@ def main():
 
     parser.add_argument(
         "--scenario",
-        choices=["m2", "m3", "final2022"],
+        choices=["environment_holdout", "joint_holdout", "final2022"],
         required=True,
     )
 
@@ -915,8 +915,8 @@ def main():
 
     args = parser.parse_args()
 
-    if args.scenario == "m2" and not args.target_env:
-        parser.error("M2必须提供--target-env")
+    if args.scenario == "environment_holdout" and not args.target_env:
+        parser.error("environment_holdout必须提供--target-env")
 
     # ========================================================
     # 固定最终模型：V15-A_PCC150_LowReg_Rank005
@@ -1148,7 +1148,7 @@ def main():
         encoding="utf-8",
     )
 
-    if args.scenario in {"m3", "final2022"}:
+    if args.scenario in {"joint_holdout", "final2022"}:
         (
             split_table,
             train_idx,
@@ -1163,7 +1163,7 @@ def main():
             train_idx = np.arange(len(train_df), dtype=np.int64)
             validation_idx = train_idx.copy()
 
-        # M3 and Final2022 use the SAME historical inner train/validation split.
+        # joint_holdout and Final2022 use the SAME historical inner train/validation split.
         # They differ only in the external target test CSV, allowing legitimate
         # reuse of the train-only Fast-EMMAX weights without target leakage.
         validation_df = (
@@ -1201,7 +1201,7 @@ def main():
             if args.full_data_refit else
             "historical_inner_validation_for_checkpoint_selection"
         )
-        prediction_role = ("strict_external_2022_unseen_hybrid_unseen_environment" if args.scenario == "m3" else "all_genotype_matched_external_2022")
+        prediction_role = ("strict_external_2022_unseen_hybrid_unseen_environment" if args.scenario == "joint_holdout" else "all_genotype_matched_external_2022")
 
     elif args.scenario in {"random10fold", "m1"}:
         (
@@ -1253,7 +1253,7 @@ def main():
             train_idx,
             validation_idx,
             target_idx,
-        ) = read_m2_split(
+        ) = read_environment_holdout_split(
             args.split_csv,
             train_master,
             train_df,
@@ -1852,13 +1852,13 @@ def main():
 
         "target_test_metrics": (
             test_pooled
-            if args.scenario == "m2"
+            if args.scenario == "environment_holdout"
             else None
         ),
 
         "target_test_group_summary": (
             test_group_summary
-            if args.scenario == "m2"
+            if args.scenario == "environment_holdout"
             else None
         ),
 

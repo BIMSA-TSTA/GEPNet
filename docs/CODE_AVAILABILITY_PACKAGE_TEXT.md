@@ -1,20 +1,16 @@
-# Suggested Code and Data Availability wording
+# Code and Data Availability
 
-> The GEPNet source code and reproducibility workflows are available as an
-> installable Python package at
-> [https://github.com/BIMSA-TSTA/GEPNet](https://github.com/BIMSA-TSTA/GEPNet),
-> and the exact release used for
-> this study is archived at [Zenodo DOI]. The release contains the FIP
-> preprocessing interfaces, fixed split indices, association-derived SNP and
-> SNP–environment weighting procedures, loss-weight search, model training and
-> held-out evaluation workflows, and released figure-analysis code. It also
-> contains the formal G2F V21 workflow using all 427,478 SNPs across the 55
-> five-trait M2/M3 tasks, the supplementary LD16,815 workflow, fixed G2F
-> seed-3407 split indices, and the selected G2F Figure 5 interpretability
-> workflow. Large genotype, phenotype/environment, checkpoint, prediction and
-> model-ready prior files are not redistributed and must be obtained or
-> prepared from the data sources described in the manuscript. Software
-> requirements and fixed data-split files are included. Baseline-model and
-> external-model comparison workflows are not included.
-
-Replace `[Zenodo DOI]` after deposition.
+The GEPNet source code and reproducibility workflows are publicly available at
+[https://github.com/BIMSA-TSTA/GEPNet](https://github.com/BIMSA-TSTA/GEPNet).
+The repository provides an installable Python package containing the FIP and
+G2F data-preparation interfaces, fixed data-split definitions, training-only
+GWAS and G×E association-weight calculations, six-candidate paired loss-weight
+search, model training, validation-based checkpoint selection, held-out
+evaluation, and the released variance-component and interpretability
+workflows. The loss candidates use
+`lambda = [0.50, 0.60, 0.70, 0.75, 0.80, 0.90]`, with PCC weight
+`2 * lambda` and MSE weight `2 * (1 - lambda)`. Large genotype matrices,
+phenotype records, environmental measurements, trained checkpoints,
+prediction outputs and other derived data are not redistributed. Source data
+should be obtained from the providers cited in the manuscript and prepared
+according to the repository documentation.

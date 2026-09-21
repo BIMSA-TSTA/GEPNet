@@ -7,7 +7,7 @@ Source archive:
 
 Final plot source supplied separately:
 
-- `plot_fip_fig5_final_v43.py`
+- `plot_fip_fig5_final.py`
 - SHA-256: `62aaedcb3b8f4a6335ceedf59ed2b99d8150aa46434a467bb91f4300f55d7c22`
 - This was byte-identical to the v43 file in the source archive before curation.
 

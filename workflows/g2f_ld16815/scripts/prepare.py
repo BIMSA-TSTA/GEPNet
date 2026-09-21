@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Prepare locked tasks, LD16815 runtime files and task-specific V21 priors."""
+"""Prepare locked tasks, LD16815 runtime files and task-specific GEPNet priors."""
 
 from __future__ import annotations
 
@@ -19,8 +19,8 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from g2f_common import build_task_map, extension_gwas_row
 from protocol import (
-    M2_TASKS,
-    M3_TASKS,
+    ENVIRONMENT_HOLDOUT_TASKS,
+    JOINT_HOLDOUT_TASKS,
     PANEL_CSV_SHA256,
     SELECTED_INDICES_SHA256,
     SELECTED_SNPS,
@@ -133,10 +133,10 @@ def lock_task_map(task_map: pd.DataFrame) -> pd.DataFrame:
     task_map["seed"] = 3407
     if set(task_map.trait.astype(str)) != set(TRAITS):
         raise ValueError("Trait set mismatch")
-    if int(task_map.scenario.eq("M2").sum()) != M2_TASKS:
-        raise ValueError("M2 task count mismatch")
-    if int(task_map.scenario.eq("M3").sum()) != M3_TASKS:
-        raise ValueError("M3 task count mismatch")
+    if int(task_map.scenario.eq("environment_holdout").sum()) != ENVIRONMENT_HOLDOUT_TASKS:
+        raise ValueError("environment_holdout task count mismatch")
+    if int(task_map.scenario.eq("joint_holdout").sum()) != JOINT_HOLDOUT_TASKS:
+        raise ValueError("joint_holdout task count mismatch")
     return task_map
 
 
@@ -285,7 +285,7 @@ def build_subset_priors(
     runtime_info: pd.DataFrame,
 ) -> list[dict]:
     yield_manifest = pd.read_csv(
-        g2f_full_root / "yield_control/exgep_m2_m3_final2022_task_manifest.csv",
+        g2f_full_root / "yield_control/exgep_environment_holdout_joint_holdout_final2022_task_manifest.csv",
         low_memory=False,
     )
     extension_manifest = pd.read_csv(
@@ -338,7 +338,7 @@ def build_subset_priors(
             atomic_npy(subset, output)
             record[f"{filename}_sha256"] = sha256(output)
 
-        # The established V21 trainer refuses to consume a prior unless the
+        # The established GEPNet trainer refuses to consume a prior unless the
         # task-specific train-only audit and completion marker are colocated
         # with the weight arrays. Preserve the original audit verbatim under
         # ``source_fast_emmax_manifest`` and add an explicit, verifiable record
@@ -415,11 +415,11 @@ def main() -> None:
     report = {
         "status": "PASS",
         "dataset": "G2F",
-        "model": "V21 full",
+        "model": "GEPNet full",
         "traits": list(TRAITS),
         "tasks": len(task_map),
-        "M2_tasks": int(task_map.scenario.eq("M2").sum()),
-        "M3_tasks": int(task_map.scenario.eq("M3").sum()),
+        "environment_holdout_tasks": int(task_map.scenario.eq("environment_holdout").sum()),
+        "joint_holdout_tasks": int(task_map.scenario.eq("joint_holdout").sum()),
         "seed": 3407,
         "source_snps": SOURCE_SNPS,
         "selected_snps": SELECTED_SNPS,
@@ -428,8 +428,8 @@ def main() -> None:
         "runtime_snp_root": str(runtime),
         "prior_subsets": len(priors),
         "all_prior_values_finite": True,
-        "architecture": "full V21; no ablation",
-        "loss": "1.5 MacroPCC + 0.5 MSE",
+        "architecture": "full GEPNet; no ablation",
+        "loss": "paired PCC/MSE validation search",
         "patience": 5,
         "batch_size": 128,
     }

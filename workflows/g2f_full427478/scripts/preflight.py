@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the full-SNP G2F V21 inputs without training."""
+"""Validate the full-SNP G2F GEPNet inputs without training."""
 
 from __future__ import annotations
 
@@ -57,7 +57,7 @@ def main() -> None:
         missing.append(f"full-SNP runtime: {type(error).__name__}: {error}")
 
     yield_manifest = pd.read_csv(
-        g2f_full_root / "yield_control/exgep_m2_m3_final2022_task_manifest.csv",
+        g2f_full_root / "yield_control/exgep_environment_holdout_joint_holdout_final2022_task_manifest.csv",
         low_memory=False,
     )
     extension_manifest = pd.read_csv(
@@ -99,21 +99,21 @@ def main() -> None:
             )
 
     required_sources = (
-        ROOT / "src/train_v21_full.py",
-        ROOT / "src/v21_model.py",
-        ROOT / "src/v21_epoch.py",
-        ROOT / "vendor/g2f_trainer/train_newloss_latest_external_weights.py",
+        ROOT / "src/train_full.py",
+        ROOT / "src/model.py",
+        ROOT / "src/training_epoch.py",
+        ROOT / "vendor/g2f_trainer/train_with_external_weights.py",
     )
     missing.extend(str(path) for path in required_sources if not path.is_file())
     report = {
         "status": "PASS" if not missing and prior_count == 55 else "FAIL",
         "dataset": "G2F",
-        "variant": "V21_RES_GQ_EKV",
+        "variant": "full_snp_gepnet",
         "n_snps": n_snps,
         "snp_root": str(snp_root) if snp_root else None,
         "tasks": len(task_map),
         "train_only_prior_sets": prior_count,
-        "loss": "1.5 MacroPCC + 0.5 MSE",
+        "loss": "paired PCC/MSE validation search",
         "checkpoint_selection": "validation MacroPCC",
         "missing_count": len(missing),
         "missing": missing[:100],

@@ -10,7 +10,7 @@ then tests:
 * gxe_weight: joint SNP x environment interaction after the main SNP effect.
 
 The output weights are non-negative SNP-level vectors aligned to the genotype
-matrix columns and are intended to be passed to v15_training_common via
+matrix columns and are intended to be passed to training_common via
 --g-weight-npy and --gxe-weight-npy.
 """
 

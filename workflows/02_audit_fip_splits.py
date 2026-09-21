@@ -13,7 +13,7 @@ from gepnet import fip_common as common
 
 def run(verbose=True):
     manifest = common.load_task_manifest(common.DEFAULT_TASK_MANIFEST)
-    manifest = manifest.loc[manifest.scenario.isin(['M2', 'M3'])]
+    manifest = manifest.loc[manifest.scenario.isin(['environment_holdout', 'joint_holdout'])]
     if len(manifest) != 120 or int(manifest.available.sum()) != 116:
         raise ValueError('Current task manifest counts differ')
     records = {}
@@ -28,7 +28,7 @@ def run(verbose=True):
     for row in manifest.to_dict('records'):
         task = common.task_from_manifest_record(row, common.DEFAULT_TASK_MANIFEST)
         frames = {}
-        parts = list(common.PARTITIONS) + (['excluded_unseen_genotypes'] if task.scenario == 'M2' else [])
+        parts = list(common.PARTITIONS) + (['excluded_unseen_genotypes'] if task.scenario == 'environment_holdout' else [])
         for part in parts:
             path = task.split_dir / (part + '.csv')
             frame = pd.read_csv(path, dtype={'sample_id': str, 'material_id': str, 'environment_id': str})
@@ -49,14 +49,14 @@ def run(verbose=True):
         require(task.target_environment not in set(train.environment_id) | set(val.environment_id), task.split_task_id + ':held-out environment')
         require(set(test.environment_id) <= {task.target_environment}, task.split_task_id + ':test environment')
         require(bool(task.available) == (len(test) >= 12), task.split_task_id + ':availability')
-        if task.scenario == 'M2':
+        if task.scenario == 'environment_holdout':
             require(materials['test'] <= materials['train'], task.split_task_id + ':EnvGen unseen test material')
         else:
             require(not materials['test'] & (materials['train'] | materials['validation']), task.split_task_id + ':G&EGen material leakage')
         records[(task.trait, task.scenario, task.target_environment, task.fold)] = frames
     pools = {}
     for trait in common.FORMAL_TRAITS:
-        envgen = [f for (tr, scenario, _, _), f in records.items() if tr == trait and scenario == 'M2']
+        envgen = [f for (tr, scenario, _, _), f in records.items() if tr == trait and scenario == 'environment_holdout']
         pool = pd.concat(list(envgen[0].values()), ignore_index=True).set_index('sample_id')
         expected_records = 742 if trait == 'protein' else 1045
         require(len(pool) == expected_records and pool.material_id.nunique() == 308, trait + ':pool size')
@@ -66,7 +66,7 @@ def run(verbose=True):
             require(set(other.index) == set(pool.index), trait + ':EnvGen pool coverage')
             require(other.phenotype.sort_index().equals(pool.phenotype.sort_index()), trait + ':phenotype consistency')
         for target in common.FORMAL_ENVIRONMENTS:
-            folds = [f['test'] for (tr, scenario, env, _), f in records.items() if tr == trait and scenario == 'M3' and env == target]
+            folds = [f['test'] for (tr, scenario, env, _), f in records.items() if tr == trait and scenario == 'joint_holdout' and env == target]
             require(len(folds) == 3, trait + ':three G&EGen folds')
             combined = pd.concat(folds, ignore_index=True)
             require(not combined.sample_id.duplicated().any() and not combined.material_id.duplicated().any(), trait + ':overlapping G&EGen folds')

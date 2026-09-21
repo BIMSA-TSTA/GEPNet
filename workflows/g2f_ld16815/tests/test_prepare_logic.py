@@ -55,7 +55,7 @@ with tempfile.TemporaryDirectory() as tmp:
     (five / "data/manifests").mkdir(parents=True)
     (full / "yield_control").mkdir(parents=True)
     pd.DataFrame({"task_id": [0]}).to_csv(
-        full / "yield_control/exgep_m2_m3_final2022_task_manifest.csv", index=False
+        full / "yield_control/exgep_environment_holdout_joint_holdout_final2022_task_manifest.csv", index=False
     )
     pd.DataFrame({"task_id": ["x"]}).to_csv(
         five / "data/manifests/task_manifest.csv", index=False

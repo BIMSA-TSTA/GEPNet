@@ -45,7 +45,7 @@ if str(ROOT) not in sys.path:
 from attribution_common import SEED, fig5_root, write_json
 from environment_contract import FIP_ENV_FEATURES, validate_environment_contract
 
-WHEAT_PREP = ROOT / "external_inputs/wheat_v15_preparation"
+WHEAT_PREP = ROOT / "external_inputs/wheat_preparation"
 DEFAULT_MASTER = WHEAT_PREP / "server_ready/training_master_height_max_growth_rate.csv"
 DEFAULT_DOSAGE_NPZ = WHEAT_PREP / "server_ready/genotype_mapped_only/genotype_allele2_count.npz"
 DEFAULT_SNP_INDEX = WHEAT_PREP / "server_ready/genotype_mapped_only/snp_index.csv"
@@ -57,7 +57,7 @@ REQUIRED_SPLIT_COLUMNS = [
     "scenario", "fold", "partition", "task_id", "seed",
 ]
 TRAIT = "height_max_growth_rate"
-SCENARIO = "M3"
+SCENARIO = "joint_holdout"
 SPLIT_TASK_ID = "height_max_growth_rate_full_seed3407"
 EXPECTED_RECORDS = 1048
 EXPECTED_MATERIALS = 308

@@ -60,7 +60,7 @@ def main() -> None:
         "status": "PASS" if passed == len(SMOKE_IDS) else "FAIL",
         "expected_smoke_tasks": len(SMOKE_IDS),
         "passed_smoke_tasks": passed,
-        "model": "V21-FULL-G2F-LD16815",
+        "model": "GEPNet-FULL-G2F-LD16815",
         "same_panel_as_ge_biformer": True,
         "smoke_run_ids": list(SMOKE_IDS),
         "runs": rows,

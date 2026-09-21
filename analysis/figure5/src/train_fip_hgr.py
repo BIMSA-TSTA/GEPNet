@@ -6,7 +6,7 @@ Locked design
 * model architecture: V15-Dosage-ConcatLinearFusion-ThenFusedCA with Dominance
   ENABLED (vendored component_model.configure now sets disable_dominance=False)
   and Heterozygosity enabled.
-* loss: 1.5 * (1 - MacroPCC) + 0.5 * standardized MSE
+* loss: paired PCC/MSE loss selected by validation MacroPCC
   (passed to the vendored run_epoch_v15_teacher_ordergate; within-env / rank /
    gate-l2 are diagnostics only).
 * checkpoint: the fixed final epoch, chosen before this refit from the existing
@@ -72,7 +72,7 @@ def make_namespace(
     data_dir: Path | None = None,
 ) -> Namespace:
     data_dir = data_dir or fig5_root() / "data/fip_hgr_full"
-    wheat_prep = fig5_root() / "external_inputs/wheat_v15_preparation"
+    wheat_prep = fig5_root() / "external_inputs/wheat_preparation"
     return Namespace(
         seed=int(seed),
         device=device,

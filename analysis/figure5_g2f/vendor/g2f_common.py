@@ -1,4 +1,4 @@
-# vendored from v15_pcc3_component_ablation_fip_g2f_m2_m3_seed3407 (Fig5: D enabled)
+# vendored from v15_pcc3_component_ablation_fip_g2f_environment_holdout_joint_holdout_seed3407 (Fig5: D enabled)
 from __future__ import annotations
 
 import hashlib
@@ -17,8 +17,8 @@ BASE_MODELS = ["LightGBM", "XGBoost", "RF", "HistGBDT"]
 
 SERVER_ROOT = Path("/home/dcyang/g+e")
 YIELD_CONTROL_CANDIDATES = [
-    SERVER_ROOT / "GE_model_three_model_comparison/outputs/paper109/exgep_three_models_m2_m3_final2022_latest_seed3407",
-    SERVER_ROOT / "GE_model_three_model_comparison/outputs/paper109/exgep_three_models_m2_m3_final2022_latest",
+    SERVER_ROOT / "GE_model_three_model_comparison/outputs/paper109/exgep_three_models_environment_holdout_joint_holdout_final2022_latest_seed3407",
+    SERVER_ROOT / "GE_model_three_model_comparison/outputs/paper109/exgep_three_models_environment_holdout_joint_holdout_final2022_latest",
 ]
 SNP_ROOT_CANDIDATES = [
     SERVER_ROOT / "GE_model_three_model_comparison/data/processed/snp_all",
@@ -45,10 +45,10 @@ def resolve_under(root: Path, value: object) -> Path:
 
 def normalize_scenario(value: object) -> str:
     value = str(value)
-    if value == "M2":
-        return "M2"
-    if value in {"M3", "M3_strict"}:
-        return "M3"
+    if value == "environment_holdout":
+        return "environment_holdout"
+    if value in {"joint_holdout", "joint_holdout_strict"}:
+        return "joint_holdout"
     return value
 
 
@@ -60,12 +60,12 @@ def cluster_number(value: object) -> int:
 def discover_yield_control(explicit: Path | None = None) -> Path:
     candidates = [explicit.resolve()] if explicit is not None else YIELD_CONTROL_CANDIDATES
     for root in candidates:
-        if (root / "exgep_m2_m3_final2022_task_manifest.csv").is_file():
+        if (root / "exgep_environment_holdout_joint_holdout_final2022_task_manifest.csv").is_file():
             return root
     rendered = "\n".join(str(x) for x in candidates)
     raise FileNotFoundError(
         "Could not locate the prepared Yield GY control root. Expected an "
-        "exgep_m2_m3_final2022_task_manifest.csv under one of:\n" + rendered
+        "exgep_environment_holdout_joint_holdout_final2022_task_manifest.csv under one of:\n" + rendered
     )
 
 
@@ -95,17 +95,17 @@ def build_task_map(five_trait_root: Path, yield_control: Path) -> pd.DataFrame:
     yield_control = yield_control.resolve()
     rows: list[dict[str, Any]] = []
 
-    # GY: use the already frozen Yield M2/M3 task identities, excluding Final2022.
+    # GY: use the already frozen Yield environment_holdout/joint_holdout task identities, excluding Final2022.
     yield_manifest = pd.read_csv(
-        yield_control / "exgep_m2_m3_final2022_task_manifest.csv", low_memory=False
+        yield_control / "exgep_environment_holdout_joint_holdout_final2022_task_manifest.csv", low_memory=False
     )
     yield_selected = yield_manifest.loc[
-        yield_manifest["scenario"].astype(str).isin(["M2", "M3"])
+        yield_manifest["scenario"].astype(str).isin(["environment_holdout", "joint_holdout"])
     ].copy()
     if len(yield_selected) != 11:
-        raise ValueError(f"GY expected 10 M2 + 1 M3 = 11 tasks, got {len(yield_selected)}")
-    if set(yield_selected["scenario"].astype(str)) != {"M2", "M3"}:
-        raise ValueError("GY scenario set is not exactly M2/M3")
+        raise ValueError(f"GY expected 10 environment_holdout + 1 joint_holdout = 11 tasks, got {len(yield_selected)}")
+    if set(yield_selected["scenario"].astype(str)) != {"environment_holdout", "joint_holdout"}:
+        raise ValueError("GY scenario set is not exactly environment_holdout/joint_holdout")
     yield_selected = yield_selected.sort_values("task_id")
     for _, row in yield_selected.iterrows():
         scenario = normalize_scenario(row["scenario"])
@@ -117,7 +117,7 @@ def build_task_map(five_trait_root: Path, yield_control: Path) -> pd.DataFrame:
                 "scope": "yield",
                 "source_task_id": str(int(row["task_id"])),
                 "task_label": str(row["task_label"]),
-                "cluster_id": str(row.get("target_label", "")) if scenario == "M2" else "external_m3",
+                "cluster_id": str(row.get("target_label", "")) if scenario == "environment_holdout" else "external_joint_holdout",
                 "output_key": str(row["output_key"]),
             }
         )
@@ -127,16 +127,16 @@ def build_task_map(five_trait_root: Path, yield_control: Path) -> pd.DataFrame:
         five_trait_root / "data/manifests/task_manifest.csv", low_memory=False
     )
     selected = task_manifest.loc[
-        task_manifest["scenario"].astype(str).isin(["M2", "M3_strict"])
+        task_manifest["scenario"].astype(str).isin(["environment_holdout", "joint_holdout_strict"])
         & task_manifest["available"].map(truthy)
     ].copy()
     observed_traits = set(selected["trait"].astype(str))
     if observed_traits != {"PH", "FT", "GTW", "GM"}:
         raise ValueError(f"Extension traits are not PH/FT/GTW/GM: {sorted(observed_traits)}")
     if len(selected) != 44:
-        raise ValueError(f"Extension expected 4 x (10 M2 + 1 M3) = 44 tasks, got {len(selected)}")
+        raise ValueError(f"Extension expected 4 x (10 environment_holdout + 1 joint_holdout) = 44 tasks, got {len(selected)}")
     selected["_trait_order"] = selected["trait"].map(TRAIT_ORDER)
-    selected["_scenario_order"] = selected["scenario"].map({"M2": 0, "M3_strict": 1})
+    selected["_scenario_order"] = selected["scenario"].map({"environment_holdout": 0, "joint_holdout_strict": 1})
     selected["_cluster_order"] = selected["cluster_id"].map(cluster_number)
     selected = selected.sort_values(
         ["_trait_order", "_scenario_order", "_cluster_order", "task_id"]
@@ -158,9 +158,9 @@ def build_task_map(five_trait_root: Path, yield_control: Path) -> pd.DataFrame:
     result = pd.DataFrame(rows)
     result.insert(0, "global_index", np.arange(len(result), dtype=int))
     expected_counts = {
-        (trait, scenario): (10 if scenario == "M2" else 1)
+        (trait, scenario): (10 if scenario == "environment_holdout" else 1)
         for trait in TRAITS
-        for scenario in ("M2", "M3")
+        for scenario in ("environment_holdout", "joint_holdout")
     }
     observed_counts = result.groupby(["trait", "scenario"]).size().to_dict()
     if len(result) != 55 or observed_counts != expected_counts:
@@ -168,7 +168,7 @@ def build_task_map(five_trait_root: Path, yield_control: Path) -> pd.DataFrame:
             f"55-task benchmark cardinality mismatch. observed={observed_counts}, expected={expected_counts}"
         )
     if result["scenario"].astype(str).str.contains("Final", case=False).any():
-        raise ValueError("Final2022 leaked into the M2/M3 benchmark task map")
+        raise ValueError("Final2022 leaked into the environment_holdout/joint_holdout benchmark task map")
     return result
 
 
@@ -198,7 +198,7 @@ def extension_gwas_row(five_trait_root: Path, task_row: pd.Series) -> pd.Series:
         five_trait_root / "data/manifests/gwas_task_manifest.csv", low_memory=False
     )
     slug = str(task_row["trait_slug"])
-    if str(task_row["scenario"]) == "M2":
+    if str(task_row["scenario"]) == "environment_holdout":
         group_id = f"{slug}__{task_row['cluster_id']}"
     else:
         group_id = f"{slug}__external_shared"

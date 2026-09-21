@@ -1,0 +1,49 @@
+{
+  "task_id": "yield_joint_holdout_FPWW018_fold_00",
+  "trait": "yield",
+  "scenario": "joint_holdout",
+  "target_environment": "FPWW018",
+  "fold": 0,
+  "seed": 3407,
+  "status": "standard",
+  "definition": "unseen genotype group in one unseen environment",
+  "train": {
+    "records": 446,
+    "materials": 187,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 186,
+      "FPWW022": 182,
+      "FPWW028": 25,
+      "FPWW032": 23,
+      "FPWW033": 30
+    }
+  },
+  "validation": {
+    "records": 49,
+    "materials": 20,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 20,
+      "FPWW022": 20,
+      "FPWW028": 4,
+      "FPWW032": 2,
+      "FPWW033": 3
+    }
+  },
+  "test": {
+    "records": 101,
+    "materials": 101,
+    "environments": 1,
+    "records_by_environment": {
+      "FPWW018": 101
+    }
+  },
+  "old_split_used": false,
+  "file_sha256": {
+    "train": "4465fe589b51d431b7a4195fc60af36170bb46e2d129d6c2a0985246f537d376",
+    "validation": "c43c231048675c712d81d6eb1adccaabb6689368f6f09b70c70462b1b213210a",
+    "test": "0796bee6c8384052e16cb2bd6829f6b936884e1ecbccde28753e21b9fad42c23"
+  },
+  "deterministic_content_hash": "c591a3d770055e1a9598e8cd727be6cacb640d6728a70002a8906b6ef44f6d2a"
+}

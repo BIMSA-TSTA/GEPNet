@@ -62,16 +62,16 @@
       "Pollen_DAP_days"
     ],
     "GTW": [
-      "Twt\n(kg/m3)",
-      "Twt_kg_m3"
+      "Twt\n(kg/joint_holdout)",
+      "Twt_kg_joint_holdout"
     ],
     "GM": [
       "Grain moisture\n(%)",
       "Grain_Moisture"
     ]
   },
-  "m3_test_fold": 0,
-  "m3_total_folds": 5,
+  "joint_holdout_test_fold": 0,
+  "joint_holdout_total_folds": 5,
   "validation_fraction_by_genotype": 0.1,
   "minimum_final_train_hybrids": 800,
   "exgep_pcs": 764,
@@ -91,5 +91,5 @@
   ],
   "minimum_test_hybrids": 40,
   "minimum_test_rows": 80,
-  "temporal_definition": "leave-one-year-out year-disjoint generalization; 2019 retained as support year but excluded as a test year because strict M2 seen-genotype coverage is insufficient"
+  "temporal_definition": "leave-one-year-out year-disjoint generalization; 2019 retained as support year but excluded as a test year because strict environment_holdout seen-genotype coverage is insufficient"
 }

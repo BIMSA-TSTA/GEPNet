@@ -1,0 +1,51 @@
+{
+  "task_id": "spike_count_final_joint_holdout_FPWW022_fold_00",
+  "trait": "spike_count_final",
+  "scenario": "joint_holdout",
+  "target_environment": "FPWW022",
+  "fold": 0,
+  "seed": 3407,
+  "definition": "unseen genotype group in one unseen environment",
+  "train": {
+    "records": 457,
+    "materials": 187,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 186,
+      "FPWW018": 182,
+      "FPWW028": 28,
+      "FPWW032": 28,
+      "FPWW033": 33
+    }
+  },
+  "validation": {
+    "records": 50,
+    "materials": 20,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 20,
+      "FPWW018": 20,
+      "FPWW028": 4,
+      "FPWW032": 3,
+      "FPWW033": 3
+    }
+  },
+  "test": {
+    "records": 101,
+    "materials": 101,
+    "environments": 1,
+    "records_by_environment": {
+      "FPWW022": 101
+    }
+  },
+  "old_split_used": false,
+  "available": true,
+  "stability_flag": "standard",
+  "status": "standard",
+  "file_sha256": {
+    "train": "768ad562b081179bbd049bdb42b213e3a7d1cc7dff580313fb549ad01625792d",
+    "validation": "5103c69d11056d3cb861b5b749956a2a85f86508f17fdb36214b1aca2d507c2f",
+    "test": "00677ea02ccd7063a34718db84b53d263480e5456c625b8b1d241f3299ac3159"
+  },
+  "deterministic_content_hash": "18f1de6d70597187989dc6bea8937dbe4725fd918d4bb971b70f7c2569cb222e"
+}

@@ -18,12 +18,12 @@ from typing import Any, Mapping, Sequence
 import numpy as np
 import pandas as pd
 
-from ._paths import package_root
+from .paths import package_root
 
 
 PACKAGE_ROOT = package_root()
 PROJECT_ROOT = Path(os.environ.get("GEP_DATA_ROOT", str(PACKAGE_ROOT / "data"))).resolve()
-BASELINE_DIR = PROJECT_ROOT / "wheat_v15_preparation/nucleotide_baselines"
+BASELINE_DIR = PROJECT_ROOT / "wheat_preparation/nucleotide_baselines"
 WHEAT_PREPARATION_DIR = BASELINE_DIR.parent
 CV_SPLITS_ROOT = WHEAT_PREPARATION_DIR / "cv_splits"
 DEFAULT_DOSAGE_NPZ = (
@@ -52,7 +52,7 @@ OUTPUTS_ROOT = BASELINE_DIR / "outputs"
 
 PARTITIONS = ("train", "validation", "test")
 FORMAL_TRAITS = ("yield", "height", "protein", "spike_count_final", "height_max_growth_rate")
-FORMAL_SCENARIOS = ("M1", "M2", "M3")
+FORMAL_SCENARIOS = ("M1", "environment_holdout", "joint_holdout")
 FORMAL_ENVIRONMENTS = (
     "FPWW012",
     "FPWW018",
@@ -323,7 +323,7 @@ def resolve_protected_file(
         "relative_path": Path(relative_path).as_posix(),
         "resolution": selected_label,
         "resolved_path": str(selected_path),
-        "checked_paths": checked,
+        "checkedpaths": checked,
         "sha256": sha256_file(selected_path),
     }
     return (selected_path, audit) if return_audit else selected_path
@@ -335,19 +335,19 @@ def split_task_name(
     target_environment: str | None,
     fold: int | None,
 ) -> str:
-    scenario = scenario.upper()
+    scenario = "M1" if scenario.strip().lower() == "m1" else scenario.strip().lower()
     if scenario == "M1":
         if fold is None:
             raise ValueError("M1 requires fold")
         return f"{trait}_m1_fold_{fold:02d}"
-    if scenario == "M2":
+    if scenario == "environment_holdout":
         if target_environment is None:
-            raise ValueError("M2 requires target_environment")
-        return f"{trait}_m2_{target_environment}"
-    if scenario == "M3":
+            raise ValueError("environment_holdout requires target_environment")
+        return f"{trait}_environment_holdout_{target_environment}"
+    if scenario == "joint_holdout":
         if target_environment is None or fold is None:
-            raise ValueError("M3 requires target_environment and fold")
-        return f"{trait}_m3_{target_environment}_fold_{fold:02d}"
+            raise ValueError("joint_holdout requires target_environment and fold")
+        return f"{trait}_joint_holdout_{target_environment}_fold_{fold:02d}"
     raise ValueError(f"Unsupported scenario: {scenario}")
 
 
@@ -357,13 +357,13 @@ def expected_split_relative_dir(
     target_environment: str | None,
     fold: int | None,
 ) -> Path:
-    scenario = scenario.upper()
+    scenario = "M1" if scenario.strip().lower() == "m1" else scenario.strip().lower()
     if scenario == "M1" and fold is not None:
         return Path(trait) / "m1" / f"fold_{fold:02d}"
-    if scenario == "M2" and target_environment is not None:
-        return Path(trait) / "m2" / target_environment
-    if scenario == "M3" and target_environment is not None and fold is not None:
-        return Path(trait) / "m3" / target_environment / f"fold_{fold:02d}"
+    if scenario == "environment_holdout" and target_environment is not None:
+        return Path(trait) / "environment_holdout" / target_environment
+    if scenario == "joint_holdout" and target_environment is not None and fold is not None:
+        return Path(trait) / "joint_holdout" / target_environment / f"fold_{fold:02d}"
     raise ValueError(
         f"Invalid task components: {trait}/{scenario}/{target_environment}/{fold}"
     )
@@ -432,7 +432,8 @@ def load_task_manifest(path: Path = DEFAULT_TASK_MANIFEST) -> pd.DataFrame:
 
 def task_from_manifest_record(record: Mapping[str, Any], manifest_path: Path) -> SplitTask:
     trait = str(record["trait"])
-    scenario = str(record["scenario"]).upper()
+    raw_scenario = str(record["scenario"]).strip()
+    scenario = "M1" if raw_scenario.lower() == "m1" else raw_scenario.lower()
     target = _optional_string(record.get("target_environment"))
     fold = _optional_int(record.get("fold"))
     expected_name = split_task_name(trait, scenario, target, fold)
@@ -441,7 +442,7 @@ def task_from_manifest_record(record: Mapping[str, Any], manifest_path: Path) ->
         raise ValueError(f"Manifest split_task_id mismatch: {split_name} != {expected_name}")
     relative = Path(str(record["split_dir"]))
     expected_relative = (
-        Path("wheat_v15_preparation/cv_splits")
+        Path("wheat_preparation/cv_splits")
         / expected_split_relative_dir(trait, scenario, target, fold)
     )
     if relative.as_posix() != expected_relative.as_posix():
@@ -458,7 +459,7 @@ def task_from_manifest_record(record: Mapping[str, Any], manifest_path: Path) ->
         "unavailable"
         if not available
         else "unstable_small_n"
-        if scenario == "M3" and low_sample
+        if scenario == "joint_holdout" and low_sample
         else "standard"
     )
     stability = str(record["stability_flag"])
@@ -466,8 +467,8 @@ def task_from_manifest_record(record: Mapping[str, Any], manifest_path: Path) ->
         raise ValueError(
             f"Manifest stability mismatch for {expected_name}: {stability}/{expected_stability}"
         )
-    if low_sample and scenario != "M3":
-        raise ValueError("Only M3 may be unstable_small_n")
+    if low_sample and scenario != "joint_holdout":
+        raise ValueError("Only joint_holdout may be unstable_small_n")
     return SplitTask(
         task_id=int(record["task_id"]),
         trait=trait,
@@ -506,9 +507,9 @@ def infer_task_from_split_dir(split_dir: Path, *, task_id: int = -1) -> SplitTas
     fold: int | None = None
     if scenario == "M1" and len(parts) == 3:
         fold = int(parts[2].split("_", 1)[1])
-    elif scenario == "M2" and len(parts) == 3:
+    elif scenario == "environment_holdout" and len(parts) == 3:
         target = parts[2]
-    elif scenario == "M3" and len(parts) == 4:
+    elif scenario == "joint_holdout" and len(parts) == 4:
         target, fold = parts[2], int(parts[3].split("_", 1)[1])
     else:
         raise ValueError(f"Noncanonical task directory: {resolved}")
@@ -711,7 +712,7 @@ def verify_genotype_axes(
 
 
 def _expected_csv_fold(task: SplitTask) -> str:
-    return task.target_environment if task.scenario == "M2" else str(task.fold)
+    return task.target_environment if task.scenario == "environment_holdout" else str(task.fold)
 
 
 def _load_partition(path: Path, partition: str, task: SplitTask) -> pd.DataFrame:
@@ -795,29 +796,29 @@ def scenario_leakage_audit(
         if not environments["test"].issubset(environments["train"]):
             raise ValueError("M1 test has unseen environment")
         rule = "unseen genotype groups; validation/test environments seen in train"
-    elif task.scenario == "M2":
+    elif task.scenario == "environment_holdout":
         target = task.target_environment
         if target in environments["train"] or target in environments["validation"]:
-            raise ValueError("M2 target environment leaked")
+            raise ValueError("environment_holdout target environment leaked")
         if environments["test"] not in ({target}, set()):
-            raise ValueError("M2 test environment differs from target")
+            raise ValueError("environment_holdout test environment differs from target")
         if not materials["test"].issubset(materials["train"]):
-            raise ValueError("M2 test includes train-unseen materials")
+            raise ValueError("environment_holdout test includes train-unseen materials")
         if materials["train"] & materials["validation"]:
-            raise ValueError("M2 validation materials overlap train")
+            raise ValueError("environment_holdout validation materials overlap train")
         if materials["validation"] & materials["test"]:
-            raise ValueError("M2 validation materials overlap test")
+            raise ValueError("environment_holdout validation materials overlap test")
         rule = "unseen target environment; formal test genotypes seen in train"
-    elif task.scenario == "M3":
+    elif task.scenario == "joint_holdout":
         target = task.target_environment
         if target in environments["train"] or target in environments["validation"]:
-            raise ValueError("M3 target environment leaked")
+            raise ValueError("joint_holdout target environment leaked")
         if environments["test"] not in ({target}, set()):
-            raise ValueError("M3 test environment differs from target")
+            raise ValueError("joint_holdout test environment differs from target")
         if materials["test"] & (materials["train"] | materials["validation"]):
-            raise ValueError("M3 test materials leaked")
+            raise ValueError("joint_holdout test materials leaked")
         if materials["train"] & materials["validation"]:
-            raise ValueError("M3 validation materials overlap train")
+            raise ValueError("joint_holdout validation materials overlap train")
         rule = "unseen genotype group and unseen target environment"
     else:
         raise ValueError(f"Unknown scenario: {task.scenario}")
@@ -877,7 +878,7 @@ def load_split_frames(task: SplitTask) -> dict[str, pd.DataFrame]:
                         f"manifest {partition}_{field_name}: {manifest_value}/{value}"
                     )
     actual_available = counts["test"]["records"] >= 12
-    actual_low = task.scenario == "M3" and 12 <= counts["test"]["records"] <= 19
+    actual_low = task.scenario == "joint_holdout" and 12 <= counts["test"]["records"] <= 19
     actual_stability = (
         "unavailable"
         if not actual_available
@@ -1291,7 +1292,7 @@ def metrics_payload(
 
 __all__ = [name for name in globals() if not name.startswith("_")]
 
-def required_real_paths(**paths):
+def required_realpaths(**paths):
     """Resolve required input file paths and fail early if any are missing.
 
     Compatibility helper used by train_exgep_nucleotide.py.

@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-#SBATCH --job-name=v21ld_summary
+#SBATCH --job-name=gepnetld_summary
 #SBATCH --partition=bcc01
 #SBATCH --cpus-per-task=1
 #SBATCH --mem=12G
 #SBATCH --time=01:00:00
-#SBATCH --output=/home/dcyang/g+e/slurm_logs/v21_g2f_ld16815_samepanel/%x_%j.out
-#SBATCH --error=/home/dcyang/g+e/slurm_logs/v21_g2f_ld16815_samepanel/%x_%j.err
+#SBATCH --output=/home/dcyang/g+e/slurm_logs/gepnet_g2f_ld16815_samepanel/%x_%j.out
+#SBATCH --error=/home/dcyang/g+e/slurm_logs/gepnet_g2f_ld16815_samepanel/%x_%j.err
 
 set -euo pipefail
 : "${PACKAGE_ROOT:?}" "${OUTPUT_ROOT:?}"

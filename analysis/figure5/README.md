@@ -14,7 +14,7 @@ record-level first-order candidate gallery.
 | C | all 16,815 SNP × 53-factor HSSI; top 1%, Stable ≥99/100, global-label cellwise p<0.01 | `results/fip_hgr/all_snp_factor_hssi_global_label_top1_stable99_v20/` |
 | D | record-level background Integrated Hessians for the locked G×E examples | `results/fip_hgr/fig5_candidate_gallery_v37/FIP_Fig5D_10_GxE_record_values_background128_v37.csv.gz` |
 
-The final plotting entry is `src/plot_fip_fig5_final_v43.py`. Its internal
+The final plotting entry is `src/plot_fip_fig5_final.py`. Its internal
 revision and output basename are v44; the supplied source filename remains
 v43 for provenance.
 
@@ -89,12 +89,12 @@ Run each guarded stage only after the previous stage has completed and its
 audit is `PASS`:
 
 ```bash
-bash scripts/submit_fip_allsnp_pilot_v15.sh
-bash scripts/submit_fip_allsnp_observed_v15.sh
-bash scripts/submit_fip_global_label_pilot_v16.sh
-bash scripts/submit_fip_global_label_permutations_v16.sh
-bash scripts/submit_fip_top1_hssi_v19.sh
-bash scripts/submit_fip_stable99_hssi_v20.sh
+bash scripts/submit_fip_allsnp_pilot.sh
+bash scripts/submit_fip_allsnp_observed.sh
+bash scripts/submit_fip_global_label_pilot.sh
+bash scripts/submit_fip_global_label_permutations.sh
+bash scripts/submit_fip_top1_hssi.sh
+bash scripts/submit_fip_stable99_hssi.sh
 ```
 
 The v15 stage supplies observed all-SNP IH and material-bootstrap scope; the
@@ -109,7 +109,7 @@ Only the `shortlist`/gene-annotation output is required; DML is not run.
 export WHEAT_GENE_ANNOTATION=/path/to/IWGSC_gene_annotation.gff3
 # Optional if the SNP index lacks usable physical coordinates:
 export WHEAT_MARKER_MAP=/path/to/marker_map.csv
-bash scripts/run_fip_biocandidate_shortlist_v21.sh
+bash scripts/run_fip_biocandidate_shortlist_gepnet.sh
 ```
 
 Then create the seven-environment value map without computing the unused v27
@@ -125,9 +125,9 @@ First compute the four v35 pairs, then the six incremental v37 G×E pairs and
 merge the ten-pair record table:
 
 ```bash
-bash scripts/submit_fip_fig5d_background128_v35.sh
+bash scripts/submit_fip_fig5d_background128.sh
 # after the v35 job is COMPLETED:
-bash scripts/submit_fip_fig5d_v37_gxe.sh
+bash scripts/submit_fip_fig5d_gxe.sh
 ```
 
 The final figure displays locked candidate orders 1, 3, 5 and 8. The ten-pair

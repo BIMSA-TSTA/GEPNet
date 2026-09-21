@@ -363,14 +363,14 @@ def mode_finalize(task: str, res: Path) -> dict[str, Any]:
     expected_fingerprint = cluster_fingerprint(observed["material_ids"])
     if grid.get("material_fingerprint") != expected_fingerprint:
         raise ValueError("HSSI grid material fingerprint differs from observed IH")
-    bootstrap_paths = [res / "factor_bootstrap" / f"bootstrap_{i:03d}.json" for i in range(BOOTSTRAP_R)]
-    null_paths = [res / "factor_permutation" / f"permutation_{i:03d}.npz" for i in range(PERMUTATION_R)]
-    missing = [str(path) for path in bootstrap_paths + null_paths if not path.is_file()]
+    bootstrappaths = [res / "factor_bootstrap" / f"bootstrap_{i:03d}.json" for i in range(BOOTSTRAP_R)]
+    nullpaths = [res / "factor_permutation" / f"permutation_{i:03d}.npz" for i in range(PERMUTATION_R)]
+    missing = [str(path) for path in bootstrappaths + nullpaths if not path.is_file()]
     if missing:
         raise RuntimeError(f"HSS factor finalize incomplete; missing={missing[:12]}")
     shape = tuple(observed["primary_abs"].shape[1:])
     frequency = np.zeros(int(np.prod(shape)), dtype=np.int64)
-    for path in bootstrap_paths:
+    for path in bootstrappaths:
         payload = json.loads(path.read_text(encoding="utf-8"))
         if payload.get("material_fingerprint") != expected_fingerprint:
             raise ValueError(f"bootstrap material fingerprint mismatch: {path}")
@@ -378,7 +378,7 @@ def mode_finalize(task: str, res: Path) -> dict[str, Any]:
     stability = frequency.reshape(shape) / float(BOOTSTRAP_R)
     null = []
     expected_factor_names = observed["feature_names"][observed["hss_indices"]].tolist()
-    for path in null_paths:
+    for path in nullpaths:
         with np.load(path, allow_pickle=False) as data:
             primary_features = np.asarray(data["mean_abs_ih"], dtype=np.float32)
             if data["environment_feature_names"].astype(str).tolist() != expected_factor_names:

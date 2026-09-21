@@ -1,0 +1,59 @@
+{
+  "task_id": "height_max_growth_rate_environment_holdout_FPWW032",
+  "trait": "height_max_growth_rate",
+  "scenario": "environment_holdout",
+  "target_environment": "FPWW032",
+  "seed": 3407,
+  "definition": "seen genotypes in one unseen environment",
+  "train": {
+    "records": 903,
+    "materials": 277,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 276,
+      "FPWW018": 272,
+      "FPWW022": 272,
+      "FPWW028": 38,
+      "FPWW033": 45
+    }
+  },
+  "validation": {
+    "records": 102,
+    "materials": 31,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 31,
+      "FPWW018": 31,
+      "FPWW022": 31,
+      "FPWW028": 4,
+      "FPWW033": 5
+    }
+  },
+  "test": {
+    "records": 36,
+    "materials": 36,
+    "environments": 1,
+    "records_by_environment": {
+      "FPWW032": 36
+    }
+  },
+  "excluded_unseen_genotypes": {
+    "records": 4,
+    "materials": 4,
+    "environments": 1,
+    "records_by_environment": {
+      "FPWW032": 4
+    }
+  },
+  "exclusion_reasons": {
+    "held_out_for_grouped_validation": 4
+  },
+  "old_split_used": true,
+  "file_sha256": {
+    "train": "389410fa5f853d9fa0cf38dad098f2e5886c44937754a958a8bc1dea6853b44c",
+    "validation": "86a42a86ec7c11f36d441a9f6b05e46fdcf340724da703d5df561a6d804c8a4f",
+    "test": "0dfeb29ac3c2946d9ebf1af2d5cb1afb1f9de0e578b8002e51c824c5ebcc3ff3"
+  },
+  "deterministic_content_hash": "6cf6d02debd508ca11bef011efb9640cfe72f0fd96d1115214ce85bbf5d1a2ce",
+  "template_trait": "height"
+}

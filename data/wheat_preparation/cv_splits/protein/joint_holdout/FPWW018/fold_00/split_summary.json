@@ -1,0 +1,49 @@
+{
+  "task_id": "protein_joint_holdout_FPWW018_fold_00",
+  "trait": "protein",
+  "scenario": "joint_holdout",
+  "target_environment": "FPWW018",
+  "fold": 0,
+  "seed": 3407,
+  "definition": "unseen genotype group in one unseen environment",
+  "train": {
+    "records": 667,
+    "materials": 277,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 276,
+      "FPWW022": 272,
+      "FPWW028": 38,
+      "FPWW032": 36,
+      "FPWW033": 45
+    }
+  },
+  "validation": {
+    "records": 75,
+    "materials": 31,
+    "environments": 5,
+    "records_by_environment": {
+      "FPWW012": 31,
+      "FPWW022": 31,
+      "FPWW028": 4,
+      "FPWW032": 4,
+      "FPWW033": 5
+    }
+  },
+  "test": {
+    "records": 0,
+    "materials": 0,
+    "environments": 0,
+    "records_by_environment": {}
+  },
+  "old_split_used": false,
+  "available": false,
+  "stability_flag": "unavailable",
+  "status": "unavailable_below_12_test_records",
+  "file_sha256": {
+    "train": "bb34f8b4490b18d264466a664d52cba7ab69861143e867ff049b97e2bf0e53b2",
+    "validation": "69dd417bdd65890fb9b9068020be3a98d2f6179c1d5bb29f24d198b8435705a8",
+    "test": "dd766de78578261c127e56cf05b531d35f9571585ac455e82cca8e28eef5a2fb"
+  },
+  "deterministic_content_hash": "d5ddce398c49b2e5b67378320870dbe2f48e530cbeb585070d859c359fb8ecdb"
+}

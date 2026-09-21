@@ -5,8 +5,9 @@ from __future__ import annotations
 import json
 
 from . import __version__
-from ._paths import package_root
+from .paths import package_root
 from .loss_grid import loss_grid_parameters
+from .ablation_contract import ABLATIONS
 
 
 def main() -> None:
@@ -19,6 +20,7 @@ def main() -> None:
     print(f"FIP_ROOT={root}")
     print("G2F_FULL_427478=available")
     print("G2F_LD16815=available_as_supplement")
+    print(f"FIP_COMPONENT_ABLATIONS={len(ABLATIONS)}")
     print(f"LOSS_CANDIDATES={len(candidates)}")
     for loss_lambda, item in zip(lambdas, candidates, strict=True):
         print(

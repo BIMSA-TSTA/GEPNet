@@ -1,0 +1,5 @@
+fig5_interpretability_seed3407_revised
+revision=2026-09-01-fip-top1-hssi-strict-threshold-v19
+artifact=fig5_interpretability_seed3407_revised_fip_top1_hssi.zip
+scope=CPU-only top1% High; bootstrap top1% frequency>=0.95; global-label p<0.01
+reused=observed all-SNP IH and R=100 global-label permutation p-values

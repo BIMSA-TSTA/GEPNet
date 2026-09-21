@@ -40,6 +40,6 @@
     "historical_test_hybrid_overlap": null,
     "passed": true
   },
-  "source_yield_split": "yield_production:prepare_exgep_m2_m3_final2022.py::stratified_inner_hybrid_indices(seed=6407)",
+  "source_yield_split": "yield_production:prepare_exgep_environment_holdout_joint_holdout_final2022.py::stratified_inner_hybrid_indices(seed=6407)",
   "source_yield_split_sha256": "0ca1ff162263b229777e5d002e219704733fa67c0d660dcfed84eab9ffe8c1dc"
 }

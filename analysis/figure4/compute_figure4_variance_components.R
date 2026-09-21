@@ -559,7 +559,7 @@ results <- list()
 
 FIP_PLOT_FILE <- paste0(
   "/home/dcyang/g+e/",
-  "wheat_v15_preparation/",
+  "wheat_preparation/",
   "server_ready/",
   "phenotype_plot_long.csv"
 )
@@ -627,7 +627,7 @@ for (tr in FIP_DIRECT_TRAITS) {
 
 HGR_FILE <- paste0(
   "/home/dcyang/g+e/",
-  "wheat_v15_preparation/",
+  "wheat_preparation/",
   "server_ready/",
   "training_master_height_max_growth_rate.csv"
 )

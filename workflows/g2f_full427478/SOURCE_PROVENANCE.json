@@ -1,9 +1,13 @@
 {
-  "built_from": {
-    "overall_g2f_scaffold": "v16_overall_fip_g2f_m2_m3_seed3407.zip",
-    "V21": "v21_fip_v15ca_envhead_fixeddh_5traits_m2_m3_seed3407.zip",
-    "GQ_no_residual": "v18_fip_directca_envhead_5traits_m2_m3_seed3407.zip",
-    "EQ_no_residual": "v25_fip_envmlp_ca_concat_finalhead_4way_5traits_m2_m3_seed3407.zip / EQ_GKV_ENVMLP_FUSION"
-  },
-  "scope": "G2F Overall M2/M3 only; no Temporal/Spatial/Spatiotemporal task family"
+  "status": "PUBLIC_RELEASE",
+  "dataset": "G2F",
+  "genotype_input": "complete 427478-SNP panel",
+  "split_seed": 3407,
+  "scope": "environment holdout and joint genotype-environment holdout tasks",
+  "loss_search": {
+    "loss_lambda": [0.50, 0.60, 0.70, 0.75, 0.80, 0.90],
+    "pcc_weight": "2 * loss_lambda",
+    "mse_weight": "2 * (1 - loss_lambda)",
+    "selection_metric": "validation_macro_pcc"
+  }
 }

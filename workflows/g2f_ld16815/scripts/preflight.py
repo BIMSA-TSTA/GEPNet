@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the prepared same-panel V21 experiment without training a model."""
+"""Validate the prepared same-panel GEPNet experiment without training a model."""
 
 from __future__ import annotations
 
@@ -19,8 +19,8 @@ sys.path.insert(0, str(ROOT / "src"))
 
 from protocol import (
     BATCH_SIZE,
-    M2_TASKS,
-    M3_TASKS,
+    ENVIRONMENT_HOLDOUT_TASKS,
+    JOINT_HOLDOUT_TASKS,
     PANEL_CSV_SHA256,
     SELECTED_INDICES_SHA256,
     SELECTED_SNPS,
@@ -63,8 +63,8 @@ def main() -> None:
     checks["task_count_55"] = len(task_map) == TASKS
     checks["run_ids_0_54"] = task_map.run_id.astype(int).tolist() == list(range(TASKS))
     checks["five_traits"] = set(task_map.trait.astype(str)) == set(TRAITS)
-    checks["M2_count_50"] = int(task_map.scenario.eq("M2").sum()) == M2_TASKS
-    checks["M3_count_5"] = int(task_map.scenario.eq("M3").sum()) == M3_TASKS
+    checks["environment_holdout_count_50"] = int(task_map.scenario.eq("environment_holdout").sum()) == ENVIRONMENT_HOLDOUT_TASKS
+    checks["joint_holdout_count_5"] = int(task_map.scenario.eq("joint_holdout").sum()) == JOINT_HOLDOUT_TASKS
     checks["seed_3407"] = task_map.seed.astype(int).eq(3407).all()
     checks["output_keys_unique"] = task_map.output_key.astype(str).is_unique
 
@@ -172,10 +172,10 @@ def main() -> None:
     details["missing_prior_files"] = missing_priors
     details["invalid_prior_files"] = invalid_priors
 
-    model_text = (ROOT / "src/v21_full_model.py").read_text(encoding="utf-8")
-    epoch_text = (ROOT / "src/v21_epoch.py").read_text(encoding="utf-8")
-    trainer_text = (ROOT / "vendor/g2f_trainer/train_newloss_latest_external_weights.py").read_text(encoding="utf-8")
-    checks["full_V21_no_ablation"] = all(
+    model_text = (ROOT / "src/model.py").read_text(encoding="utf-8")
+    epoch_text = (ROOT / "src/training_epoch.py").read_text(encoding="utf-8")
+    trainer_text = (ROOT / "vendor/g2f_trainer/train_with_external_weights.py").read_text(encoding="utf-8")
+    checks["full_GEPNet_no_ablation"] = all(
         token in model_text
         for token in (
             "def remove_g(self): return False",
@@ -186,14 +186,14 @@ def main() -> None:
             "def remove_env_head(self): return False",
         )
     )
-    checks["V21_G_GxE_D_H_CA_EnvHead"] = all(
+    checks["GEPNet_G_GxE_D_H_CA_EnvHead"] = all(
         token in model_text
         for token in (
             "g_tokens",
             "gxe_tokens",
             "dominance_tokens",
             "heterozygosity_tokens",
-            "_v21_ca",
+            "_gepnet_ca",
             "environment_main_effect_head",
         )
     )

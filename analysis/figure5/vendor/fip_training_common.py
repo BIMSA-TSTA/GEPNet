@@ -1,4 +1,4 @@
-# vendored from v15_pcc3_component_ablation_fip_g2f_m2_m3_seed3407 (Fig5: D enabled)
+# vendored from v15_pcc3_component_ablation_fip_g2f_environment_holdout_joint_holdout_seed3407 (Fig5: D enabled)
 """Shared formal runner for V15-Dosage and V15-Nucleotide."""
 
 from __future__ import annotations
@@ -277,9 +277,9 @@ def gradient_summary(module: torch.nn.Module) -> dict[str, Any]:
 
 def protected_core_audits(input_mode: str) -> list[dict[str, Any]]:
     import hashlib
-    root = Path(__file__).resolve().parents[1] / "vendor/v15_architecture"
+    root = Path(__file__).resolve().parents[1] / "vendor/architecture"
     result=[]
-    for name in ("train_predict_v13_b123_pseudom3_refit.py","train_predict_v15_cross_attention_pseudom3_refit.py","train_predict_v15_teacher_ordergate.py","train_predict_v15_fusion_ablation.py"):
+    for name in ("base_genotype_model.py","cross_attention_model.py","ordered_gate_model.py","fusion_model.py"):
         path=root/name; result.append({"path":str(path),"sha256":hashlib.sha256(path.read_bytes()).hexdigest()})
     return result
 

@@ -8,14 +8,14 @@ from typing import Any
 import numpy as np
 import pandas as pd
 from . import fip_common as common
-from ._paths import package_root
+from .paths import package_root
 
 ROOT = package_root()
 MANIFEST = ROOT / 'config/fip_task_manifest_with_height_max_growth_rate.csv'
 PRIOR_ROOT = ROOT / 'priors'
 HISTORICAL_PROFILE = ROOT / 'config/historical_reproduction.json'
 TRAINING_PROFILE = ROOT / 'config/training_macro_pcc.json'
-SCENARIO_NAMES = {'M2': 'EnvGen', 'M3': 'G&EGen'}
+SCENARIO_NAMES = {'environment_holdout': 'EnvGen', 'joint_holdout': 'G&EGen'}
 
 
 def json_read(path: Path) -> Any:
@@ -29,7 +29,7 @@ def json_write(path: Path, value: Any) -> None:
 
 def all_tasks() -> list[common.SplitTask]:
     frame = common.load_task_manifest(MANIFEST)
-    frame = frame.loc[frame.scenario.isin(['M2', 'M3']) & frame.available]
+    frame = frame.loc[frame.scenario.isin(['environment_holdout', 'joint_holdout']) & frame.available]
     tasks = [common.task_from_manifest_record(row, MANIFEST) for row in frame.to_dict('records')]
     if len(tasks) != 116:
         raise ValueError(f'Expected 116 available FIP tasks, got {len(tasks)}')
@@ -39,7 +39,7 @@ def all_tasks() -> list[common.SplitTask]:
 def smoke_tasks() -> list[common.SplitTask]:
     tasks = all_tasks()
     return [next(t for t in tasks if t.trait == trait and t.scenario == scenario)
-            for trait in common.FORMAL_TRAITS for scenario in ['M2', 'M3']]
+            for trait in common.FORMAL_TRAITS for scenario in ['environment_holdout', 'joint_holdout']]
 
 
 def task_by_id(task_id: int) -> common.SplitTask:
@@ -63,7 +63,7 @@ def input_fingerprint(task: common.SplitTask) -> dict[str, Any]:
     inputs['priors'] = {name: common.sha256_file(prior_dir(task) / name)
                         for name in ['g_weight.npy', 'gxe_weight.npy', 'emmax_weight_audit.json']}
     inputs['implementation'] = {p.relative_to(ROOT).as_posix(): common.sha256_file(p)
-                               for folder in ['src', 'vendor/v15_architecture', 'scripts']
+                               for folder in ['src', 'vendor/architecture', 'scripts']
                                for p in sorted((ROOT / folder).glob('*.py'))}
     return inputs
 

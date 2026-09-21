@@ -1,4 +1,4 @@
-"""G2F full-V21 workflow for the locked 16,815-SNP panel."""
+"""G2F full-GEPNet workflow for the locked 16,815-SNP panel."""
 
 from .protocol import SELECTED_SNPS, SEED, TASKS, TRAITS
 

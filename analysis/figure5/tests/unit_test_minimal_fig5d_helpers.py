@@ -48,7 +48,7 @@ def source_rows(config: pd.DataFrame) -> pd.DataFrame:
 
 def test_gxe_assembler() -> None:
     config = pd.read_csv(
-        ROOT / "config/FIP_FIG5_CANDIDATE_GALLERY_V37.csv",
+        ROOT / "config/FIP_FIG5_CANDIDATE_GALLERY.csv",
         low_memory=False, keep_default_na=False,
     )
     gxe = config.loc[config["analysis"].eq("gxe_ih")].copy()
@@ -57,7 +57,7 @@ def test_gxe_assembler() -> None:
     with tempfile.TemporaryDirectory() as temporary:
         root = Path(temporary)
         (root / "config").mkdir()
-        config.to_csv(root / "config/FIP_FIG5_CANDIDATE_GALLERY_V37.csv", index=False)
+        config.to_csv(root / "config/FIP_FIG5_CANDIDATE_GALLERY.csv", index=False)
         old_dir = root / "results/fip_hgr/fig5d_background128_v35"
         new_dir = root / "results/fip_hgr/fig5_candidate_gallery_v37"
         old_dir.mkdir(parents=True)
@@ -71,7 +71,7 @@ def test_gxe_assembler() -> None:
             index=False,
         )
         subprocess.run([
-            sys.executable, str(ROOT / "src/assemble_fip_fig5d_gxe_v37.py"),
+            sys.executable, str(ROOT / "src/assemble_fip_fig5d_gxe.py"),
             "--root", str(root),
         ], check=True, capture_output=True, text=True)
         merged = pd.read_csv(

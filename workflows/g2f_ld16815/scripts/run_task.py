@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run one restart-safe full-V21 task on the exact GE-BiFormer LD16815 panel."""
+"""Run one restart-safe full-GEPNet task on the exact GE-BiFormer LD16815 panel."""
 
 from __future__ import annotations
 
@@ -58,12 +58,12 @@ def yield_expected(task: pd.Series, split_name: str) -> pd.DataFrame:
     split = pd.read_csv(Path(task["split_csv"]), low_memory=False).reset_index(drop=True)
     scenario = str(task.scenario)
     if split_name == "validation":
-        if scenario == "M2":
+        if scenario == "environment_holdout":
             indices = np.flatnonzero(split["split"].eq("inner_validation"))
         else:
             indices = np.flatnonzero(pd.to_numeric(split.fold).to_numpy(int) == 1)
         frame = master.iloc[indices].reset_index(drop=True)
-    elif scenario == "M2":
+    elif scenario == "environment_holdout":
         indices = np.flatnonzero(split["split"].eq("target_test"))
         frame = master.iloc[indices].reset_index(drop=True)
     else:
@@ -186,6 +186,12 @@ def main() -> None:
     parser.add_argument("--control-root", type=Path, required=True)
     parser.add_argument("--output-root", type=Path, required=True)
     parser.add_argument("--smoke", action="store_true")
+    parser.add_argument(
+        "--loss-lambda",
+        type=float,
+        default=0.75,
+        choices=[0.50, 0.60, 0.70, 0.75, 0.80, 0.90],
+    )
     parser.add_argument("--force", action="store_true")
     parser.add_argument("--keep-checkpoint", action="store_true")
     args = parser.parse_args()
@@ -214,7 +220,7 @@ def main() -> None:
 
     if str(task.scope) == "yield":
         manifest = pd.read_csv(
-            g2f_full_root / "yield_control/exgep_m2_m3_final2022_task_manifest.csv",
+            g2f_full_root / "yield_control/exgep_environment_holdout_joint_holdout_final2022_task_manifest.csv",
             low_memory=False,
         )
         source_task = one(manifest, "task_id", task.source_task_id)
@@ -224,7 +230,7 @@ def main() -> None:
         expected_validation = yield_expected(source_task, "validation")
         expected_test = yield_expected(source_task, "test")
         target_environment = (
-            str(source_task.target_label) if str(source_task.scenario) == "M2" else None
+            str(source_task.target_label) if str(source_task.scenario) == "environment_holdout" else None
         )
     else:
         manifest = pd.read_csv(
@@ -233,7 +239,7 @@ def main() -> None:
         source_task = one(manifest, "task_id", task.source_task_id)
         train = resolve_under(five_trait_root, source_task["historical_master_path"])
         split = resolve_under(five_trait_root, source_task["scenario_split_file"])
-        if str(source_task.scenario) == "M2":
+        if str(source_task.scenario) == "environment_holdout":
             test = resolve_under(five_trait_root, source_task["external_master_path"])
         else:
             test = runtime_external(five_trait_root, source_task, raw)
@@ -244,7 +250,7 @@ def main() -> None:
             resolve_under(five_trait_root, source_task["test_file"]), low_memory=False
         )
         target_environment = (
-            str(source_task.cluster_id) if str(source_task.scenario) == "M2" else None
+            str(source_task.cluster_id) if str(source_task.scenario) == "environment_holdout" else None
         )
 
     required = (
@@ -265,7 +271,7 @@ def main() -> None:
     command: list[object] = [
         sys.executable,
         "-u",
-        ROOT / "src/train_v21_ld16815.py",
+        ROOT / "src/train_ld_panel.py",
         "--train-csv",
         train,
         "--snp-root",
@@ -299,7 +305,9 @@ def main() -> None:
         "--architecture-mode",
         "full",
         "--pcc-loss-weight",
-        "1.5",
+        str(2 * args.loss_lambda),
+        "--global-mse-weight",
+        str(2 * (1 - args.loss_lambda)),
     ]
     if target_environment is not None:
         command.extend(("--target-env", target_environment))
@@ -312,7 +320,7 @@ def main() -> None:
                 "trait": str(task.trait),
                 "scenario": str(task.scenario),
                 "target_environment": str(task.target_environment),
-                "model": "V21-FULL-G2F-LD16815",
+                "model": "GEPNet-FULL-G2F-LD16815",
                 "n_snps": SELECTED_SNPS,
                 "same_panel_as_ge_biformer": True,
                 "smoke": bool(args.smoke),
@@ -366,7 +374,7 @@ def main() -> None:
     )
     trainer_metrics_path = raw / "metrics.json"
     if not trainer_metrics_path.is_file():
-        raise FileNotFoundError("V21 trainer metrics.json is missing")
+        raise FileNotFoundError("GEPNet trainer metrics.json is missing")
     trainer_metrics = json.loads(trainer_metrics_path.read_text(encoding="utf-8"))
     trainer_contract = {
         "n_snps": trainer_metrics.get("n_snps") == SELECTED_SNPS,
@@ -375,7 +383,7 @@ def main() -> None:
         "selected_snps": trainer_metrics.get("selected_snps") == SELECTED_SNPS,
     }
     if not all(trainer_contract.values()):
-        raise RuntimeError(f"V21 trainer contract failed: {trainer_contract}")
+        raise RuntimeError(f"GEPNet trainer contract failed: {trainer_contract}")
     shutil.copy2(trainer_metrics_path, destination / "trainer_metrics.json")
     history_source = next(
         (path for path in raw.glob("*.csv") if "history" in path.name.lower()), None
@@ -392,7 +400,7 @@ def main() -> None:
     metrics = {
         "status": "COMPLETE",
         "dataset": "G2F",
-        "model": "V21-FULL-G2F-LD16815",
+        "model": "GEPNet-FULL-G2F-LD16815",
         "model_mode": "FULL",
         "architecture_ablated": False,
         "run_id": int(task.run_id),
@@ -406,7 +414,7 @@ def main() -> None:
         "n_snps": SELECTED_SNPS,
         "same_panel_as_ge_biformer": True,
         "panel_csv_sha256": "65cde8f9b2d39932ddb5f3f3f3e943aebc2a020f0d0aa588cf4ec682bc3ff00a",
-        "full_v21_retrained": True,
+        "full_gepnet_retrained": True,
         "G_branch": True,
         "GxE_branch": True,
         "dominance_branch": True,
@@ -415,7 +423,9 @@ def main() -> None:
         "batch_size": BATCH_SIZE,
         "max_epochs": epochs,
         "early_patience": patience,
-        "loss": "1.5 MacroPCC + 0.5 MSE",
+        "loss_lambda": args.loss_lambda,
+        "pcc_loss_weight": 2 * args.loss_lambda,
+        "mse_loss_weight": 2 * (1 - args.loss_lambda),
         "checkpoint_selection": "maximum validation MacroPCC",
         "best_epoch": int(trainer_metrics["best_epoch"]),
         "best_validation_macro_pcc": float(

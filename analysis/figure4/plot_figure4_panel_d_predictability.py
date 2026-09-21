@@ -36,8 +36,8 @@ def main() -> None:
 
     rows = []
     files = [
-        ("EnvGen", "fig_data_FIP_EnvGen_M2.csv"),
-        ("G&EGen", "fig_data_FIP_GandEGen_M3.csv"),
+        ("EnvGen", "example_fip_environment_holdout_metrics.csv"),
+        ("G&EGen", "example_fip_joint_holdout_metrics.csv"),
     ]
     for protocol, filename in files:
         metrics = pd.read_csv(args.metrics_dir / filename)

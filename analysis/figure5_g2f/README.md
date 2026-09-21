@@ -14,9 +14,9 @@ with another prediction model. It requires the full model-ready G2F inputs and
 trained checkpoint expected by the supplied scripts.
 
 ```bash
-PYTHON_BIN=python bash tests/run_g2f_fig5_v38_pre_submit.sh
-bash scripts/submit_g2f_fig5_v38_benchmark.sh
-bash scripts/submit_g2f_fig5_v38.sh
+PYTHON_BIN=python bash tests/run_g2f_fig5_pre_submit.sh
+bash scripts/submit_g2f_fig5_benchmark.sh
+bash scripts/submit_g2f_fig5.sh
 ```
 
 The pre-submit command compiles the selected sources, checks the required

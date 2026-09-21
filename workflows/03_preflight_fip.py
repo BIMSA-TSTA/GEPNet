@@ -30,7 +30,7 @@ def run(splits_only=False, require_priors=False, prior_scope='all', smoke_trait=
     frames = {t.task_id: common.load_split_frames(t) for t in tasks}
     for trait in common.FORMAL_TRAITS:
         for target in common.FORMAL_ENVIRONMENTS:
-            folds = [t for t in tasks if t.trait == trait and t.scenario == 'M3' and t.target_environment == target]
+            folds = [t for t in tasks if t.trait == trait and t.scenario == 'joint_holdout' and t.target_environment == target]
             if not folds:
                 continue
             if len(folds) != 3:

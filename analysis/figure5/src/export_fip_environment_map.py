@@ -100,7 +100,7 @@ def main() -> None:
 
     root = args.root.resolve()
     selection_path = (
-        args.selection_csv or root / "config/FIP_FIG5_CANDIDATE_GALLERY_V37.csv"
+        args.selection_csv or root / "config/FIP_FIG5_CANDIDATE_GALLERY.csv"
     ).resolve()
     selection = pd.read_csv(selection_path, low_memory=False, keep_default_na=False)
     factors = (

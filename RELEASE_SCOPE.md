@@ -1,25 +1,23 @@
 # Release scope
 
-Version 1.2.0 is the unified FIP and G2F GEPNet release.
+GEPNet v1.2.0 is a unified FIP and G2F research-software release.
 
 Included:
 
-- complete released FIP workflow and frozen split files;
-- formal full-SNP G2F V21 workflow for 427,478 SNPs and 55 M2/M3 tasks;
-- supplementary G2F LD16,815 workflow;
-- G2F five-trait seed-3407 split indices and specification;
-- selected FIP Figure 4 and FIP/G2F Figure 5 workflows;
-- installable commands for FIP, G2F full-SNP and G2F LD training;
-- GEPNet-only held-out metric summaries.
+- FIP preparation, split audit, association weights, loss search, training and
+  held-out evaluation;
+- G2F training for the complete 427,478-SNP input;
+- supplementary G2F training for the 16,815-SNP LD panel;
+- fixed seed-3407 FIP and G2F split definitions;
+- eight controlled FIP component-ablation variants;
+- selected variance-component and interpretability workflows;
+- installable command-line entry points and package tests.
 
-Excluded:
+Not included:
 
-- V18 and V25 controlled comparison models;
-- component-ablation and baseline-model workflows;
-- external-model comparison and comparison-plotting code;
-- large genotype/phenotype inputs, prior arrays, predictions and checkpoints.
+- baseline-model and external-model comparison workflows;
+- large genotype matrices, phenotype and environment tables;
+- trained checkpoints, prediction outputs and task-specific prior arrays.
 
-The formal G2F model is `V21_RES_GQ_EKV`. Server evidence confirmed 427,478
-SNPs and 55 completed tasks. Historical raw metrics may retain an obsolete
-base-trainer `model` label; the V21 wrapper's `model_name` and
-`architecture_audit` fields are authoritative.
+The public workflow names describe their function and input panel rather than
+internal experiment iterations.

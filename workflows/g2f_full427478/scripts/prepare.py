@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create the frozen 55-task full-SNP G2F V21 run manifest."""
+"""Create the frozen 55-task full-SNP G2F GEPNet run manifest."""
 
 from __future__ import annotations
 
@@ -39,24 +39,24 @@ def main() -> None:
         {
             "array_index": task_map["global_index"].astype(int),
             "g2f_index": task_map["global_index"].astype(int),
-            "variant": "V21_RES_GQ_EKV",
+            "variant": "full_snp_gepnet",
             "trait": task_map["trait"].astype(str),
             "scenario": task_map["scenario"].astype(str),
             "seed": 3407,
         }
     )
-    manifest.to_csv(control / "v21_full427478_run_manifest.csv", index=False)
+    manifest.to_csv(control / "gepnet_full427478_run_manifest.csv", index=False)
     report = {
         "status": "PASS",
         "dataset": "G2F",
-        "variant": "V21_RES_GQ_EKV",
+        "variant": "full_snp_gepnet",
         "n_snps": 427478,
         "seed": 3407,
         "tasks": 55,
-        "M2": 50,
-        "M3": 5,
+        "environment_holdout": 50,
+        "joint_holdout": 5,
         "traits": ["GY", "PH", "FT", "GTW", "GM"],
-        "loss": "1.5 MacroPCC + 0.5 MSE",
+        "loss": "paired PCC/MSE validation search",
     }
     (control / "PREPARE_REPORT.json").write_text(
         json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8"

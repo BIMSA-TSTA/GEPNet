@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# vendored from v15_pcc3_component_ablation_fip_g2f_m2_m3_seed3407 (Fig5: D enabled)
+# vendored from v15_pcc3_component_ablation_fip_g2f_environment_holdout_joint_holdout_seed3407 (Fig5: D enabled)
 from __future__ import annotations
 from argparse import Namespace
 from pathlib import Path
@@ -8,7 +8,7 @@ import pandas as pd
 import torch
 from component_model import instantiate_component
 
-ARCHITECTURE_DIR = Path(__file__).resolve().parents[1] / "vendor/v15_architecture"
+ARCHITECTURE_DIR = Path(__file__).resolve().parents[1] / "vendor/architecture"
 
 def build_chromosome_blocks(snp_index: pd.DataFrame, n_snps: int, block_size: int):
     if block_size <= 0: raise ValueError("block_size must be positive")

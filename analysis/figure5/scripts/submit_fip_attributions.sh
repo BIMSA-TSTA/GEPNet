@@ -15,7 +15,7 @@ A=${A%%;*}
 B=$(sbatch --parsable \
   --output="$FIG5_LOGDIR/panel_b_%j.out" --error="$FIG5_LOGDIR/panel_b_%j.err" \
   --export=ALL,FIG5_ROOT="$FIG5_ROOT",PYTHON_BIN="$PYTHON_BIN" \
-  "$FIG5_ROOT/slurm/v17_fip_environment_shap.slurm")
+  "$FIG5_ROOT/slurm/fip_environment_shap.slurm")
 B=${B%%;*}
 echo "panel_A_gradient_shap=$A"
 echo "panel_B_environment_shap=$B"

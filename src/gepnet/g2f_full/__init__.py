@@ -1,6 +1,6 @@
-"""Full 427,478-SNP G2F V21 training implementation."""
+"""Full 427,478-SNP G2F GEPNet training implementation."""
 
-MODEL_VARIANT = "V21_RES_GQ_EKV"
+MODEL_VARIANT = "full_snp_gepnet"
 EXPECTED_SNPS = 427_478
 SEED = 3407
 TASKS = 55

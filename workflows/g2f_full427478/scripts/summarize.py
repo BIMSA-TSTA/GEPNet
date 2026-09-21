@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Summarize GEPNet V21's own full-SNP G2F test metrics."""
+"""Summarize GEPNet GEPNet's own full-SNP G2F test metrics."""
 
 from __future__ import annotations
 
@@ -31,7 +31,7 @@ def main() -> None:
     for task in task_map.itertuples(index=False):
         path = (
             output_root
-            / "runs/V21_RES_GQ_EKV"
+            / "runs/full_snp_gepnet"
             / str(task.scenario).lower()
             / str(task.trait)
             / f"{int(task.global_index):03d}/predictions_test.csv"
@@ -53,7 +53,7 @@ def main() -> None:
     task_metrics = pd.DataFrame(rows)
     summary_dir = output_root / "summary"
     summary_dir.mkdir(parents=True, exist_ok=True)
-    task_metrics.to_csv(summary_dir / "v21_full427478_task_metrics.csv", index=False)
+    task_metrics.to_csv(summary_dir / "gepnet_full427478_task_metrics.csv", index=False)
     summaries: list[dict[str, object]] = []
     if not task_metrics.empty:
         for (trait, scenario), group in task_metrics.groupby(["trait", "scenario"]):
@@ -69,16 +69,16 @@ def main() -> None:
                 row[f"{metric}_sd"] = float(values.std(ddof=1)) if len(values) > 1 else np.nan
             summaries.append(row)
     pd.DataFrame(summaries).to_csv(
-        summary_dir / "v21_full427478_trait_scenario_metrics.csv", index=False
+        summary_dir / "gepnet_full427478_trait_scenario_metrics.csv", index=False
     )
     complete = sum(
         1
-        for path in (output_root / "runs/V21_RES_GQ_EKV").rglob("COMPLETE")
+        for path in (output_root / "runs/full_snp_gepnet").rglob("COMPLETE")
         if path.read_text(encoding="utf-8").strip() == "PASS"
-    ) if (output_root / "runs/V21_RES_GQ_EKV").exists() else 0
+    ) if (output_root / "runs/full_snp_gepnet").exists() else 0
     report = {
         "status": "PASS" if complete == 55 and not missing else "INCOMPLETE",
-        "variant": "V21_RES_GQ_EKV",
+        "variant": "full_snp_gepnet",
         "n_snps": 427478,
         "expected_tasks": 55,
         "complete_tasks": complete,

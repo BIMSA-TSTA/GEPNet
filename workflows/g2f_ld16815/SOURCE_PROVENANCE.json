@@ -1,18 +1,13 @@
 {
-  "status": "LOCKED",
-  "v21_reference_package": "v21_ablation_g2f_overall_8way_5traits_m2_m3_seed3407_patience5",
-  "v21_full_implementation_basis": "The validated V21 ablation class with no component removed; adapted to expose a single FULL mode",
-  "task_identity_source": "GE_BiFormer_G2F_LD16815_Featurize_seed3407_v1/state/run_manifest_55.csv",
-  "panel_identity_source": "G2F_LD16815_CPU_panel_builder_seed3407_v1/outputs/panels/ld16815/PANEL_IDENTITY.json",
-  "source_hashes": {
-    "v21_ablation_model.py": "e5adaf1cf714ed481fbdf5548f0b10a77bf5f9792506ce04b3cc948219c17f23",
-    "v21_epoch.py": "65b20ad80b96267d70e1e932bcfaa1ac4d0400e6ca6bc4064f3163be87746daa",
-    "g2f_common.py": "2e92f9a4a726984dce4b935b64fedeef8edaccfe3aac43ff0d184a2fa6b5e12d",
-    "train_newloss_latest_external_weights.py": "5fe820aeea08cd5e68f054fb46f9c484b851cb081cfda356998f155f87665011",
-    "train_predict_v13_b123_pseudom3_refit.py": "e0eb7d60d6974d2187766182c76c7b0e199c5f5e454cf6170c438abaf7ff5f2d",
-    "train_predict_v15_cross_attention_pseudom3_refit.py": "fcf9dc0668562f3116abae781915740239743997a226b34607551726522e31de",
-    "train_predict_v15_fusion_ablation.py": "14a2e3b828ffac84a7a01155a49db7b76e8d959445e2339564934fbf53174e85",
-    "train_predict_v15_teacher_ordergate.py": "5c5069d4f9bc8fa4857655f79da1c54ae99b2769ce59e8467f8450b40c527e18",
-    "ge_biformer_run_manifest_55.csv": "9e3dfc498ce386d228c15970231a87280c415ad0a7745fc1628833c35e30cab7"
+  "status": "PUBLIC_RELEASE",
+  "dataset": "G2F",
+  "genotype_input": "supplementary 16815-SNP LD panel",
+  "split_seed": 3407,
+  "task_count": 55,
+  "loss_search": {
+    "loss_lambda": [0.50, 0.60, 0.70, 0.75, 0.80, 0.90],
+    "pcc_weight": "2 * loss_lambda",
+    "mse_weight": "2 * (1 - loss_lambda)",
+    "selection_metric": "validation_macro_pcc"
   }
 }

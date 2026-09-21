@@ -4,10 +4,28 @@ import math
 
 LOSS_FIELDS = ('pcc_loss_weight', 'mse_loss_weight')
 GRID_FIELD = 'loss_lambda'
+METHODS_LOSS_LAMBDAS = (0.50, 0.60, 0.70, 0.75, 0.80, 0.90)
 SCORE_FIELDS = {
     'validation_rmse': 'best_validation_rmse',
     'validation_macro_pcc': 'validation_macro_pcc',
 }
+
+
+def loss_weights(loss_lambda):
+    """Return the paired weights defined by the Methods section."""
+    value = float(loss_lambda)
+    if not math.isfinite(value) or not 0.0 < value < 1.0:
+        raise ValueError('loss_lambda must be finite and strictly between zero and one')
+    return {
+        GRID_FIELD: value,
+        'pcc_loss_weight': 2.0 * value,
+        'mse_loss_weight': 2.0 * (1.0 - value),
+    }
+
+
+def methods_loss_candidates():
+    """Return the six paired candidates; this is not a Cartesian product."""
+    return [loss_weights(value) for value in METHODS_LOSS_LAMBDAS]
 
 
 def loss_grid_parameters(base, grid):
@@ -26,14 +44,7 @@ def loss_grid_parameters(base, grid):
         raise ValueError('loss_lambda values must be finite numbers strictly between zero and one')
     if len(set(values)) != len(values):
         raise ValueError(f'Duplicate candidates: {GRID_FIELD}')
-    return [
-        {
-            **base,
-            'pcc_loss_weight': 2.0 * float(loss_lambda),
-            'mse_loss_weight': 2.0 * (1.0 - float(loss_lambda)),
-        }
-        for loss_lambda in values
-    ]
+    return [{**base, **loss_weights(loss_lambda)} for loss_lambda in values]
 
 
 def validation_score(summary, checkpoint_metric):

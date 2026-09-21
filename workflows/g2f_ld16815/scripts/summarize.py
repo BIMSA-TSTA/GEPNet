@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Summarize 55 full-V21 LD16815 tasks and audit missing/non-finite results."""
+"""Summarize 55 full-GEPNet LD16815 tasks and audit missing/non-finite results."""
 
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ def atomic_csv(frame: pd.DataFrame, path: Path) -> None:
 
 
 def population_sd(values: pd.Series) -> float:
-    """Return finite population SD; a one-task M3 cell therefore has SD=0."""
+    """Return finite population SD; a one-task joint_holdout cell therefore has SD=0."""
     return float(np.std(values.to_numpy(dtype=float), ddof=0))
 
 
@@ -123,7 +123,7 @@ def main() -> None:
     )
     atomic = pd.DataFrame(rows, columns=atomic_columns).sort_values("run_id")
     summary_root = output_root / "summary"
-    atomic_csv(atomic, summary_root / "v21_g2f_ld16815_atomic_55.csv")
+    atomic_csv(atomic, summary_root / "gepnet_g2f_ld16815_atomic_55.csv")
     atomic_csv(
         pd.DataFrame(missing, columns=("run_id", "expected_path")),
         summary_root / "missing_runs.csv",
@@ -155,8 +155,8 @@ def main() -> None:
         )
     else:
         cells, overall = pd.DataFrame(), pd.DataFrame()
-    atomic_csv(cells, summary_root / "v21_g2f_ld16815_10cells.csv")
-    atomic_csv(overall, summary_root / "v21_g2f_ld16815_overall_by_scenario.csv")
+    atomic_csv(cells, summary_root / "gepnet_g2f_ld16815_10cells.csv")
+    atomic_csv(overall, summary_root / "gepnet_g2f_ld16815_overall_by_scenario.csv")
     tables_finite = all(
         np.isfinite(frame.select_dtypes(include=[np.number]).to_numpy(float)).all()
         for frame in (atomic, cells, overall)

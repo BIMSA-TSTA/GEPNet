@@ -158,7 +158,7 @@ def load_g2f_model(
     assembly = read_json(res / "assembly.json")
     device = choose_device()
     trainer = _load_vendor_module(
-        root, "fig5_g2f_trainer", "vendor/g2f_trainer/train_v15_latest_external_weights.py"
+        root, "fig5_g2f_trainer", "vendor/g2f_trainer/train_with_external_weights.py"
     )
     args = _namespace_from_dict(assembly["args"])
     for name, default in (

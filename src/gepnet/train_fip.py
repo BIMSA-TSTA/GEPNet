@@ -1,5 +1,5 @@
 """Public GEPNet training entry point; internal checkpoint keys are preserved."""
-from .fip_training_v21 import run_cli
+from .fip_training import run_cli
 
 
 def main() -> None:

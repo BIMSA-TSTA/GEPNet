@@ -8,6 +8,6 @@
 set -euo pipefail
 export PYTHONHASHSEED=3407 OMP_NUM_THREADS=4 MKL_NUM_THREADS=4
 : "${FIG5_ROOT:?}" "${PYTHON_BIN:?}"
-exec "$PYTHON_BIN" -u "$FIG5_ROOT/src/plot_fip_fig5_final_v43.py" \
+exec "$PYTHON_BIN" -u "$FIG5_ROOT/src/plot_fip_fig5_final.py" \
   --root "$FIG5_ROOT" --dpi 600 --environment-top-n 15 \
-  --selection-csv "$FIG5_ROOT/config/FIP_FIG5_CANDIDATE_GALLERY_V37.csv"
+  --selection-csv "$FIG5_ROOT/config/FIP_FIG5_CANDIDATE_GALLERY.csv"

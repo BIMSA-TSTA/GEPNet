@@ -1,0 +1,36 @@
+{
+  "trait": "GM",
+  "trait_slug": "grain_moisture",
+  "scenario": "environment_holdout",
+  "task_id": "grain_moisture__environment_holdout__cluster_05",
+  "cluster_id": "cluster_05",
+  "seed": 3407,
+  "train_n": 56205,
+  "validation_n": 9915,
+  "test_n": 4573,
+  "train_hybrid_n": 3714,
+  "validation_hybrid_n": 2918,
+  "test_hybrid_n": 1873,
+  "train_environment_n": 102,
+  "validation_environment_n": 102,
+  "test_environment_n": 7,
+  "test_environment_list": [
+    "IAH4_2021",
+    "NEH1_2020",
+    "NEH2_2015",
+    "NEH2_2021",
+    "NEH3_2015",
+    "NEH3_2021",
+    "SDH1_2015"
+  ],
+  "missing_target_excluded_n": 0,
+  "unmatched_identity_n": 0,
+  "leakage_check": {
+    "train_test_environment_overlap": 0,
+    "validation_test_environment_overlap": 0,
+    "historical_test_hybrid_overlap": null,
+    "passed": true
+  },
+  "source_yield_split": "yield_slim:environment_holdout_splits/splits/cluster_05/scenario_split.csv",
+  "source_yield_split_sha256": "b79b33d6aee1f89eb551d12c2034cba84cb763b36b946f037c0d5edf4e6ceb7f"
+}

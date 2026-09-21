@@ -3,13 +3,13 @@ set -euo pipefail
 
 PACKAGE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PYTHON_BIN="${PYTHON_BIN:-/home/dcyang/.conda/envs/ge_dl/bin/python}"
-OUTPUT_ROOT="${OUTPUT_ROOT:-/home/dcyang/g+e/GE_model_three_model_comparison/outputs/paper109/v21_g2f_ld16815_samepanel_5traits_m2_m3_seed3407}"
+OUTPUT_ROOT="${OUTPUT_ROOT:-/home/dcyang/g+e/GE_model_three_model_comparison/outputs/paper109/gepnet_g2f_ld16815_samepanel_5traits_environment_holdout_joint_holdout_seed3407}"
 SMOKE_OUTPUT_ROOT="${SMOKE_OUTPUT_ROOT:-$OUTPUT_ROOT/smoke}"
 FIVE_TRAIT_ROOT="${FIVE_TRAIT_ROOT:-/home/dcyang/g+e/GE_model_three_model_comparison/deployments/five_trait_g2f7_20260808_235420/exgep_g2f_five_trait_server_complete_unlocked}"
-G2F_FULL_ROOT="${G2F_FULL_ROOT:-/home/dcyang/g+e/GE_model_three_model_comparison/outputs/paper109/g2f_m2_m3_7models_seed3407}"
+G2F_FULL_ROOT="${G2F_FULL_ROOT:-/home/dcyang/g+e/GE_model_three_model_comparison/outputs/paper109/g2f_environment_holdout_joint_holdout_7models_seed3407}"
 PANEL_ROOT="${PANEL_ROOT:-/home/dcyang/g+e/G2F_LD16815_CPU_panel_builder_seed3407_v1/outputs/panels/ld16815}"
 THROTTLE="${THROTTLE:-4}"
-LOG_ROOT="${LOG_ROOT:-/home/dcyang/g+e/slurm_logs/v21_g2f_ld16815_samepanel}"
+LOG_ROOT="${LOG_ROOT:-/home/dcyang/g+e/slurm_logs/gepnet_g2f_ld16815_samepanel}"
 
 mkdir -p "$OUTPUT_ROOT" "$SMOKE_OUTPUT_ROOT" "$LOG_ROOT"
 bash "$PACKAGE_ROOT/tests/run_tests.sh"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# vendored from v15_pcc3_component_ablation_fip_g2f_m2_m3_seed3407 (Fig5: D enabled)
+# vendored from v15_pcc3_component_ablation_fip_g2f_environment_holdout_joint_holdout_seed3407 (Fig5: D enabled)
 """V15 component ablations with dominance (D) and heterozygosity (H) retained.
 
 Baseline = V15-Dosage-ConcatLinearFusion-ThenFusedCA with Dominance removed and
@@ -37,7 +37,7 @@ def _load(architecture_dir: Path):
     architecture_dir = Path(architecture_dir).resolve()
     if not architecture_dir.is_dir(): raise FileNotFoundError(architecture_dir)
     if str(architecture_dir) not in sys.path: sys.path.insert(0, str(architecture_dir))
-    import train_predict_v15_fusion_ablation as fusion
+    import fusion_model as fusion
     return fusion
 
 def configure(fusion: Any, args: Any, mode: str) -> None:
