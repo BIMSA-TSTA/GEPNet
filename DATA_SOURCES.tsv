@@ -1,0 +1,15 @@
+dataset	resource	url	role
+FIP	Field Phenotyping Platform FIP 1.0	https://doi.org/10.1093/gigascience/giaf051	FIP field phenotypes and environment source
+FIP/GABI	90K wheat SNP array (Wang et al.)	https://doi.org/10.1111/pbi.12183	Marker platform reference
+GABI	GABI-WHEAT (Gogna et al.)	https://doi.org/10.1038/s41597-022-01651-5	GABI supplementary panel and source for matched wheat genotype resources
+G2F	2014–2017 data descriptor (McFarland et al.)	https://doi.org/10.1186/s13104-020-4922-8	Manuscript data source reference
+G2F	2018–2019 data descriptor (Lima et al.)	https://doi.org/10.1186/s12863-023-01129-2	Manuscript data source reference
+G2F	Official G2F data releases	https://www.genomes2fields.org/resources/	Season archive index, including genotype resources
+G2F	2015 field season	https://doi.org/10.25739/erxg-yn49	Historical source archive
+G2F	2016 field season	https://doi.org/10.25739/yjnh-kt21	Historical source archive
+G2F	2017 field season	https://doi.org/10.25739/w560-2114	Historical source archive
+G2F	2018 field season	https://doi.org/10.25739/anqq-sg86	Historical source archive
+G2F	2019 field season	https://doi.org/10.25739/t651-yy97	Historical source archive
+G2F	2020 field season	https://doi.org/10.25739/hzzs-a865	Historical source archive
+G2F	2021 field season	https://doi.org/10.25739/5ae3-sw62	Historical source archive
+G2F	2022 field season	https://doi.org/10.25739/3d3g-pe51	External G&E test season

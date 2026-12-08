@@ -1,0 +1,236 @@
+Category	Module	Role	Format	Task	Path
+Archive documentation	Archive root	Citation metadata	CFF		CITATION.cff
+Archive documentation	Archive root	Data-source references	TSV		DATA_SOURCES.tsv
+Archive documentation	Archive root	File index	TSV		FILE_INDEX.tsv
+Archive documentation	Archive root	License	License		LICENSE
+Archive documentation	Archive root	Archive overview	MD		README.md
+Archive documentation	Archive root	Integrity manifest	TXT		SHA256SUMS.txt
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/annotation/ld_locus_audit.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/audit_maximum_null_bh.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/calibration/attribution_common.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/calibration/environment_contract.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/calibration/export_figure_data.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/calibration/export_fip_background_ih.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/calibration/export_record_ih.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/calibration/record_maximum_score.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/calibration/select_representatives.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/calibration/three_stage_calibration.py
+Analysis	Attribution and annotation	Source code	PY		analysis/05_interpretability/figures/plot_figure_5_and_s5_interactions.py
+Analysis	Attribution and annotation	Table	CSV		analysis/05_interpretability/inputs/g2f_environment_features_24x34.csv
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/plot_figure_s6.py
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/src/design.py
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/src/ridge_ih.py
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/src/run_correlated_paired_three_stage.py
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/src/run_env15_ab.py
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/src/run_panel_c_gepnet.py
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/src/run_standard_grid.py
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/src/run_task.py
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/src/selection.py
+Analysis	HSS-IH validation	Source code	PY		analysis/06_hss_ih_validation/src/two_stage.py
+Data	FIP	Consolidated CV split summaries (all tasks)	JSON	All FIP tasks	data/FIP/fip_split_summaries.json
+Data	FIP	Consolidated CV split assignments (all tasks)	CSV	All FIP tasks	data/FIP/fip_splits.csv
+Data	FIP	Task manifest	CSV		data/FIP/fip_task_manifest.csv
+Data	FIP	Phenotypic records	CSV		data/FIP/phenotypes.csv
+Data	FIP	Environmental features or schema	JSON		data/FIP/wheat_preparation/server_ready/environment_feature_schema.json
+Data	FIP	Environmental features or schema	CSV		data/FIP/wheat_preparation/server_ready/environment_features_raw.csv
+Data	FIP	Genotype matrix	NPZ		data/FIP/wheat_preparation/server_ready/genotype_mapped_only/genotype_allele2_count.npz
+Data	FIP	Genotype matrix	NPZ		data/FIP/wheat_preparation/server_ready/genotype_mapped_only/genotype_category_id_strict.npz
+Data	FIP	Genotype index or preprocessing metadata	CSV		data/FIP/wheat_preparation/server_ready/genotype_mapped_only/material_id_index.csv
+Data	FIP	Genotype index or preprocessing metadata	CSV		data/FIP/wheat_preparation/server_ready/genotype_mapped_only/snp_index.csv
+Data	G2F	Environmental features or schema	JSON		data/G2F/environment/environment_feature_definition.json
+Data	G2F	Environmental features or schema	CSV		data/G2F/environment/environment_features_external2022.csv
+Data	G2F	Environmental features or schema	CSV		data/G2F/environment/environment_features_historical.csv
+Data	G2F	Consolidated 55-task G2F split index arrays	NPZ	All 55 G2F tasks	data/G2F/g2f_splits_55.npz
+Data	G2F	Task manifest	CSV		data/G2F/run_manifest_55.csv
+Data	G2F	Phenotypic records	CSV	G&E	data/G2F/traits/FT/external_g_and_e.csv
+Data	G2F	Phenotypic records	CSV		data/G2F/traits/FT/historical.csv
+Data	G2F	Phenotypic records	CSV	G&E	data/G2F/traits/GM/external_g_and_e.csv
+Data	G2F	Phenotypic records	CSV		data/G2F/traits/GM/historical.csv
+Data	G2F	Phenotypic records	CSV	G&E	data/G2F/traits/GTW/external_g_and_e.csv
+Data	G2F	Phenotypic records	CSV		data/G2F/traits/GTW/historical.csv
+Data	G2F	Phenotypic records	CSV	G&E	data/G2F/traits/GY/external_g_and_e.csv
+Data	G2F	Phenotypic records	CSV		data/G2F/traits/GY/historical.csv
+Data	G2F	Phenotypic records	CSV	G&E	data/G2F/traits/PH/external_g_and_e.csv
+Data	G2F	Phenotypic records	CSV		data/G2F/traits/PH/historical.csv
+Data	GABI	Genotype index or preprocessing metadata	CSV		data/GABI/data/gabi/genotype/fip16815_snp_index.csv
+Data	GABI	Genotype matrix	NPY		data/GABI/data/gabi/genotype/gabi372_fip16815_dosage.npy
+Data	GABI	Genotype index or preprocessing metadata	CSV		data/GABI/data/gabi/genotype/gabi372_fip16815_marker_call_audit.csv
+Data	GABI	Genotype index or preprocessing metadata	CSV		data/GABI/data/gabi/genotype/gabi372_material_index.csv
+Data	GABI	Environmental features or schema	CSV		data/GABI/env_inputs/gabi_environment_features_fig23.csv
+Data	GABI	Consolidated split assignments (all tasks)	CSV	All GABI tasks	data/GABI/gabi_splits.csv
+Data	GABI	Task manifest	CSV		data/GABI/manifests/gabi_fig23_tasks.csv
+Data	GABI	Task manifest	CSV		data/GABI/manifests/gabi_temporal_tasks.csv
+Data	GABI	Phenotypic records	CSV		data/GABI/phenotypes.csv
+Data	Shared	Reconstructs per-task split CSV/JSON directories	Python		data/materialize_splits.py
+Figures	Figures 2 and 3	Source code	PY		figures/Figure_2_3/aggregate_baseline_metrics.py
+Figures	Figures 2 and 3	Source code	PY		figures/Figure_2_3/plot_performance.py
+Figures	Figure 4	Source code	R		figures/Figure_4/fit_variance_components.R
+Figures	Figure 4	Source code	PY		figures/Figure_4/plot_ablation.py
+Figures	Figure 4	Source code	PY		figures/Figure_4/plot_predictability.py
+Figures	Figure 4	Source code	PY		figures/Figure_4/plot_variance_components.py
+Figures	Figure S4	Source code	PY		figures/Figure_S4/summarize_matched_panel.py
+Figures	Figure S7	Source code	PY		figures/Figure_S7/plot_main_gwas_qq_fip_g2f.py
+Figures	Figures S1–S3	Source code	PY		figures/Figures_S1_S3/export_gabi_fold_sizes.py
+Installable software	Installation and release metadata	Release metadata	CFF		software/GEPNet-1.2.0/CITATION.cff
+Installable software	Installation and release metadata	Documentation	License		software/GEPNet-1.2.0/LICENSE
+Installable software	Installation and release metadata	Configuration or metadata	IN		software/GEPNet-1.2.0/MANIFEST.in
+Installable software	Release configuration	Table	CSV		software/GEPNet-1.2.0/config/fip_task_manifest_with_height_max_growth_rate.csv
+Installable software	Release configuration	Configuration or metadata	JSON		software/GEPNet-1.2.0/config/grid_search.json
+Installable software	Release configuration	Configuration or metadata	JSON		software/GEPNet-1.2.0/config/historical_reproduction.json
+Installable software	Release configuration	Configuration or metadata	JSON		software/GEPNet-1.2.0/config/training_macro_pcc.json
+Installable software	Installation and release metadata	Configuration or metadata	TOML		software/GEPNet-1.2.0/pyproject.toml
+Installable software	Installation and release metadata	Release metadata	TXT		software/GEPNet-1.2.0/requirements.txt
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/__init__.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/ablation_contract.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/ablation_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/cli.py
+Installable software	Package source	Table	CSV		software/GEPNet-1.2.0/src/gepnet/config/fip_task_manifest_with_height_max_growth_rate.csv
+Installable software	Package source	Configuration or metadata	JSON		software/GEPNet-1.2.0/src/gepnet/config/grid_search.json
+Installable software	Package source	Configuration or metadata	JSON		software/GEPNet-1.2.0/src/gepnet/config/historical_reproduction.json
+Installable software	Package source	Configuration or metadata	JSON		software/GEPNet-1.2.0/src/gepnet/config/training_macro_pcc.json
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/fip_common.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/fip_model_adapter.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/fip_training.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/__init__.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/g2f_common.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/protocol.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/train_ld_panel.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/training_epoch.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/vendor/__init__.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/vendor/g2f_trainer/__init__.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/vendor/g2f_trainer/architecture/__init__.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/vendor/g2f_trainer/architecture/base_genotype_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/vendor/g2f_trainer/architecture/cross_attention_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/vendor/g2f_trainer/architecture/fusion_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/vendor/g2f_trainer/architecture/ordered_gate_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f/vendor/g2f_trainer/train_with_external_weights.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/__init__.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/g2f_common.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/train_full.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/training_epoch.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/vendor/__init__.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/vendor/g2f_trainer/__init__.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/vendor/g2f_trainer/architecture/__init__.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/vendor/g2f_trainer/architecture/base_genotype_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/vendor/g2f_trainer/architecture/cross_attention_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/vendor/g2f_trainer/architecture/fusion_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/vendor/g2f_trainer/architecture/ordered_gate_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/g2f_full/vendor/g2f_trainer/train_with_external_weights.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/gwas_fip.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/loss_grid.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/paths.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/preprocessing_fip.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/reproduction.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/search_g2f_loss.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/train_fip.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/training_epoch.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/vendor/architecture/base_genotype_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/vendor/architecture/cross_attention_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/vendor/architecture/fusion_model.py
+Installable software	Package source	Source code	PY		software/GEPNet-1.2.0/src/gepnet/vendor/architecture/ordered_gate_model.py
+Installable software	Release tests and fixtures	Table	CSV		software/GEPNet-1.2.0/tests/fixtures/example_fip_environment_holdout_metrics.csv
+Installable software	Release tests and fixtures	Table	CSV		software/GEPNet-1.2.0/tests/fixtures/example_fip_joint_holdout_metrics.csv
+Installable software	Release tests and fixtures	Table	CSV		software/GEPNet-1.2.0/tests/fixtures/variance_components_fip5.csv
+Installable software	Release tests and fixtures	Source code	PY		software/GEPNet-1.2.0/tests/package/test_fip_ablation_release.py
+Installable software	Release tests and fixtures	Source code	PY		software/GEPNet-1.2.0/tests/package/test_installable_package.py
+Installable software	Vendored source	Source code	PY		software/GEPNet-1.2.0/vendor/architecture/base_genotype_model.py
+Installable software	Vendored source	Source code	PY		software/GEPNet-1.2.0/vendor/architecture/cross_attention_model.py
+Installable software	Vendored source	Source code	PY		software/GEPNet-1.2.0/vendor/architecture/fusion_model.py
+Installable software	Vendored source	Source code	PY		software/GEPNet-1.2.0/vendor/architecture/ordered_gate_model.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/fip/align_wheat_ids.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/fip/build_wheat_dosage_012.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/fip/fip_training_common.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/fip/generate_wheat_holdout_splits.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/fip/prepare_wheat_environment.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/fip/prepare_wheat_genotype.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/fip/prepare_wheat_master_table.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/fip/validate_holdout_splits.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/fip/wheat_prep_common.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/g2f/prepare_canonical_data.py
+Study workflows	Data preparation	Source code	PY		workflows/01_data_preparation/gabi/summarize_gabi_fold_sizes.py
+Study workflows	Association weighting	Source code	PY		workflows/02_association_weighting/fip/build_trainonly_emmax_weights.py
+Study workflows	Association weighting	Source code	PY		workflows/02_association_weighting/fip/wheat_nucleotide_baseline_common.py
+Study workflows	Association weighting	Source code	PY		workflows/02_association_weighting/g2f/inputs.py
+Study workflows	Association weighting	Source code	PY		workflows/02_association_weighting/g2f/null_model.py
+Study workflows	Association weighting	Source code	PY		workflows/02_association_weighting/g2f/run_g2f_full_gwas.py
+Study workflows	Association weighting	Source code	PY		workflows/02_association_weighting/g2f/scan.py
+Study workflows	Model training and evaluation	Table	CSV		workflows/03_model_training/fip_gepnet/config/fip_task_manifest_with_height_max_growth_rate.csv
+Study workflows	Model training and evaluation	Configuration or metadata	JSON		workflows/03_model_training/fip_gepnet/config/grid_search.json
+Study workflows	Model training and evaluation	Configuration or metadata	JSON		workflows/03_model_training/fip_gepnet/config/historical_reproduction.json
+Study workflows	Model training and evaluation	Configuration or metadata	JSON		workflows/03_model_training/fip_gepnet/config/training_macro_pcc.json
+Study workflows	Model training and evaluation	Release metadata	TXT		workflows/03_model_training/fip_gepnet/requirements.txt
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/scripts/audit_splits.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/scripts/check_results.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/scripts/grid_search.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/scripts/preflight.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/scripts/run_task.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/scripts/validate_code.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/fip_common.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/fip_model_adapter.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/fip_training.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/gepnet_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/gwas_fip.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/loss_grid.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/preprocessing_fip.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/reproduction.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/train_fip.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/src/training_epoch.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/train.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/vendor/architecture/base_genotype_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/vendor/architecture/cross_attention_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/vendor/architecture/fusion_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/fip_gepnet/vendor/architecture/ordered_gate_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/full_marker_trainer/architecture/base_genotype_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/full_marker_trainer/architecture/cross_attention_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/full_marker_trainer/architecture/fusion_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/full_marker_trainer/architecture/ordered_gate_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/full_marker_trainer/train_g2f_external_weights.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/scripts/compare_ge_biformer.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/scripts/preflight.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/scripts/prepare.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/scripts/run_task.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/scripts/summarize.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/src/g2f_common.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/src/gepnet_full_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/src/protocol.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/src/train_ld16815.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/src/training_epoch.py
+Study workflows	Model training and evaluation	Configuration or metadata	JSON		workflows/03_model_training/g2f_gepnet/state/GE_BIFORMER_LD16815_PANEL_IDENTITY.json
+Study workflows	Model training and evaluation	Table	CSV		workflows/03_model_training/g2f_gepnet/state/ge_biformer_run_manifest_55.csv
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/vendor/g2f_trainer/architecture/base_genotype_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/vendor/g2f_trainer/architecture/cross_attention_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/vendor/g2f_trainer/architecture/fusion_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/vendor/g2f_trainer/architecture/ordered_gate_model.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/g2f_gepnet/vendor/g2f_trainer/train_g2f_external_weights.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/lambda_sensitivity/run_fip_weighted_lambda.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/lambda_sensitivity/run_g2f_weighted_lambda.py
+Study workflows	Model training and evaluation	Source code	PY		workflows/03_model_training/lambda_sensitivity/summarize_lambda_sweep.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/gabi/kernel_models.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/gabi/run_gabi_baselines.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/gabi/src/gabi_runtime_common.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/ge_biformer/fip_adapter.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/ge_biformer/train_ge_biformer_full16815.py
+Study workflows	Benchmark models	Documentation	License		workflows/04_benchmarks/ge_biformer/vendor/ge_biformer_official/LICENSE
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/ge_biformer/vendor/ge_biformer_official/algorithm/config.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/ge_biformer/vendor/ge_biformer_official/algorithm/model.py
+Study workflows	Benchmark models	Release metadata	TXT		workflows/04_benchmarks/quantitative_genetics/requirements.txt
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/quantitative_genetics/run_baselines.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/statistical_comparisons/compute_all_baseline_statistics.py
+Study workflows	Benchmark models	Configuration or metadata	JSON		workflows/04_benchmarks/tree_and_dl/config/tree_grid_3levels.json
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/run_baseline_task.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/run_tree_grid.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/__init__.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/common/__init__.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/common/current_data_io.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/common/env_utils.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/common/metrics.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/common/split_utils.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/models/__init__.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/models/exgep_style.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/models/exgep_style_grid.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/models/geformer_inspired.py
+Study workflows	Benchmark models	Source code	PY		workflows/04_benchmarks/tree_and_dl/src/models/tree_grid.py
+Study workflows	Variance components and heritability	Source code	R		workflows/06_variance_components/compute_variance_components.R

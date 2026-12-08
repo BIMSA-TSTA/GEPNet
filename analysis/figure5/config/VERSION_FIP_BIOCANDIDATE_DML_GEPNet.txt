@@ -1,6 +1,0 @@
-fig5_interpretability_seed3407_revised
-revision=2026-09-01-fip-biocandidate-dml-gepnet
-artifact=fig5_interpretability_seed3407_revised_fip_biocandidate_dml_gepnet.zip
-source_hssi=2026-09-01-fip-top1-stable99-p001-hssi-v20
-locked_pairs=5
-dml_role=exploratory orthogonalized support

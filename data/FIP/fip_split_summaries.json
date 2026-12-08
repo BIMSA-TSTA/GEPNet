@@ -1,0 +1,6309 @@
+{
+  "wheat_preparation/cv_splits/height/env/FPWW012/split_summary.json": {
+    "task_id": "height_env_FPWW012",
+    "trait": "height",
+    "scenario": "ENV",
+    "target_environment": "FPWW012",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 665,
+      "materials": 275,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 273,
+        "FPWW022": 273,
+        "FPWW028": 37,
+        "FPWW032": 37,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 73,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW028": 5,
+        "FPWW032": 3,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 274,
+      "materials": 274,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 274
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 33,
+      "materials": 33,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 33
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 30,
+      "only_observed_in_target_environment": 3
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "91fedf983e4214b4593cef236416bd7523596258f5e6bf8e3d38e3552453f7de",
+      "validation": "aaf88b1f105adf7388b74bf2d18ec1b2d8dcd48722c53d54ade0b0a0089c712e",
+      "test": "1591b5482e7cbee6e92af54556eef29184dc601f32c3990a5738ade93af26a13"
+    },
+    "deterministic_content_hash": "19cc800dda71ea064803697eb556e60926076c2ba41f869d7ced06f93df7a196",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "79c9009d49d4fd5b68df59544c929aa7787f2eb7ee78dd358508436deae5cc6f"
+    }
+  },
+  "wheat_preparation/cv_splits/height/env/FPWW018/split_summary.json": {
+    "task_id": "height_env_FPWW018",
+    "trait": "height",
+    "scenario": "ENV",
+    "target_environment": "FPWW018",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 672,
+      "materials": 279,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 279,
+        "FPWW022": 276,
+        "FPWW028": 37,
+        "FPWW032": 36,
+        "FPWW033": 44
+      }
+    },
+    "validation": {
+      "records": 70,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 28,
+        "FPWW022": 27,
+        "FPWW028": 5,
+        "FPWW032": 4,
+        "FPWW033": 6
+      }
+    },
+    "test": {
+      "records": 276,
+      "materials": 276,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 276
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 27,
+      "materials": 27,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 27
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 27
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "dc9a5216e8c65059bc2676f58cf95747e4d1f28372180bcadc00c701b6e806fb",
+      "validation": "3ccb8c0928f4738646808c8fa8b3b183a317b7bdbedf39bd307d69f90b357ea9",
+      "test": "e8e5e6871d093486aa2006d582c68a4a30ee74721aa842d68c596959b362e648"
+    },
+    "deterministic_content_hash": "83135681a091c1b70e111694d910b3a73db9119388bddadfb89de300a75cd0dc",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "960ca77c0f79cc38013954391de52ff48f71eabde110b3b67d7e728b47b983af"
+    }
+  },
+  "wheat_preparation/cv_splits/height/env/FPWW022/split_summary.json": {
+    "task_id": "height_env_FPWW022",
+    "trait": "height",
+    "scenario": "ENV",
+    "target_environment": "FPWW022",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 667,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 272,
+        "FPWW028": 38,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 75,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 31,
+        "FPWW028": 4,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 272,
+      "materials": 272,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 272
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 31,
+      "materials": 31,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 31
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 31
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "854ce30b9f115786b02541e26f4d1364a3e7808457cfad1dd682938b1be46fbb",
+      "validation": "647ab77018533011f9320a92ac1ba1242515681b51eeea10adb1854fb21eb36e",
+      "test": "81f8c1bfc8e2f06a6f606e2fa43e5e729d8f2690f5d8868f313f290fbe8ef87e"
+    },
+    "deterministic_content_hash": "f231118385fb28a90f42dd7c1f2fe01051cb8a744c1ecacf88b1b27bdce2a2cf",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "1bcad724582012f2a37d5ed5c7fcd1eb72e097b02bda753b4be5f632d2ea54b2"
+    }
+  },
+  "wheat_preparation/cv_splits/height/env/FPWW028/split_summary.json": {
+    "task_id": "height_env_FPWW028",
+    "trait": "height",
+    "scenario": "ENV",
+    "target_environment": "FPWW028",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 905,
+      "materials": 278,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 277,
+        "FPWW018": 274,
+        "FPWW022": 274,
+        "FPWW032": 36,
+        "FPWW033": 44
+      }
+    },
+    "validation": {
+      "records": 98,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW032": 4,
+        "FPWW033": 6
+      }
+    },
+    "test": {
+      "records": 39,
+      "materials": 39,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 39
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 3,
+      "materials": 3,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 3
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 3
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "861bd16969acbe13c58cd7704353d6e1e431b1cb30e13b7cbc9c16bf47e96148",
+      "validation": "d263e5935097f993ae190ade7cfc28ce84e5161cde57e6c3a1df7d8135d42b08",
+      "test": "2170ed9268975a8e56c4d46cd68fda485c4655689c26802c02ff3eef4d7aee1b"
+    },
+    "deterministic_content_hash": "1727e2ea4978983682d242d518a15cfedd03786e4913663a82820d7edf83bcb5",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "780e7a7a6ee114a3404b8d6b15b5227e83436bde695f8a70188be3c1389d3a0a"
+    }
+  },
+  "wheat_preparation/cv_splits/height/env/FPWW032/split_summary.json": {
+    "task_id": "height_env_FPWW032",
+    "trait": "height",
+    "scenario": "ENV",
+    "target_environment": "FPWW032",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 903,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 272,
+        "FPWW022": 272,
+        "FPWW028": 38,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 102,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 31,
+        "FPWW022": 31,
+        "FPWW028": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 36,
+      "materials": 36,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 36
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 4,
+      "materials": 4,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 4
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 4
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "1158b42cf46a879c4cc107dbfd1703782650ef405dadb19148df8ccbcd7052b9",
+      "validation": "2f65f0c7710926c3aad5ba34a229eb3703ca51140cd0aa31e39e428b79cddbfb",
+      "test": "f3dc0ff36021172cfb61ef170fcc9b6d9a19db326b656e668ffc71a67735352c"
+    },
+    "deterministic_content_hash": "0aca0ca68b93a5ba7552147c3d92f5ec7b1a85d68893736a09497f1987d47e3c",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "f4f79c46ac06a05b90957b365491027f4d05d82bda8cd3ad5b50d79a1d9c60a7"
+    }
+  },
+  "wheat_preparation/cv_splits/height/env/FPWW033/split_summary.json": {
+    "task_id": "height_env_FPWW033",
+    "trait": "height",
+    "scenario": "ENV",
+    "target_environment": "FPWW033",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 896,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 273,
+        "FPWW022": 273,
+        "FPWW028": 38,
+        "FPWW032": 36
+      }
+    },
+    "validation": {
+      "records": 99,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW028": 4,
+        "FPWW032": 4
+      }
+    },
+    "test": {
+      "records": 44,
+      "materials": 44,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 44
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 6,
+      "materials": 6,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 6
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 6
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "eb60f927ffba149d350ca6a0561df22c108a85657242172e001cb435e8de4d73",
+      "validation": "64832ecec57328c314481dae5aa0a85ce6a00960438643e95cbdfc359bdf4045",
+      "test": "56c875266d59c6e57b61ce1b7fd64c7ceea337bbdc866481e8646615f58a6a77"
+    },
+    "deterministic_content_hash": "393ecad09c059e0395f9dc26eb18e45236c64168a6a061f9ba9caed0debb8edc",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "881d1596e50cc647b8e38f5b92871420af76bea5ea84cfa00dfeb9fcac8a5d9e"
+    }
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW012/fold_00/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW012_fold_00",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 0,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 447,
+      "materials": 184,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 183,
+        "FPWW022": 183,
+        "FPWW028": 26,
+        "FPWW032": 26,
+        "FPWW033": 29
+      }
+    },
+    "validation": {
+      "records": 49,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 20,
+        "FPWW022": 20,
+        "FPWW028": 4,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "c58ad0f4fb2de5528550c228678b27619be7e5a8e01097d967a94541a9e2b48d",
+      "validation": "ab33dea86b43a225851744c75fc9d178ca624ee77d4df6b7fd8d0a3e1e6f95d9",
+      "test": "305ae228e5d97dc645ef6ea993c4554f0221ba79a2a99b500e936178b37b2ec2"
+    },
+    "deterministic_content_hash": "ecaa75d9c808d27eb680aa02f304802d2f96ce6b713da066c0abc2cd49e68533"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW012/fold_01/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW012_fold_01",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 1,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 446,
+      "materials": 184,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 183,
+        "FPWW022": 183,
+        "FPWW028": 24,
+        "FPWW032": 24,
+        "FPWW033": 32
+      }
+    },
+    "validation": {
+      "records": 48,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 19,
+        "FPWW022": 19,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "2dd6d8b7140ea29b41bbaab695882d23ab8f69ee908887ef3039ec862a13b16b",
+      "validation": "daf3da838d7a88a5d43f241fc677d91ca0e20564058653a360fe91458fdd7d67",
+      "test": "e2af4c06ef0b56a1f95a72729e68067b166de5b5c6f871a31e21e047954f9937"
+    },
+    "deterministic_content_hash": "93c6ddac93c6bf9a4a4930f6f59cba9601d54b772d6436a7e51708c3a1cb8874"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW012/fold_02/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW012_fold_02",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 2,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 438,
+      "materials": 182,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 180,
+        "FPWW022": 180,
+        "FPWW028": 25,
+        "FPWW032": 23,
+        "FPWW033": 30
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 21,
+        "FPWW022": 21,
+        "FPWW028": 2,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 103,
+      "materials": 103,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 103
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "7c36ccc59b31aa2906672b8d4a1ef5d65374da2c934aebdae3cf935d9b5fd9c1",
+      "validation": "2e848ac6c00b8112479016dc0866f50937366c291a6fc0968ceaf78dcdd31ac3",
+      "test": "3dd4297427f14f94b2e99b5028a640cbe54980230fbc0bc1e593b132cc8ddffd"
+    },
+    "deterministic_content_hash": "be56896cfbe409a9209e1c989fa4279b1a7023bd2076c988d3e36c247d245113"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW018/fold_00/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW018_fold_00",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 0,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 434,
+      "materials": 185,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 184,
+        "FPWW022": 181,
+        "FPWW028": 22,
+        "FPWW032": 21,
+        "FPWW033": 26
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 22,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 22,
+        "FPWW022": 21,
+        "FPWW028": 3,
+        "FPWW032": 2,
+        "FPWW033": 2
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "0afbb6c93900e8c49d06303641e12945b950a5cd1092ba7651ae6a60d75cbeeb",
+      "validation": "1a5f879da8d2e6a4b23273ac18ca318bf56ba47a10bc8d50492f71d2ccc4cbca",
+      "test": "fc7c7e5ced6bc21880306478ba8fc3675fd13a3477f0318bb16400bf26bfc502"
+    },
+    "deterministic_content_hash": "24cdb2e29981b8bcf85ea493b878678646f5231290cec889d005765cd572d894"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW018/fold_01/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW018_fold_01",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 1,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 450,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW022": 182,
+        "FPWW028": 27,
+        "FPWW032": 25,
+        "FPWW033": 31
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW022": 20,
+        "FPWW028": 2,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "1fb7675fc42822603cb5ffdce61a5b682d9bafdcf3e3d910e9f34a11db334428",
+      "validation": "ef409595295eeec745bac05c4942b80a7c91ecd7b79089f1d36462499e688f4a",
+      "test": "85cacbf54746738ac4e0b3914e6a77102410195ee919f869e8c3cc2f7d4abc69"
+    },
+    "deterministic_content_hash": "aa5aa999be2dd8619348ce4025813ce22791a47325fe6ee64c3aabaed5a9ff03"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW018/fold_02/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW018_fold_02",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 2,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 458,
+      "materials": 187,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 186,
+        "FPWW022": 182,
+        "FPWW028": 28,
+        "FPWW032": 27,
+        "FPWW033": 35
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 20,
+        "FPWW022": 20,
+        "FPWW028": 2,
+        "FPWW032": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "c5371ab13583f53e49b4f7af316b97afb7e0836d6dbcb34c572eea9407fcc8b7",
+      "validation": "dc68d19c9cdc99bbd823e0d6325e0a60585122a31a4df9c805426ce3edb4002e",
+      "test": "f1bc28bdd300269ff15192b5b6a66c1bbec593683785b424f2699432fa1c37b1"
+    },
+    "deterministic_content_hash": "3188dbe8c5d2a00d5e3ac866926ca209ba0fa2c9a0bbecb3eddf3194a04a6fe8"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW022/fold_00/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW022_fold_00",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 0,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 442,
+      "materials": 185,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 184,
+        "FPWW018": 181,
+        "FPWW028": 24,
+        "FPWW032": 23,
+        "FPWW033": 30
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 22,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 22,
+        "FPWW018": 21,
+        "FPWW028": 3,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "a8604e3c6f1addf98f30c32a4b69e6b3c2b8d740ae2d41d05a0b89caecef0cc0",
+      "validation": "e297e1a360743605b954cab067553ba7e9f59469b8e4ee98a7e4a7945a10cffc",
+      "test": "5bde26436110d1a18401584ff3b4602eea3ffced1092c6b9fe9ccc7c79b833a9"
+    },
+    "deterministic_content_hash": "7abbc5b60aa0cf9d0ab2574883146c0d34038b8340d58f0db5a5b53c37fc924f"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW022/fold_01/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW022_fold_01",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 1,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 448,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW018": 181,
+        "FPWW028": 25,
+        "FPWW032": 26,
+        "FPWW033": 31
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW018": 21,
+        "FPWW028": 3,
+        "FPWW032": 2,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "9d95a2624892127f1ea76eec28050b30d1a2d64a4a5b483f96bd089161e04fd9",
+      "validation": "61ae6b6c57595108e6b6c89e087c5c8e751fd2819c181594dd49d9e2ededf176",
+      "test": "7430cc7b0e5a90daf47f3a558835524d53d90be9369cf37b0981ff8047909c03"
+    },
+    "deterministic_content_hash": "748d91e19fcf7326c644b5e8572e0d628191b0861dbce96c05ed69931ef5613d"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW022/fold_02/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW022_fold_02",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 2,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 449,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW018": 181,
+        "FPWW028": 26,
+        "FPWW032": 26,
+        "FPWW033": 31
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW018": 21,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "2ff3db969001c9e6fdbe8cbef81072711c29f55baea1be54cec0ed555e9eaea0",
+      "validation": "206d669c046ebe6143b5421788a6a0eab1a096bce7c2dbc6af672d5bce668555",
+      "test": "fe2df23967debca7825a2ae3321b475817ec334d909c62b2fc51a804b70ef278"
+    },
+    "deterministic_content_hash": "5f1fa840d27dbe4b640f0a09196a154266bbdcfdcc0eb90a02c2dded90953925"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW028/fold_00/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW028_fold_00",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 0,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 860,
+      "materials": 266,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 265,
+        "FPWW018": 263,
+        "FPWW022": 263,
+        "FPWW032": 31,
+        "FPWW033": 38
+      }
+    },
+    "validation": {
+      "records": 89,
+      "materials": 28,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 28,
+        "FPWW018": 26,
+        "FPWW022": 26,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "2ee66ada536fea04f48a30c250b45fcc9e32c9ef308b3ff01b13a23dea089c16",
+      "validation": "a526f2ac069cdcf9ba1534ff0c86da5805e84700fa3d06761b1f0fa354effe5e",
+      "test": "9edb92ee0da7b10680c0e9a0cef761c872ad7cb6edd5a025025e8d50ab7a026f"
+    },
+    "deterministic_content_hash": "3afe85d1b53add1d252af35321e694d167eba56b043e0361f6ecab3700d4241e"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW028/fold_01/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW028_fold_01",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 1,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 848,
+      "materials": 264,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 263,
+        "FPWW018": 259,
+        "FPWW022": 259,
+        "FPWW032": 30,
+        "FPWW033": 37
+      }
+    },
+    "validation": {
+      "records": 97,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "1edaf20dd9299618f5b90d3f5f356dcb59689f17e4eb9425bc6bb8d5fc2a88d4",
+      "validation": "f03344209834bdf2707d94835418c3dc9e31108974980988fac5ca4439e84172",
+      "test": "74930244b1cf6c0f5b03c370a525f8cfcde0695bac8a77035657158d5cbad045"
+    },
+    "deterministic_content_hash": "2005f1ffca69a8fa928d658f5cd76cc7bc28ab834bbf120de6595937c4d786d7"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW028/fold_02/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW028_fold_02",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 2,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 849,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW032": 30,
+        "FPWW033": 35
+      }
+    },
+    "validation": {
+      "records": 94,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "d12b7ad99d9af2aeb5a4bc55a7712a52c81375bdea949fd851cec307c012fe5a",
+      "validation": "41a74593bb208231e02f4264d7f7b2f98dd95dca364745f131bfca8d018b7ebb",
+      "test": "16d45c8f292f65aeb784698c24cf2c80b7b3a4a460789abd89acaa03c9496576"
+    },
+    "deterministic_content_hash": "8498e9a4ffbe5de0d799d6202304e32a9124a3edd8112e3d05d552b29f6bf536"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW032/fold_00/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW032_fold_00",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 0,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 853,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 261,
+        "FPWW022": 261,
+        "FPWW028": 34,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 95,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "4b0b6a7ec6a0d99d70bf6e7b31099da29f651fccb06ed2166afb73fac7bbba1d",
+      "validation": "9762968beb8efb19a5cf081c5ce827a36e70391580efd62643c12aa4a62ac059",
+      "test": "305c424f967ce832d578f252a8cd86bab172ea659b15cba8adc1c7050de430a5"
+    },
+    "deterministic_content_hash": "781709c9f586258b1b87dd4238c70f21a140d8cade5987b9e262f6e726fc0b39"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW032/fold_01/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW032_fold_01",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 1,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 849,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW028": 32,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 94,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 14
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "f76f943da12181bdb81fbc02553f3ea151ff25dd471d77e5706cc15faec5d96e",
+      "validation": "75901c14510c2e33d7a45f362c709bef4e6543103f81e31986da9592d7db1004",
+      "test": "81b0560f01975e6583e9af3a3f2957bc9695ac497caceeb1eb4ced28dd4c8d3c"
+    },
+    "deterministic_content_hash": "4481f35f740c089ac078af74e42c4c9edf1dfdea30673b742f9d4fa1c0eb8c57"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW032/fold_02/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW032_fold_02",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 2,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 855,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 265,
+        "FPWW018": 263,
+        "FPWW022": 263,
+        "FPWW028": 31,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 95,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "d44162286dd0f5356f7ebe3368d5b23b2e510933ae4467b76f457f0fb0bad0e5",
+      "validation": "7aa32f3554b5ed7a226bde0d65836ae66bcf224124003b7c35392bab3baf08f9",
+      "test": "20779eb1a287f34a181d9e3aeffe9b6d2fd22b984e2bcd4af6e0707145f61880"
+    },
+    "deterministic_content_hash": "d027e21e8f2f28a5dacd43c343da38ba83e10d004445d96ff79c07a08ac9aea2"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW033/fold_00/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW033_fold_00",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 0,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 830,
+      "materials": 262,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 261,
+        "FPWW018": 258,
+        "FPWW022": 258,
+        "FPWW028": 28,
+        "FPWW032": 25
+      }
+    },
+    "validation": {
+      "records": 93,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW032": 2
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "990fbbe3477219a06b9914b086275fcd9ee7cb3621f1c3a8737f0a5041648d11",
+      "validation": "047115f6d0b9a8bd90ce4ec8ceeff03c21eb88b6d46ca5d22009d66d80d2e82e",
+      "test": "93ad16d920cc1cbd5db752c5a98cb0c90ea7deb6780f781c84be711f9e9b0cfd"
+    },
+    "deterministic_content_hash": "04093bb4894b9c8c0b52b6e70461fdcf9e30075851a0e57305db71c5096fe73d"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW033/fold_01/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW033_fold_01",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 1,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 837,
+      "materials": 263,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 263,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW028": 32,
+        "FPWW032": 22
+      }
+    },
+    "validation": {
+      "records": 91,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 28,
+        "FPWW022": 28,
+        "FPWW028": 3,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 16,
+      "materials": 16,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 16
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "3132aa2608d3e5bdfe17efc40dbb4f41bf789a4d26ddd8d9ff5a3c6e12e52b4e",
+      "validation": "5a5b2987176567a874825796b5093e2a88ce3a880107a2b54060ebda44e893a5",
+      "test": "fb03b29abc73680f7af7e273861d19403b37fda824400e0bc035648d44044c4a"
+    },
+    "deterministic_content_hash": "25ee8e6a3b2008b44422b06a47ff088ace8c9399399fc74faa3b9f2971b40bba"
+  },
+  "wheat_preparation/cv_splits/height/g_and_e/FPWW033/fold_02/split_summary.json": {
+    "task_id": "height_g_and_e_FPWW033_fold_02",
+    "trait": "height",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 2,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 831,
+      "materials": 262,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 261,
+        "FPWW018": 258,
+        "FPWW022": 258,
+        "FPWW028": 29,
+        "FPWW032": 25
+      }
+    },
+    "validation": {
+      "records": 91,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 28,
+        "FPWW022": 28,
+        "FPWW028": 3,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "153d5eab459bc5ef8902f3c15362c742cab8a7509ed669665979d602aec41322",
+      "validation": "584767a61b02babcde74de85e2b5d62617d4c1138351b83da05db188131e1809",
+      "test": "d2d05664c20abb8c3328cb3559e4a77afda616a23d633af051d5a82d395e1d26"
+    },
+    "deterministic_content_hash": "4f33cd82128e9f7f5779e6f67affe93cc167090ff33341c129d21ac9a52c20c6"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/env/FPWW012/split_summary.json": {
+    "task_id": "height_max_growth_rate_env_FPWW012",
+    "trait": "height_max_growth_rate",
+    "scenario": "ENV",
+    "target_environment": "FPWW012",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 665,
+      "materials": 275,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 273,
+        "FPWW022": 273,
+        "FPWW028": 37,
+        "FPWW032": 37,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 73,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW028": 5,
+        "FPWW032": 3,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 274,
+      "materials": 274,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 274
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 33,
+      "materials": 33,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 33
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 30,
+      "only_observed_in_target_environment": 3
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "3667a58d4e2f5495cabdc6779a216c347064e1b01b8ecb241f8da96d4a5a8ff6",
+      "validation": "cb747d9e7183c5c4b033949725e8ec09fa55392a47d534e3775ff7d035bf673c",
+      "test": "91c0b9e57a807e0bd636606ef40667f92bb336f0c881403c2ae45a6477a1c91d"
+    },
+    "deterministic_content_hash": "efdb32705b2d57a9cedc0b1a8e9afbdc178fde8b1a4df76bc223d737422d7ff6",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/env/FPWW018/split_summary.json": {
+    "task_id": "height_max_growth_rate_env_FPWW018",
+    "trait": "height_max_growth_rate",
+    "scenario": "ENV",
+    "target_environment": "FPWW018",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 672,
+      "materials": 279,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 279,
+        "FPWW022": 276,
+        "FPWW028": 37,
+        "FPWW032": 36,
+        "FPWW033": 44
+      }
+    },
+    "validation": {
+      "records": 70,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 28,
+        "FPWW022": 27,
+        "FPWW028": 5,
+        "FPWW032": 4,
+        "FPWW033": 6
+      }
+    },
+    "test": {
+      "records": 276,
+      "materials": 276,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 276
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 27,
+      "materials": 27,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 27
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 27
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "0aa6f5fdd7de971cb7cc863c38f1a8186b75e7b6cda7921b51e62ac90f913756",
+      "validation": "c09dedc57efd3e791e6a56e82adba11553215e319de33930bcf5eb6d33bb2c53",
+      "test": "dda5160709aecc6dd6d2a979f887e9329561606d3356b65f722f06ac4583e55a"
+    },
+    "deterministic_content_hash": "25316fb70cc7a21a0e0f28b031820d865f70fa2bb81efa73874d52cb87de6780",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/env/FPWW022/split_summary.json": {
+    "task_id": "height_max_growth_rate_env_FPWW022",
+    "trait": "height_max_growth_rate",
+    "scenario": "ENV",
+    "target_environment": "FPWW022",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 667,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 272,
+        "FPWW028": 38,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 75,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 31,
+        "FPWW028": 4,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 272,
+      "materials": 272,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 272
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 31,
+      "materials": 31,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 31
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 31
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "be6b35e70c727874705c9f5277d1ec86ee2c45179108c8605960fe150ed3dbd4",
+      "validation": "8ea05afa6181cd899e64be44c73aa2279a1d55b5ff912d6f19322516ce7f7a70",
+      "test": "be3f97376d017444812b2dbced03642e86499429ff7b63047dcd83e703ebc4b2"
+    },
+    "deterministic_content_hash": "deba010075ca240d1124f7c4ce88c5a639e805d13612dff5e4587fa52335d94a",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/env/FPWW028/split_summary.json": {
+    "task_id": "height_max_growth_rate_env_FPWW028",
+    "trait": "height_max_growth_rate",
+    "scenario": "ENV",
+    "target_environment": "FPWW028",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 905,
+      "materials": 278,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 277,
+        "FPWW018": 274,
+        "FPWW022": 274,
+        "FPWW032": 36,
+        "FPWW033": 44
+      }
+    },
+    "validation": {
+      "records": 98,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW032": 4,
+        "FPWW033": 6
+      }
+    },
+    "test": {
+      "records": 39,
+      "materials": 39,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 39
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 3,
+      "materials": 3,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 3
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 3
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "52c37f37dd452c08a160b040208994064b6e287cb505b458a2290339eba1ce82",
+      "validation": "1bd93d75f4c407e32bd2f3da6a835d9d065e783241a43d6ddd7ab349b8dd0537",
+      "test": "f9c1a3f992cbbf8950105f9187aaa9238e784f52e7d89cc2f3e7ad4690e8a9aa"
+    },
+    "deterministic_content_hash": "7c3c71a44451894d23ce62733401bf3b8168414e1c9cbb19a040ab3e37b0bbdd",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/env/FPWW032/split_summary.json": {
+    "task_id": "height_max_growth_rate_env_FPWW032",
+    "trait": "height_max_growth_rate",
+    "scenario": "ENV",
+    "target_environment": "FPWW032",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 903,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 272,
+        "FPWW022": 272,
+        "FPWW028": 38,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 102,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 31,
+        "FPWW022": 31,
+        "FPWW028": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 36,
+      "materials": 36,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 36
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 4,
+      "materials": 4,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 4
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 4
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "0c63c2354984de39009d87052b1dbd63d9b325c816b3642983d85a6adf571260",
+      "validation": "ad2bcd1d6360e98d556e583a4ec13d76d3f926049ce908c6db26a4f7a86aec2a",
+      "test": "a683c82aa264b117c2d92079bd1b6dca1207c8f4e193e5dae0ac7c738a2bd6ad"
+    },
+    "deterministic_content_hash": "078231a326229989d889a55e4ae298a79d539f597929d120e0d0fbc647c09248",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/env/FPWW033/split_summary.json": {
+    "task_id": "height_max_growth_rate_env_FPWW033",
+    "trait": "height_max_growth_rate",
+    "scenario": "ENV",
+    "target_environment": "FPWW033",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 896,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 273,
+        "FPWW022": 273,
+        "FPWW028": 38,
+        "FPWW032": 36
+      }
+    },
+    "validation": {
+      "records": 99,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW028": 4,
+        "FPWW032": 4
+      }
+    },
+    "test": {
+      "records": 44,
+      "materials": 44,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 44
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 6,
+      "materials": 6,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 6
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 6
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "8174aaef34e7e93aec84aa1985b59855b18873935dfdaf3aaab001e7452eb9de",
+      "validation": "aabb2d357b9d7a617f502eac31c71290cc13a26c33f81aaa01a7a7fb2920bee5",
+      "test": "6827502fd895eeb3f6a94aa5dd5fbf917061511afcff78b35fc3fa1bd2afbbd5"
+    },
+    "deterministic_content_hash": "d3fa0d7fc1ac9083ca6c5bbedb27b2700a4f126a4c964052458f6e014d174ea9",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW012/fold_00/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW012_fold_00",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 0,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 447,
+      "materials": 184,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 183,
+        "FPWW022": 183,
+        "FPWW028": 26,
+        "FPWW032": 26,
+        "FPWW033": 29
+      }
+    },
+    "validation": {
+      "records": 49,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 20,
+        "FPWW022": 20,
+        "FPWW028": 4,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "c4f9e3e98c3c90086aa71fe10195f8be15155b7e182dfbd8b3ebc194a0dee9df",
+      "validation": "cd53d6e7ad8a812dd1293c668c8ef79b318038b91ef0362b42bd68ee6e9a981c",
+      "test": "4f0eae18e6b26bd72f495e975241c492ea525662f48205d82fb5c49148dbecb3"
+    },
+    "deterministic_content_hash": "fa6a1798985c0452964acf90e72e130c998c354ac306530a4380fe43e7035954",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW012/fold_01/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW012_fold_01",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 1,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 446,
+      "materials": 184,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 183,
+        "FPWW022": 183,
+        "FPWW028": 24,
+        "FPWW032": 24,
+        "FPWW033": 32
+      }
+    },
+    "validation": {
+      "records": 48,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 19,
+        "FPWW022": 19,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "c4f6c38f7d8df38dc7dc6b7efb948c7d624e33fd6ae0fe6f962ee55e2f899406",
+      "validation": "43c00348a0c43164f68cf6756cbd34d0ee4db7d71324afab3f5761593901bde0",
+      "test": "c826d64c49e138833c2824377ea6fa6d4c8ea7e8b6c2d94403932e6d8d890adf"
+    },
+    "deterministic_content_hash": "c265d3e668eca8b50257ede92ce8ea50746d69fcf85cc5ba90a32c26fd866ae9",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW012/fold_02/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW012_fold_02",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 2,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 438,
+      "materials": 182,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 180,
+        "FPWW022": 180,
+        "FPWW028": 25,
+        "FPWW032": 23,
+        "FPWW033": 30
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 21,
+        "FPWW022": 21,
+        "FPWW028": 2,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 103,
+      "materials": 103,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 103
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "f00ac3997b6beff67a6afe3a4232aebca32b074ff8be2a92877acce6e63069cc",
+      "validation": "dcee5bf43b91ed8d1b068971379325ddf603a286c7a0c0e01a009b88212b86c5",
+      "test": "934683d9a16e38afbddeee644ccf38c920a0e4727a88a465eb9e2c1c4883c41e"
+    },
+    "deterministic_content_hash": "f160eda5f272d6de871f540b27522a6965e0a757e7ad2bad2770913c9964bcbb",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW018/fold_00/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW018_fold_00",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 0,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 434,
+      "materials": 185,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 184,
+        "FPWW022": 181,
+        "FPWW028": 22,
+        "FPWW032": 21,
+        "FPWW033": 26
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 22,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 22,
+        "FPWW022": 21,
+        "FPWW028": 3,
+        "FPWW032": 2,
+        "FPWW033": 2
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "91b471238c5f016ca81721fe6bc81f0a82f08e2db6dd7f268d77a87b4a88ef0a",
+      "validation": "10b2a6f403a76b930ba87f05f3857a16f5b018ab9e0868050522142f826506df",
+      "test": "1505da1f4873e7a61c783898567358285eca528e59da9e01bd6db475fce12fac"
+    },
+    "deterministic_content_hash": "cce26e5c968bd78fbe4cdf3ff4adc39b4ebc7cb7cff49b35ae43ec38831cb411",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW018/fold_01/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW018_fold_01",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 1,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 450,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW022": 182,
+        "FPWW028": 27,
+        "FPWW032": 25,
+        "FPWW033": 31
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW022": 20,
+        "FPWW028": 2,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "d11140db5a88777462655257a35664d6de69536f2c5e8909c4d6700543adad45",
+      "validation": "89672391f3bcc3a94316825aa1b7a5bbf3aa1e8be9c35ad605427ce6f5d4fd79",
+      "test": "dba14cfd218530f293dff3beade4a815a7bd4c280bed30ac73aaf0305358fc3e"
+    },
+    "deterministic_content_hash": "952489917b88b8abbfa615e24cb4a749f4f3ecfc8831badc095ef890cc8e053e",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW018/fold_02/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW018_fold_02",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 2,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 458,
+      "materials": 187,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 186,
+        "FPWW022": 182,
+        "FPWW028": 28,
+        "FPWW032": 27,
+        "FPWW033": 35
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 20,
+        "FPWW022": 20,
+        "FPWW028": 2,
+        "FPWW032": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "fc3d8b742c4bd2fab6087c0b01429482334f789f88c993392cd229853451ed8f",
+      "validation": "360ae14f5746bec6817ff9590573714ea9562af4e25829c36ec5b7516f8daeae",
+      "test": "0020ff1e471bf3483a3d4a6e57bca607db583125d854654795827e7aecf98cbe"
+    },
+    "deterministic_content_hash": "54f46e16478d7c8d25746ade688d161f8ecb8e8d891212c83a6b9426836257e7",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW022/fold_00/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW022_fold_00",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 0,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 442,
+      "materials": 185,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 184,
+        "FPWW018": 181,
+        "FPWW028": 24,
+        "FPWW032": 23,
+        "FPWW033": 30
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 22,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 22,
+        "FPWW018": 21,
+        "FPWW028": 3,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "84a666fb506d4f952e9f5df4584684239ab5db837220a7401716aa44d7b5d0f1",
+      "validation": "935d9bc078b553501488616c126de0c4bcf5dab97bf5cd419fc3003c0ee3d652",
+      "test": "3aaa5a60fe9a9d424d08815ca47405184c149615edbb78f1f483447f91928d46"
+    },
+    "deterministic_content_hash": "bddb926a1d277cbaae4fccbced79349d7d7dc3155619742a20d3a68589661c8a",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW022/fold_01/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW022_fold_01",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 1,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 448,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW018": 181,
+        "FPWW028": 25,
+        "FPWW032": 26,
+        "FPWW033": 31
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW018": 21,
+        "FPWW028": 3,
+        "FPWW032": 2,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "a0a8124cfe1b58634f0981e075fa271ad50b2be3084385b7f5b83a8f5ecce605",
+      "validation": "3304bf70d4f2a0cab17044236ed3102e0033c265713bb92af40075c49d20456e",
+      "test": "9b3eb68d85a02f7c3bb20c4dffd378af99306abe82d44ab43d3f21fbd8a0afcb"
+    },
+    "deterministic_content_hash": "b87dd2006662f378a25690f82137a06e7182d23e30d23f732149ed3b37e5f5a6",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW022/fold_02/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW022_fold_02",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 2,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 449,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW018": 181,
+        "FPWW028": 26,
+        "FPWW032": 26,
+        "FPWW033": 31
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW018": 21,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "36c548e599af0f46a283c6d748b76803ad0935e548f5e5d61ac43a0cfb02d162",
+      "validation": "dd9847a860dfb52e4e3c7c22af72805820ac635deaadec9433c4e0285f16574b",
+      "test": "6c550fc26a3a1c43319373f7b8edfbad447624c46b9a505949756cbe51835301"
+    },
+    "deterministic_content_hash": "955cfe817eb6b2870b3348178eb67f2b97c0d1729997bd052edf211cd47fe341",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW028/fold_00/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW028_fold_00",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 0,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 860,
+      "materials": 266,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 265,
+        "FPWW018": 263,
+        "FPWW022": 263,
+        "FPWW032": 31,
+        "FPWW033": 38
+      }
+    },
+    "validation": {
+      "records": 89,
+      "materials": 28,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 28,
+        "FPWW018": 26,
+        "FPWW022": 26,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "a89ad88146c85b1239137a6378d612e2e04dc15151f92a4e8ef0ebe1554a7d6e",
+      "validation": "00ab5c4d91bef6e78d7230f84ec4cfedfbb07bec726314e9090e4c5129d5d23f",
+      "test": "92b3c79c3688adcca3560daf6291e9bcadbb22d90d61a508a6f33122304bb8c3"
+    },
+    "deterministic_content_hash": "86185815676b252d75f8a0057d9c95b8dacb04bbcfa0dc8f32f1ac3812fcaf49",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW028/fold_01/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW028_fold_01",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 1,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 848,
+      "materials": 264,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 263,
+        "FPWW018": 259,
+        "FPWW022": 259,
+        "FPWW032": 30,
+        "FPWW033": 37
+      }
+    },
+    "validation": {
+      "records": 97,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "e35ad0d2005f197a4703971bc46e2408f756d26f299aa3092c5430444459bf22",
+      "validation": "1f25a51e0f638a1694e78a154a47fd8b7315872dcee0b709cbb9fc7c64f8ce85",
+      "test": "455632be5d9ba94fb6c25e49801eada988ae0f432c80e4a5bfcdd5ca5bb907ff"
+    },
+    "deterministic_content_hash": "98d9c2fb03dc44f90a99a21f7311e4d518098f0596d0f6a11a5d332f4c5485c7",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW028/fold_02/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW028_fold_02",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 2,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 849,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW032": 30,
+        "FPWW033": 35
+      }
+    },
+    "validation": {
+      "records": 94,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "9dfb633477ca24b44efa6daa42dfa8db557da8983c176dff0d3702bb9171e1c2",
+      "validation": "4d96300722777039b4ab91924458f25b18684f9339b7416831a191f60ec4c00c",
+      "test": "b6c2838b0fd56923026d6015470007da267b07f83f5769b56322ea71df2a61cf"
+    },
+    "deterministic_content_hash": "0964b7c75f8f88233797877d2b2f5874f9c1bbd635a091279c3092061b49ca95",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW032/fold_00/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW032_fold_00",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 0,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 853,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 261,
+        "FPWW022": 261,
+        "FPWW028": 34,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 95,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "24ae40580fdb2ff557d1bbe425572eb95b5f74a8dda0a02ea1ee150a561461b1",
+      "validation": "c6bd34785bd78855d1b165444148da74ab7c1d61b0c64b1ae68bf20a405fc3f7",
+      "test": "32e4f92068f3dce850c6ce0e7001c8a3e26aabc1424cfada2c5f188e9bf16e72"
+    },
+    "deterministic_content_hash": "e0869ef71c62a5179e2311c24811c1df3ab95c7425503c605fb09142743179bd",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW032/fold_01/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW032_fold_01",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 1,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 849,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW028": 32,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 94,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 14
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "ad1eedb8d6c7847fc2fda632daeddb0e9ee224cd29f6ac10bfe4696b2a8190b7",
+      "validation": "a40c13c90ded72198b47014d73ba55f0404c089c8ab504e872fc3d43a91b2567",
+      "test": "f24ab779d7f4cf67a51286fccbfa5fc5d8eadf363e6bcd6f672d42af7c9bf343"
+    },
+    "deterministic_content_hash": "1426f93722a4b2a44340f81522cb16e090870065a785def0fdc3958c0a55a487",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW032/fold_02/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW032_fold_02",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 2,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 855,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 265,
+        "FPWW018": 263,
+        "FPWW022": 263,
+        "FPWW028": 31,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 95,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "87db7e5a4c83231a2a39099a1cf206deddabdc393de7b663d9a4955d042316db",
+      "validation": "9ff39a04db160bd1d264b954bcd0db99a239a68c3808a9bb1e71984867407dbe",
+      "test": "22c8ac8d80dded531243ad02c2496adffcd08d0b288b8dc5d547ed0570793139"
+    },
+    "deterministic_content_hash": "426b58985065efc0f160396964307f7b5fdcd81703216d300c2d006fdce94958",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW033/fold_00/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW033_fold_00",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 0,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 830,
+      "materials": 262,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 261,
+        "FPWW018": 258,
+        "FPWW022": 258,
+        "FPWW028": 28,
+        "FPWW032": 25
+      }
+    },
+    "validation": {
+      "records": 93,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW032": 2
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "666cf24b6756383b0a98659dfc338191b30ffa31adae577212d895058cf204ad",
+      "validation": "618046e662cf4a9a627156a250b61c2e9993de23e10ca621aecb6a7c63c32710",
+      "test": "bebc5dde057c6727fce747ccbe604c391b089b2d363720249038e5cf3788d43f"
+    },
+    "deterministic_content_hash": "2e77f0cf30e706af8d0085bd324f11e29fa9b09220af29a400c6ec64f325d4e0",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW033/fold_01/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW033_fold_01",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 1,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 837,
+      "materials": 263,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 263,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW028": 32,
+        "FPWW032": 22
+      }
+    },
+    "validation": {
+      "records": 91,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 28,
+        "FPWW022": 28,
+        "FPWW028": 3,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 16,
+      "materials": 16,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 16
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "67c1482d75c2377ef8386996000a853b88212150f2f6a31dfb8dc25c3376e135",
+      "validation": "70ee5fb099b1150e938c9a62c337a753a3e544f530595f6b0e9ea5523ee6781a",
+      "test": "11095ccb9ed8ed2606d63e14b0ed1d571ff1a780f1404e6e2ba896dcb1647e52"
+    },
+    "deterministic_content_hash": "1f2a2a9763e238fee3844c921f11bb5b421e9bcfb2a228694709791e3586ac93",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/height_max_growth_rate/g_and_e/FPWW033/fold_02/split_summary.json": {
+    "task_id": "height_max_growth_rate_g_and_e_FPWW033_fold_02",
+    "trait": "height_max_growth_rate",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 2,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 831,
+      "materials": 262,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 261,
+        "FPWW018": 258,
+        "FPWW022": 258,
+        "FPWW028": 29,
+        "FPWW032": 25
+      }
+    },
+    "validation": {
+      "records": 91,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 28,
+        "FPWW022": 28,
+        "FPWW028": 3,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": true,
+    "file_sha256": {
+      "train": "513ad18f6402a27f141d2a53082ed7cf0ab1ef21cad951f155abd9ef80a261d9",
+      "validation": "b9c9b426a7c1506d6b1a13c54cc7c643a8d4f12b820bc62bff14ef6555b621ab",
+      "test": "cba1629478f3edf8419e42e98def71779018e60e65c826334f2401e2201dd166"
+    },
+    "deterministic_content_hash": "4361a128fabf6f187934efb2d157904c62af0fdba91fd585556377425c126367",
+    "template_trait": "height"
+  },
+  "wheat_preparation/cv_splits/protein/env/FPWW012/split_summary.json": {
+    "task_id": "protein_env_FPWW012",
+    "trait": "protein",
+    "scenario": "ENV",
+    "target_environment": "FPWW012",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 391,
+      "materials": 274,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW022": 272,
+        "FPWW028": 37,
+        "FPWW032": 37,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 44,
+      "materials": 31,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW022": 31,
+        "FPWW028": 5,
+        "FPWW032": 3,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 273,
+      "materials": 273,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 273
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 34,
+      "materials": 34,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 34
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 31,
+      "only_observed_in_target_environment": 3
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "59335a72df9fb155a39b6a1c969f1326a5b5b318c4d906600c58c7f25d3c96bd",
+      "validation": "0dad5bf51bf557feaea079684366f0d9dc9422c3b6a1ce833153faa28c6315c6",
+      "test": "69e3ab00125146911324bcc9aaba3c76d235efc59b4a0feddef8c14b6f6604ef"
+    },
+    "deterministic_content_hash": "8f31480bc9e688eba0dccc0110110d4493c44a373b1bdb048327ae0d79d2bb56",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "acf8edca5abc7185173acce69eaace31809f64b923c31b2c1785ae6011016632"
+    }
+  },
+  "wheat_preparation/cv_splits/protein/env/FPWW018/split_summary.json": {
+    "task_id": "protein_env_FPWW018",
+    "trait": "protein",
+    "scenario": "ENV",
+    "target_environment": "FPWW018",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 667,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW022": 272,
+        "FPWW028": 38,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 75,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW022": 31,
+        "FPWW028": 4,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 0,
+      "materials": 0,
+      "environments": 0,
+      "records_by_environment": {}
+    },
+    "excluded_unseen_genotypes": {
+      "records": 0,
+      "materials": 0,
+      "environments": 0,
+      "records_by_environment": {}
+    },
+    "exclusion_reasons": {},
+    "old_split_used": false,
+    "available": false,
+    "stability_flag": "unavailable",
+    "status": "unavailable_below_12_test_records",
+    "file_sha256": {
+      "train": "d2329731f50b7879a1c392279ed8bb6ad06e34c50ab5d0a2881e32a05d7a1137",
+      "validation": "a3dedce7d74cd231b2a4f9daa824d4afcc1d43de01f90569d3a629f729c80190",
+      "test": "dd766de78578261c127e56cf05b531d35f9571585ac455e82cca8e28eef5a2fb"
+    },
+    "deterministic_content_hash": "bc21e0dabbc41c820cc81ae9ed765e4b8cd3f847d183626c13382bd3c7c8395c",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "a52e6cec3660718cbcd3196e346ffb177ab03c350adedaee0a0f30ae073168e2"
+    }
+  },
+  "wheat_preparation/cv_splits/protein/env/FPWW022/split_summary.json": {
+    "task_id": "protein_env_FPWW022",
+    "trait": "protein",
+    "scenario": "ENV",
+    "target_environment": "FPWW022",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 395,
+      "materials": 277,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW028": 38,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 44,
+      "materials": 31,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW028": 4,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 272,
+      "materials": 272,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 272
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 31,
+      "materials": 31,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 31
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 31
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "b06131193992294567a7bdf380241a3836d3817aafd85cc5a83106bbf94a8ef8",
+      "validation": "cabb497925e59433ecbfefc02534b9650c0d564ac1757dfea8b4fed84a834a2f",
+      "test": "b9b341cc9bd9e12980e05954f79404950d7d32657af0dcf8aa65f612a9ab4cb4"
+    },
+    "deterministic_content_hash": "fba07d2131df26766700900b0c8c8870ac19aecf991896be141b97240bee886f",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "f7c48200126bde4ed60678b4d53ee8e2c031fd36415f3b37535d4caea6ae2f5f"
+    }
+  },
+  "wheat_preparation/cv_splits/protein/env/FPWW028/split_summary.json": {
+    "task_id": "protein_env_FPWW028",
+    "trait": "protein",
+    "scenario": "ENV",
+    "target_environment": "FPWW028",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 630,
+      "materials": 277,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW022": 273,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 70,
+      "materials": 31,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW022": 30,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 36,
+      "materials": 36,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 36
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 6,
+      "materials": 6,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 6
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 6
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "5f31fc3aad2f7b48f23ff15459ecd7439a40937c5215b5bbd622406845766da8",
+      "validation": "0f021a9f799d21b9bd351ee833eb31fe1f5144e5b1c02ce8671d675934b57d15",
+      "test": "be831f390f8450e44cf297ac69c2507c6fb393ab23aed96bd103302a6a6fa0e0"
+    },
+    "deterministic_content_hash": "4d8b540927006e8baf774ed43fa25375bc7db17bc0f3f822b7722ed24926423e",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "ffe5ff7dabaffd7b24f8eaddd7eeed3257c662a289f791784a22360b4a637f5b"
+    }
+  },
+  "wheat_preparation/cv_splits/protein/env/FPWW032/split_summary.json": {
+    "task_id": "protein_env_FPWW032",
+    "trait": "protein",
+    "scenario": "ENV",
+    "target_environment": "FPWW032",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 634,
+      "materials": 278,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 277,
+        "FPWW022": 275,
+        "FPWW028": 38,
+        "FPWW033": 44
+      }
+    },
+    "validation": {
+      "records": 68,
+      "materials": 30,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW022": 28,
+        "FPWW028": 4,
+        "FPWW033": 6
+      }
+    },
+    "test": {
+      "records": 35,
+      "materials": 35,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 35
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 5,
+      "materials": 5,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 5
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 5
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "c61424201646ea41ed1a50b5ac1f729fc789f059b20ec196f9dbe61b0991e10a",
+      "validation": "9584f2e514352658caa527fa7896e18e6256a8cece1f0a10616b3c3d4deb6727",
+      "test": "7c31fe545804e41de4aedb0f8a11cbd5595382301b614d4d88d0059c8ad95491"
+    },
+    "deterministic_content_hash": "33f111b71d501ddc781cc7480f7e557fb793ff6a1e8ece91134c2c3a45974285",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "5bc7aac589d6d18b19203124ddc6a80934be1b10aa0b494369a95ad027be50a3"
+    }
+  },
+  "wheat_preparation/cv_splits/protein/env/FPWW033/split_summary.json": {
+    "task_id": "protein_env_FPWW033",
+    "trait": "protein",
+    "scenario": "ENV",
+    "target_environment": "FPWW033",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 622,
+      "materials": 277,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW022": 272,
+        "FPWW028": 38,
+        "FPWW032": 36
+      }
+    },
+    "validation": {
+      "records": 70,
+      "materials": 31,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW022": 31,
+        "FPWW028": 4,
+        "FPWW032": 4
+      }
+    },
+    "test": {
+      "records": 45,
+      "materials": 45,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 45
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 5,
+      "materials": 5,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 5
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 5
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "f0c75cfdd681a1ae0c6b3b699517ed1a05a20bed6b06747eb4e652346dcce22c",
+      "validation": "cf41a66c848d6bf7880d32150bf1f7c1a4974c50ae07b40c5b0c2bb5b018090a",
+      "test": "f9d460d72b004ff15a9f28c4745de983c06927635921683efc445451496306a9"
+    },
+    "deterministic_content_hash": "cdec64a557918ef53e7eecb4f81ccf03115fa1a51200aee68dc2cd0acf0534b8",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "792a0486dc65c699f4c7504af7f61071e080c71fac9be54c08807eebb4b430d2"
+    }
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW012/fold_00/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW012_fold_00",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 262,
+      "materials": 184,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW022": 182,
+        "FPWW028": 21,
+        "FPWW032": 27,
+        "FPWW033": 32
+      }
+    },
+    "validation": {
+      "records": 30,
+      "materials": 21,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW022": 21,
+        "FPWW028": 2,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "33fd041288bb0d7ee4d76546d0b3a67ccc61facdd053476b4be0728626e0654d",
+      "validation": "a0b8d31616d9ea056a376dd0b587887b1a29d20018b9744484568c5523a11a78",
+      "test": "3a8bdcaa7dd1825566089bcccec9748c3019bb7798982dc2424e91709694252e"
+    },
+    "deterministic_content_hash": "8de8648499409bd40c0aebe64ffc3d237bfae6ba0e778e0457ce25197181ba01"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW012/fold_01/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW012_fold_01",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 261,
+      "materials": 183,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW022": 182,
+        "FPWW028": 29,
+        "FPWW032": 22,
+        "FPWW033": 28
+      }
+    },
+    "validation": {
+      "records": 29,
+      "materials": 20,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW022": 20,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "d46d3ea73f9eb231b613cdb7e314a3ca36f92460046706e82809560dadb5b060",
+      "validation": "d57872b8814c3209babb711ea77f882ddaf638013bbe9a5c8d43851f2fe7650f",
+      "test": "47e8686833b6efa866ded4ec57009ed38546860a6ea496b1fc54f298dbc32bf5"
+    },
+    "deterministic_content_hash": "af47c3b70dd57a76b333d78977ffb5ceaa5542e1bbeaf5cae17989671980aa7c"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW012/fold_02/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW012_fold_02",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 261,
+      "materials": 183,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW022": 181,
+        "FPWW028": 25,
+        "FPWW032": 24,
+        "FPWW033": 31
+      }
+    },
+    "validation": {
+      "records": 29,
+      "materials": 20,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW022": 20,
+        "FPWW028": 4,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 103,
+      "materials": 103,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 103
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "061f1bdba0c3265b26392d27db86cadbfd0c54c8f3cf259d4cc0af156048ef16",
+      "validation": "61ea7f0227741e93e8490ceeb46df806ce5134e233e5c65677bbd40e6e20c7b5",
+      "test": "5603ad18168b1d460fde640d070715fd6ea631804eff5796f3b3c1e40cfdaaa4"
+    },
+    "deterministic_content_hash": "e9189b647cd892029266381f20722c5cb9cb4d4bc47e22362775b7bcee1cee0d"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW018/fold_00/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW018_fold_00",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 667,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW022": 272,
+        "FPWW028": 38,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 75,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW022": 31,
+        "FPWW028": 4,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 0,
+      "materials": 0,
+      "environments": 0,
+      "records_by_environment": {}
+    },
+    "old_split_used": false,
+    "available": false,
+    "stability_flag": "unavailable",
+    "status": "unavailable_below_12_test_records",
+    "file_sha256": {
+      "train": "8de2336db14021ed01496e2393d3bdcd3e6b406f115d77cbfb99ce96e93f2183",
+      "validation": "a39e0141ed0f867f185a2eacf881e49351babb545f211d83ff24a92367a4f38d",
+      "test": "dd766de78578261c127e56cf05b531d35f9571585ac455e82cca8e28eef5a2fb"
+    },
+    "deterministic_content_hash": "2dc8fdc60bd5fa1884d831e3872ed5937ca88c024969b986f59df7edc08dcc32"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW018/fold_01/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW018_fold_01",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 668,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW022": 273,
+        "FPWW028": 37,
+        "FPWW032": 36,
+        "FPWW033": 46
+      }
+    },
+    "validation": {
+      "records": 74,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW022": 30,
+        "FPWW028": 5,
+        "FPWW032": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 0,
+      "materials": 0,
+      "environments": 0,
+      "records_by_environment": {}
+    },
+    "old_split_used": false,
+    "available": false,
+    "stability_flag": "unavailable",
+    "status": "unavailable_below_12_test_records",
+    "file_sha256": {
+      "train": "48cdebe0896a3eee0e0c7a884322d0508c15b11d1a1b538011183aeaa61f45c1",
+      "validation": "a7f3e02ae154c7c097a97225f2685e0069eb3efce10c32caaefd0c3dc09043c5",
+      "test": "dd766de78578261c127e56cf05b531d35f9571585ac455e82cca8e28eef5a2fb"
+    },
+    "deterministic_content_hash": "486cb5945c0fad96ff1264c87de3eb0e8b3facdcff6b057d1914133c8f5c33f0"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW018/fold_02/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW018_fold_02",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 667,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW022": 272,
+        "FPWW028": 38,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 75,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW022": 31,
+        "FPWW028": 4,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 0,
+      "materials": 0,
+      "environments": 0,
+      "records_by_environment": {}
+    },
+    "old_split_used": false,
+    "available": false,
+    "stability_flag": "unavailable",
+    "status": "unavailable_below_12_test_records",
+    "file_sha256": {
+      "train": "160e7ef493b6021eabd268458fcc08f950ae3240b5516a48b1ca90b8d1da19f2",
+      "validation": "844fba03638c0b4027aabc98dd894d97f50edaaa6d46a5822ac913967a6e653b",
+      "test": "dd766de78578261c127e56cf05b531d35f9571585ac455e82cca8e28eef5a2fb"
+    },
+    "deterministic_content_hash": "6654ffd887aaf2ff703d3a9aab5ab00d3a85992f95a2c49626ab6dca658affe1"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW022/fold_00/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW022_fold_00",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 271,
+      "materials": 185,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 184,
+        "FPWW028": 27,
+        "FPWW032": 27,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 31,
+      "materials": 22,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 22,
+        "FPWW028": 4,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "81b016562d8c05c2f0d89a9e571d770aafd9955d0ef39039320a71236466708d",
+      "validation": "9c37a687ce2c68245ffddb509948f8f260a228b63e09845653cefeeb8a8df5bd",
+      "test": "0720b204193d73d3d5a08820f1724fb144d4c64cc8d6e86b0ed3724616219d8a"
+    },
+    "deterministic_content_hash": "d8d69c8f5309dcf99d4ad9817a2f2337a3642615131cfaae1ceeab44b9adc2aa"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW022/fold_01/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW022_fold_01",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 268,
+      "materials": 186,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW028": 25,
+        "FPWW032": 26,
+        "FPWW033": 32
+      }
+    },
+    "validation": {
+      "records": 30,
+      "materials": 21,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "e98cbb3a3a08e5ef7cc5136c66105285e8eb82a9bfdb72cb3c976050ca260f58",
+      "validation": "f140fa279efdc686ce7e4ab05af4c8bcd940a6a6403dd40ecd36a9f9842da552",
+      "test": "97b44dfd2d7ffef5ff5d3b65c3d1f2f5e2de357e11d8ac53ae6a91a91b3c54de"
+    },
+    "deterministic_content_hash": "7e6e3ac72b89e7df4bccd87223744e8f1c413710fe951fb99518df36990292a3"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW022/fold_02/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW022_fold_02",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 258,
+      "materials": 187,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 186,
+        "FPWW028": 23,
+        "FPWW032": 21,
+        "FPWW033": 28
+      }
+    },
+    "validation": {
+      "records": 28,
+      "materials": 20,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 20,
+        "FPWW028": 2,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "53d46ab96b6cfb6b2c82b9f3eaad91520b33c8749c82123c58c2624b69197c07",
+      "validation": "3b443310e49bb11d899ebc44e83f35b419458b51fc2ae42bb42a9e00275cbf94",
+      "test": "d30313c8c5b08a698ca48d57688451b4d15fc5e06c9f3ff8dcfbac61709108e6"
+    },
+    "deterministic_content_hash": "fab51606b9e27376472f758a6f1e34c7510c1097aa398cf922cf14b2c28b9ee3"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW028/fold_00/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW028_fold_00",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 587,
+      "materials": 264,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 263,
+        "FPWW022": 259,
+        "FPWW032": 29,
+        "FPWW033": 36
+      }
+    },
+    "validation": {
+      "records": 67,
+      "materials": 30,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW022": 30,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "c92a4f5510a3da7b198d8f611658cda4c95044750fae15dace55a39e241c1fba",
+      "validation": "7708952113d38ad0f152d6016ef8aa9e5163bf762bd5274f090f8c6197531e6d",
+      "test": "f0cbd255de385f0bc7f76da335661b80c782b57696c16a57ee9f575a80396b6c"
+    },
+    "deterministic_content_hash": "8807abb7598a535b9dfa13970d116f3fd4c8ca05d389d0071d7f221e21a498a2"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW028/fold_01/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW028_fold_01",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 592,
+      "materials": 263,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 262,
+        "FPWW022": 259,
+        "FPWW032": 32,
+        "FPWW033": 39
+      }
+    },
+    "validation": {
+      "records": 68,
+      "materials": 31,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW022": 30,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "f0c02109c3c3a05365a64a749d30350c70e65f52833f2b30e28994385bee390f",
+      "validation": "c46e942e0a7ed143f843e075dd3b1d42d5f585f5d33b29a0d6480dc4946697ab",
+      "test": "038a10e15524227c09c67b771bb95f2485404aba45c965553fe203659e0a687b"
+    },
+    "deterministic_content_hash": "0395c9758ea2a4e80832c8dd41287b5553b82176781bc640d3752be8481e960b"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW028/fold_02/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW028_fold_02",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 590,
+      "materials": 264,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 263,
+        "FPWW022": 260,
+        "FPWW032": 31,
+        "FPWW033": 36
+      }
+    },
+    "validation": {
+      "records": 66,
+      "materials": 30,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW022": 29,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "7198c94e72559e3a29955f8ab9b4a96389bdbb9d3750edff8e4b3682b8e3c215",
+      "validation": "3c0ac29a240985055785ba62827cabfe08949d8f419eb1db066ec241a11f482c",
+      "test": "3c0729355cdf4a5fac894ec0d4ba2b3e5bf7910551ba77c77ddff3f31ff54745"
+    },
+    "deterministic_content_hash": "68e52f81fb5b35f0b6d6f9346904ac46cc3216c3a1045925cd8885dbf9c6b7f5"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW032/fold_00/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW032_fold_00",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 590,
+      "materials": 266,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 265,
+        "FPWW022": 261,
+        "FPWW028": 31,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 65,
+      "materials": 29,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW022": 29,
+        "FPWW028": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "670fb41df2c7e58ba5e92b6f3c7997edea0490cf6e034c545ac5c90240bc0c7d",
+      "validation": "00d3c7b251eb7777a6afdc88632c203c02c176b782c70e3bdfb7e7bfa5dd054b",
+      "test": "4b78d4a40bfbf4fa686937c6006a8316a60ca7dfeabad184fe34fcd260bf0ef6"
+    },
+    "deterministic_content_hash": "84a8d189f7185b95cb44de40ff38aa41ad5bd3e9f94c7df7935650729717f3e5"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW032/fold_01/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW032_fold_01",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 594,
+      "materials": 267,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 267,
+        "FPWW022": 263,
+        "FPWW028": 31,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 64,
+      "materials": 28,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 28,
+        "FPWW022": 28,
+        "FPWW028": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "7140b9ff1a218c73894c13b2b80009bcfdd757190118a5dfcaabe146a91898e9",
+      "validation": "1b578a65abc1b43daeb91e1a09496ae873ab1acfd53527f9e80c30d92b0ab174",
+      "test": "33be30533086faa59ca9c4fda1720eef51d89096945b607f4fad192d53f662b2"
+    },
+    "deterministic_content_hash": "4122c82d0c8e46e3da7534e760d3e728b415efdfc14e900237ef6ff4f51c70fb"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW032/fold_02/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW032_fold_02",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 591,
+      "materials": 264,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW022": 261,
+        "FPWW028": 34,
+        "FPWW033": 32
+      }
+    },
+    "validation": {
+      "records": 66,
+      "materials": 30,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 14
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "bd62a26ed132f4b4dd198d511fe27d63fb7ed366f9321e4627bb1bf1083f3974",
+      "validation": "f8dbb949e6003182b8d0f183978de7106e39674004cd62c519ff65234f526584",
+      "test": "7011034abd44377fac69e5381aea777e32b007a4de330812f6c398d5f5afff25"
+    },
+    "deterministic_content_hash": "011e20cd58ebe7409937ed0a8f7a352c8ddc67272c2f0d36a9d3afc6dc2e873d"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW033/fold_00/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW033_fold_00",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 574,
+      "materials": 262,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 262,
+        "FPWW022": 258,
+        "FPWW028": 31,
+        "FPWW032": 23
+      }
+    },
+    "validation": {
+      "records": 64,
+      "materials": 29,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW022": 29,
+        "FPWW028": 3,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "1df528a9d7665f90a1a7828bc4f5c9f20c31f342606568500c9d35397cd54917",
+      "validation": "a7350b9962e56fca898328310e9e25601a8024a87234ca1bca18bfe58e1802cd",
+      "test": "fe8dd1b1c5ce86c7bcd46fcceec1bffca37e984e0ac768054be2e6b9c46a8046"
+    },
+    "deterministic_content_hash": "b76fbf98c6e44123048fa540be6b57c14a064e91ab9243d15695b9e6566cd068"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW033/fold_01/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW033_fold_01",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 573,
+      "materials": 261,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 261,
+        "FPWW022": 258,
+        "FPWW028": 29,
+        "FPWW032": 25
+      }
+    },
+    "validation": {
+      "records": 66,
+      "materials": 31,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW022": 30,
+        "FPWW028": 3,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 16,
+      "materials": 16,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 16
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "1b88b93ac10b4cc1d33c63bafe05f3acc1cf84916766c93e365646400dbcf0a0",
+      "validation": "e7d84075feaef0bcbe07dab46bda39f0936cf407d8b82ce5227a2d4225374afc",
+      "test": "4104085bdb75bb0eb52e18d027bbfa9031a8e546017d644ab7f8904929aaf45f"
+    },
+    "deterministic_content_hash": "3feb37aa308919de9b05eff8d92ad0fe44d0836aac1cd465e52777ef7d4f3a29"
+  },
+  "wheat_preparation/cv_splits/protein/g_and_e/FPWW033/fold_02/split_summary.json": {
+    "task_id": "protein_g_and_e_FPWW033_fold_02",
+    "trait": "protein",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 571,
+      "materials": 262,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 261,
+        "FPWW022": 257,
+        "FPWW028": 29,
+        "FPWW032": 24
+      }
+    },
+    "validation": {
+      "records": 64,
+      "materials": 29,
+      "environments": 4,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW032": 2
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "ec547ca770868ad5a5702d78d882cdc6a05baeeb0feb777a8c28eaaf47e59de6",
+      "validation": "4ab82cc307836d34d09e9b9874b80e6ba3052f2ac4deb8c7113757d7742fff5a",
+      "test": "36cf3d3ffa1be8feed3441ceb2c468e0996d9cddc6048eabe12799bd28f8c39b"
+    },
+    "deterministic_content_hash": "511989b98a2751272b2904c27e3a94c46bf926196340d321696f4335fd8b8692"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/env/FPWW012/split_summary.json": {
+    "task_id": "spike_count_final_env_FPWW012",
+    "trait": "spike_count_final",
+    "scenario": "ENV",
+    "target_environment": "FPWW012",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 663,
+      "materials": 274,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 272,
+        "FPWW022": 272,
+        "FPWW028": 37,
+        "FPWW032": 37,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 75,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 31,
+        "FPWW022": 31,
+        "FPWW028": 5,
+        "FPWW032": 3,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 273,
+      "materials": 273,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 273
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 34,
+      "materials": 34,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 34
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 31,
+      "only_observed_in_target_environment": 3
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "8aef92e3ec51158a1efed26be2fb63e21c91a64312364754e66006d01b5ff625",
+      "validation": "c7b63fa70f19fe08db4abaf52e023e28749496204cd1d4e736e165e55c8744ad",
+      "test": "d6b333d5561cfcd2e7ab91b47c08f741bc56cf7d53f9ee5661938e55d708f42e"
+    },
+    "deterministic_content_hash": "4180fa2382899703039c7ea7fd5fa4fef0fcfefbbb3873a8b1e98a335aff701d",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "07001dc412a52ee7f5cb21f0227c09e0aa8b1649628a607a6cecf0c55ee1721d"
+    }
+  },
+  "wheat_preparation/cv_splits/spike_count_final/env/FPWW018/split_summary.json": {
+    "task_id": "spike_count_final_env_FPWW018",
+    "trait": "spike_count_final",
+    "scenario": "ENV",
+    "target_environment": "FPWW018",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 667,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW022": 272,
+        "FPWW028": 38,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 75,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW022": 31,
+        "FPWW028": 4,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 272,
+      "materials": 272,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 272
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 31,
+      "materials": 31,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 31
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 31
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "6dac0cd899bf540e2d7cc128b429a909474122eaafa190563043d0bf2fb83e8e",
+      "validation": "9f65e359ad8167e601f15dc930bcaf77b38d315c5314c564cbbf2b4be60b3a15",
+      "test": "69d306461bc5518fcec09dee34b0a895071d5edb9054db0ce3ac1133ab33ad89"
+    },
+    "deterministic_content_hash": "7412951b699fee055962e6411c971c78570552f00f86dd84c2059dc47b630c6d",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "4911157dbc725c9bf151ed67df9207b68333b6a27e5f4843e9a2a6d87f2543df"
+    }
+  },
+  "wheat_preparation/cv_splits/spike_count_final/env/FPWW022/split_summary.json": {
+    "task_id": "spike_count_final_env_FPWW022",
+    "trait": "spike_count_final",
+    "scenario": "ENV",
+    "target_environment": "FPWW022",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 667,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 272,
+        "FPWW028": 38,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 75,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 31,
+        "FPWW028": 4,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 272,
+      "materials": 272,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 272
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 31,
+      "materials": 31,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 31
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 31
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "45f7b8ef2399cd166e0cb6cba094292a94d23e09dfd2dc4cc98fceb18dbd6d45",
+      "validation": "38e065d27914e3aa7045eac92ed546400ef9b6f5c8d77f557e6e9c64c03a2b4e",
+      "test": "7b2ecdc2621d9c3fa041a9c3b92fa0de504cba0a1cd274da5d78bf19874d7e6e"
+    },
+    "deterministic_content_hash": "2e8db1f30ab88dfa2f968348d6d20ee093de9314c00ffefa02ddfad8be1cd8b8",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "9bce35fbd41dea942474515982b9ff74fe039078633da1ea485862d4c179bcd2"
+    }
+  },
+  "wheat_preparation/cv_splits/spike_count_final/env/FPWW028/split_summary.json": {
+    "task_id": "spike_count_final_env_FPWW028",
+    "trait": "spike_count_final",
+    "scenario": "ENV",
+    "target_environment": "FPWW028",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 899,
+      "materials": 276,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 275,
+        "FPWW018": 271,
+        "FPWW022": 271,
+        "FPWW032": 37,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 104,
+      "materials": 32,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 32,
+        "FPWW018": 32,
+        "FPWW022": 32,
+        "FPWW032": 3,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 39,
+      "materials": 39,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 39
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 3,
+      "materials": 3,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 3
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 3
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "5180fe5c76f6b087cfb9623feaff7ed4bd87f74b0580888eda0884b58b9a1cb6",
+      "validation": "b8630510b6928ffab247a2334877fb9f52315e301cc1122cd847e04a70d686c5",
+      "test": "2594d19c2712330d2bd3f796a4c715f7bd5655b3b155440fd8c5c7d4e6af94d1"
+    },
+    "deterministic_content_hash": "53c08d44ae4ff69247613b43e4fbe597e62f9a832384874c1685b10b49a076eb",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "338da5c52f0b7464178998fecfaa78a7221882815088909fcdbc5babc774eb7b"
+    }
+  },
+  "wheat_preparation/cv_splits/spike_count_final/env/FPWW032/split_summary.json": {
+    "task_id": "spike_count_final_env_FPWW032",
+    "trait": "spike_count_final",
+    "scenario": "ENV",
+    "target_environment": "FPWW032",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 905,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 277,
+        "FPWW018": 273,
+        "FPWW022": 273,
+        "FPWW028": 38,
+        "FPWW033": 44
+      }
+    },
+    "validation": {
+      "records": 100,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW028": 4,
+        "FPWW033": 6
+      }
+    },
+    "test": {
+      "records": 37,
+      "materials": 37,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 37
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 3,
+      "materials": 3,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 3
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 3
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "982076672bb50889c0b5fd2248fa4997134eeba9a4b8fd1ba2c13887bb5b37e9",
+      "validation": "13295d16d71772c8fe622c22d3c83b397a2db095dc4fc46ecd88dcce5a55c308",
+      "test": "c48bb8323ff08244c664a8deb98b687cce8c52194ff43385a3c80ede1719cd4e"
+    },
+    "deterministic_content_hash": "783842a56a5e81799384570bf5fd6781718f858fd0294770894f1e65c6f342fb",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "95815b4ed9145c02c581b417a6f10d295008208d12826aa5f6fccd6c722ffba3"
+    }
+  },
+  "wheat_preparation/cv_splits/spike_count_final/env/FPWW033/split_summary.json": {
+    "task_id": "spike_count_final_env_FPWW033",
+    "trait": "spike_count_final",
+    "scenario": "ENV",
+    "target_environment": "FPWW033",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 894,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 272,
+        "FPWW022": 272,
+        "FPWW028": 38,
+        "FPWW032": 36
+      }
+    },
+    "validation": {
+      "records": 101,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 31,
+        "FPWW022": 31,
+        "FPWW028": 4,
+        "FPWW032": 4
+      }
+    },
+    "test": {
+      "records": 44,
+      "materials": 44,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 44
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 6,
+      "materials": 6,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 6
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 6
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "13a7693b4f33409898c3c4e4eb31b342ef9306c004936110078842be50851fdd",
+      "validation": "d9addd94b8ce8dcdeb7a0f098237d01b651db4a1c90d2a883831ed43a5a601f1",
+      "test": "adc956c8b697e7a9ddcb24e810b46c37f15c74d6404ee7c0a40aa3f4af2e774d"
+    },
+    "deterministic_content_hash": "7bf72164c95774f80b31b63d23aef9591065b46eb065aa8b66b7055ccc2ef6ad",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "95a86b15039439c424fff32a34ebbaa34f712da835c8c26a378e48be2b56f178"
+    }
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW012/fold_00/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW012_fold_00",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 442,
+      "materials": 185,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 185,
+        "FPWW022": 185,
+        "FPWW028": 24,
+        "FPWW032": 22,
+        "FPWW033": 26
+      }
+    },
+    "validation": {
+      "records": 44,
+      "materials": 18,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 17,
+        "FPWW022": 17,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 103,
+      "materials": 103,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 103
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "dd6f86c1fc0583640ebfc356e34cdb2158d65a6e1b7e44c25632861cc58bb113",
+      "validation": "2ed75be745da64e6ffb4f24f7a369c9489d55db0865a482e61119589894f0e7e",
+      "test": "dd76b11049af7007da58a3a3a89edacfb1309cb101f9569efb3517086f472738"
+    },
+    "deterministic_content_hash": "6c9a20eb2002dff6ac3bec4cc6f82905f2f52cd6636e490752afdfd5ff67f2cc"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW012/fold_01/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW012_fold_01",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 443,
+      "materials": 184,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 182,
+        "FPWW022": 182,
+        "FPWW028": 23,
+        "FPWW032": 25,
+        "FPWW033": 31
+      }
+    },
+    "validation": {
+      "records": 49,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 20,
+        "FPWW022": 20,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "5abb10b9b26014b051e15f4edd0b452433a827cee003881201c112a79f8eb245",
+      "validation": "2234804b1eb34fa37e0d1ce94f91c0f18c916ec6ec037d09b04396aadb842931",
+      "test": "19c8f663e2f71c3ec926731874f244a7407a1d721ee03005c04f5f7ccec7d346"
+    },
+    "deterministic_content_hash": "83c71be33af2358999ec8217f3808de827a50f0ee9b61a2cd5e405f64e2bee95"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW012/fold_02/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW012_fold_02",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 449,
+      "materials": 183,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 181,
+        "FPWW022": 181,
+        "FPWW028": 28,
+        "FPWW032": 25,
+        "FPWW033": 34
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 21,
+        "FPWW022": 21,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "4666b8eda1f2d532f47a7dd615cc172e90a36927affeeda8cf5490b6694a33c0",
+      "validation": "8445fc62f95e38bc1e66b9aaf9e740a52cd21b8bb8c7e78a399977781152da68",
+      "test": "cb740898f5aa7f35e2e7415d941ddfd7540876fa55c4c921bfd3e4e28cec40e9"
+    },
+    "deterministic_content_hash": "06223b61f752529b4b105db1e47c33b46c2b68f700c7289d9cac9edfd662f246"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW018/fold_00/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW018_fold_00",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 446,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW022": 181,
+        "FPWW028": 29,
+        "FPWW032": 22,
+        "FPWW033": 29
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW022": 21,
+        "FPWW028": 4,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "f639565247ca9f00a3a9940d968e44909563d5d1c5027fb05530294b96fe00bf",
+      "validation": "9e764f522d24681350bfbf377431d833c7a8ff1f290d1097bef019c62e3950cd",
+      "test": "da58ce5ce254711ec03d424ae49f7cce674a5dd1427c70316b55d2e9d231d4f7"
+    },
+    "deterministic_content_hash": "caae7b274226686109c57a0db079d9a2967851e3668cbd52687d2c38fa1591f0"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW018/fold_01/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW018_fold_01",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 442,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW022": 181,
+        "FPWW028": 21,
+        "FPWW032": 25,
+        "FPWW033": 30
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW022": 21,
+        "FPWW028": 2,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "872264e4fa2e6db63fbc7772f90e149cfd86462fdc2f22ee79f3e090d291e682",
+      "validation": "eacb1f49e0e602128608efab5a2c07464903559701da029446c38f19361b746e",
+      "test": "4a301d5df6c3c3f0c599668fdb62b3f71b8138581a089a9ec300beb9d96bc392"
+    },
+    "deterministic_content_hash": "c943766133d4d93613302b0413feb20744c3c1ee74f4a9ce12e875df82767014"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW018/fold_02/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW018_fold_02",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 453,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW022": 182,
+        "FPWW028": 24,
+        "FPWW032": 28,
+        "FPWW033": 34
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW022": 20,
+        "FPWW028": 4,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "b2a4aa9983c6591b0799ca2cfb17f6c1765153125f9195cc6e13530fbca24715",
+      "validation": "161f5e5e093078124b560a3fcc85408a6d08dfe9bbca7e42627e3dcf3a3d039e",
+      "test": "b014aa3e53a87c2b286b5af95e8ee60f279744d06b33606a52ec63f7f2689859"
+    },
+    "deterministic_content_hash": "54367d04c9f7984ae0b42ecec99449fa568250500b7c97cc9fe8b911d3964fdd"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW022/fold_00/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW022_fold_00",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 457,
+      "materials": 187,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 186,
+        "FPWW018": 182,
+        "FPWW028": 28,
+        "FPWW032": 28,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 20,
+        "FPWW018": 20,
+        "FPWW028": 4,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "fb74a1797a530a6a1391f26fcf50211e3d44a0d8f185c4334f465e3f1132079a",
+      "validation": "e6c6d072b1f9d3c6e1716a63a88b7c4853f7177d11cd62ffe4cff4e638d55e23",
+      "test": "a2fddf25413c5bc0120445b7c5106e3af34065494f2a3c68d934648188697f7e"
+    },
+    "deterministic_content_hash": "1b2bbebd6f1159001b567aff5f97fd3c8fcc1ef1d955543e12f7a68bf4158b3a"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW022/fold_01/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW022_fold_01",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 436,
+      "materials": 187,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 186,
+        "FPWW018": 183,
+        "FPWW028": 20,
+        "FPWW032": 19,
+        "FPWW033": 28
+      }
+    },
+    "validation": {
+      "records": 47,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 20,
+        "FPWW018": 19,
+        "FPWW028": 2,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "9f59749eb8848a53d474dd754b8a24280d343005c305599b7f7f5ea24ec75588",
+      "validation": "e151ee09cdc7c807769b8f69dd2f4cfd7cc1a4ce66bbf78d45b9a466ffda5775",
+      "test": "b44089af6739c132f6470135281cc7cc1236fea838935d817f01054e08c2fa91"
+    },
+    "deterministic_content_hash": "05641add676098d9d382a1c9516ba7ed033656194c71931cb451dd92b282b53b"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW022/fold_02/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW022_fold_02",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 450,
+      "materials": 185,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 184,
+        "FPWW018": 181,
+        "FPWW028": 27,
+        "FPWW032": 26,
+        "FPWW033": 32
+      }
+    },
+    "validation": {
+      "records": 52,
+      "materials": 22,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 22,
+        "FPWW018": 21,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "standard",
+    "status": "standard",
+    "file_sha256": {
+      "train": "c1617bfb08d6a1c9452bbcc2d4b48cfc4e4693e17b3c3649d24c55d70f159c90",
+      "validation": "b559cb8de6809f495e47de1eb71f40cb4df028c4bf3f38a3aa6c590e160c320b",
+      "test": "c857483229259605cbf3c9fdf8d8f813e15094ac067031b1542ceb5e574e5f8e"
+    },
+    "deterministic_content_hash": "843800cb8dd13ed05db29fc77e0542c3a39718501263ad04b026f5fffb3f3729"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW028/fold_00/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW028_fold_00",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 856,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW032": 34,
+        "FPWW033": 38
+      }
+    },
+    "validation": {
+      "records": 95,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW032": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "4541c0e6ea71b7d62f3e4c7e0912ce042d2d80b96e0c111f003667d2adb1a15b",
+      "validation": "af0ab5357960e744a88d40d12bbd51e3d1b8bf4a8497dbded72005564944e8af",
+      "test": "45494dcd945ca96ccb9253336f77703b8390f6dee3cd41c28b4e5c9825172531"
+    },
+    "deterministic_content_hash": "68ef9c36effc29f19617f3e435b17a1a11beef1c856b649d98a5fe1a80bf9ab3"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW028/fold_01/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW028_fold_01",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 848,
+      "materials": 264,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW032": 28,
+        "FPWW033": 36
+      }
+    },
+    "validation": {
+      "records": 96,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "8da339844e5b201dea6136108e116317a3b0994d5edb7b1d290bc2511ac1237e",
+      "validation": "6f3dcdcd5d8bb85a248a73a4b05b40b949fd5610548d2105ac887bf16d1da36e",
+      "test": "0d2f328b520e53138d7db69c59d080d69c1dce9ba032f81bf47280f820f9db90"
+    },
+    "deterministic_content_hash": "82413348c781aec243a4294acedc4ea21fb1fa7cd342bd2fc45a51206f81ff9b"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW028/fold_02/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW028_fold_02",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 845,
+      "materials": 263,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 262,
+        "FPWW018": 259,
+        "FPWW022": 259,
+        "FPWW032": 28,
+        "FPWW033": 37
+      }
+    },
+    "validation": {
+      "records": 97,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "83db6a50cdbeba36643f4e52bd5c3ceff84746dcbd088c27d25ecc7d413bf6de",
+      "validation": "a19aed92812fc0e93d2ecfd89d47fa80ed02d958ced8fdeee5df8b12e242eb94",
+      "test": "0914b2ebe983e7ad23df631882927e25329508e022bb6842557526275f35342c"
+    },
+    "deterministic_content_hash": "91498e3a97b0cedeb5980b6e706a953234bedc2ba31c3b07b999207bd89e0b21"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW032/fold_00/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW032_fold_00",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 860,
+      "materials": 267,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 267,
+        "FPWW018": 263,
+        "FPWW022": 263,
+        "FPWW028": 34,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 92,
+      "materials": 28,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 28,
+        "FPWW018": 28,
+        "FPWW022": 28,
+        "FPWW028": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "164c95e2ed0b9c1b9759c18d703dbbe0adb5bffc5ffa585ed8eeee8bbf0cfd0e",
+      "validation": "67cbca8723f67ff0604d1db2fc7db487fb58921e3a4a71be007d2702e661993d",
+      "test": "352ccae09916006bbf6bfbd8941480fc692b96f077598e7cf846ca644237cff0"
+    },
+    "deterministic_content_hash": "f91a791567d818f6032d759be63e52b24a05de7471f148a83a770692eb2196a0"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW032/fold_01/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW032_fold_01",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 852,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 261,
+        "FPWW022": 261,
+        "FPWW028": 33,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 95,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "637759afbd46937a7ecd8d1034e15307958fe93edf90791a194e401128ce3603",
+      "validation": "8788bf6ce15a17e35436d06c3e49cc42fd313cf6017f57f2d3a89aaf9abd6e46",
+      "test": "abc890b9a7a6cd0cb96a703adecb42ab0f0d634296a9b79b97ca76daeba16d58"
+    },
+    "deterministic_content_hash": "6bd1ab3bad6bfb44019e6c56c0090a0685c350b3fe1b590c3a7970a035bfa7f8"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW032/fold_02/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW032_fold_02",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 848,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 261,
+        "FPWW022": 261,
+        "FPWW028": 30,
+        "FPWW033": 32
+      }
+    },
+    "validation": {
+      "records": 94,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 14
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "bb88c1ac4eb8c83bf4d32c5ee3a5f3c2987ca10d6887fb1fc8edc4a2e9b3ed1c",
+      "validation": "cb82361ce38d0e66487bd41731b718f7e2f51ef1b502d954d9901cb01128abbb",
+      "test": "63915b2f27e19c2755ade6952eef21db369dd4d6b19bcd6bd76b05b1e0536855"
+    },
+    "deterministic_content_hash": "74a7080f6f3f5d095aa5fac3856bbe47546a29f8a421b3351451fa6e5256c272"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW033/fold_00/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW033_fold_00",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 0,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 831,
+      "materials": 263,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 262,
+        "FPWW018": 258,
+        "FPWW022": 258,
+        "FPWW028": 29,
+        "FPWW032": 24
+      }
+    },
+    "validation": {
+      "records": 93,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW032": 2
+      }
+    },
+    "test": {
+      "records": 16,
+      "materials": 16,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 16
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "2764d16b0c71d47a33e6ad206de452b9a9f515eb6e3b58a3ed7f5f5ccef0d269",
+      "validation": "3ea0dadcefa0c10b96e34b2884d6388935dcc4b9e1c050c6dc1772204b667308",
+      "test": "76877a5513acdec9e082a0eac2b7bebfeeb0837ae061ef254cfa4db3d104851c"
+    },
+    "deterministic_content_hash": "9f2508a9ce2579b345f5a6ee5d3a69c25f6ec9022dca3dc95774ec513ff2d572"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW033/fold_01/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW033_fold_01",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 1,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 827,
+      "materials": 261,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 261,
+        "FPWW018": 257,
+        "FPWW022": 257,
+        "FPWW028": 28,
+        "FPWW032": 24
+      }
+    },
+    "validation": {
+      "records": 93,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 3,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "ad1911648d4bc754eaf447a037f83893c8b97bfd065527553cc7b6e2c4446701",
+      "validation": "73b599bed44ca29df442959fd2ce4bd66812ae779781c2ba1b324940e5568eab",
+      "test": "b6d3f5759d24a2ed3202e5ed9c99c624e199d01729ab12749c744bfb604fe072"
+    },
+    "deterministic_content_hash": "0accf9618618677bf5b88e1065caeb43dfd0c0deb441b23fd719878b3f374f7a"
+  },
+  "wheat_preparation/cv_splits/spike_count_final/g_and_e/FPWW033/fold_02/split_summary.json": {
+    "task_id": "spike_count_final_g_and_e_FPWW033_fold_02",
+    "trait": "spike_count_final",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 2,
+    "seed": 3407,
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 838,
+      "materials": 263,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 263,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW028": 31,
+        "FPWW032": 24
+      }
+    },
+    "validation": {
+      "records": 91,
+      "materials": 28,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 28,
+        "FPWW018": 28,
+        "FPWW022": 28,
+        "FPWW028": 4,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": false,
+    "available": true,
+    "stability_flag": "unstable_small_n",
+    "status": "unstable_small_n",
+    "file_sha256": {
+      "train": "c86dc07049581be77a2bb92e74a5699b7f68701f262e83f6530acacdf27a89c3",
+      "validation": "13f0f0cfd5def7cc234705cf7f94709e97844924fc6a26acffc648e88903a55c",
+      "test": "983e566ef787207826176d71214ccbfc5d21ce9c5c0ec30dbf2f8c1fd633f1d2"
+    },
+    "deterministic_content_hash": "747027b8bbf78e901e0e6ca6d999832f224c09a6f20f31fdceac95defa1e8a38"
+  },
+  "wheat_preparation/cv_splits/yield/env/FPWW012/split_summary.json": {
+    "task_id": "yield_env_FPWW012",
+    "trait": "yield",
+    "scenario": "ENV",
+    "target_environment": "FPWW012",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 663,
+      "materials": 274,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 272,
+        "FPWW022": 272,
+        "FPWW028": 38,
+        "FPWW032": 36,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 75,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 31,
+        "FPWW022": 31,
+        "FPWW028": 4,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 273,
+      "materials": 273,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 273
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 34,
+      "materials": 34,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 34
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 31,
+      "only_observed_in_target_environment": 3
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "16e12fabe48c8b23e1f48055f9c68210afd269a540d5cb8ec7af9e0bfa746da6",
+      "validation": "5188a0b6a5b30370cecc70a5f45bb7fcef99d5ce586b1fe4d8de432c24fbbea2",
+      "test": "1946c9905d10bc578e2f4c8a2947f2e3805a4c56e55d611c36b10792b4ae62a2"
+    },
+    "deterministic_content_hash": "3212c3f4d216dce30fc02b0107a24fe66bc32e0cc0d50af096da6e3e2a064522",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "a2ec85138b57f8c559e031c611f05cf1550746ffb084d821eb088b6a5aba1e46"
+    }
+  },
+  "wheat_preparation/cv_splits/yield/env/FPWW018/split_summary.json": {
+    "task_id": "yield_env_FPWW018",
+    "trait": "yield",
+    "scenario": "ENV",
+    "target_environment": "FPWW018",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 668,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW022": 273,
+        "FPWW028": 37,
+        "FPWW032": 36,
+        "FPWW033": 46
+      }
+    },
+    "validation": {
+      "records": 74,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW022": 30,
+        "FPWW028": 5,
+        "FPWW032": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 273,
+      "materials": 273,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 273
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 30,
+      "materials": 30,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 30
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 30
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "9a146ba8ba11198bb80533576d91d199152e404e1fd9b9cd27bd71f322fabbed",
+      "validation": "ab7ef20ab3a882c4bce51f10b73e6539f4a47430ee34f9216ca03013b9067992",
+      "test": "ed422dc706796927f0a45df6aba01702861e8f00dae08aaa699611f67b46af78"
+    },
+    "deterministic_content_hash": "f7f9fd5644d8ede52513f729fbadea6a19e56d1132e36868886b071c30809aa7",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "6ac811107caf8cd4449cc5d33eca5a60803d1721cee8ec92141402260c91f2d8"
+    }
+  },
+  "wheat_preparation/cv_splits/yield/env/FPWW022/split_summary.json": {
+    "task_id": "yield_env_FPWW022",
+    "trait": "yield",
+    "scenario": "ENV",
+    "target_environment": "FPWW022",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 668,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 273,
+        "FPWW028": 37,
+        "FPWW032": 36,
+        "FPWW033": 46
+      }
+    },
+    "validation": {
+      "records": 74,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 30,
+        "FPWW028": 5,
+        "FPWW032": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 273,
+      "materials": 273,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 273
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 30,
+      "materials": 30,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 30
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 30
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "c3d8602a0a3b1ff0e6f98432fe29f06eda50439bc3afe4924d1f412850e55015",
+      "validation": "c15b2982c5167870580da7c6381c24ee5e83e2a79d4343f3ebf1e02101603d06",
+      "test": "c6458de4a8872bb9132e684dd32779ce2ea550f993c0ce479e184ac95f92eda7"
+    },
+    "deterministic_content_hash": "9806a6036d720458016bc1c5fc985233785dc0c5216a6ee752ef483f011b010c",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "f10ce0d18b36cd32cc9d676cb7934a37848c0b151d7d6c9429c0714424621780"
+    }
+  },
+  "wheat_preparation/cv_splits/yield/env/FPWW028/split_summary.json": {
+    "task_id": "yield_env_FPWW028",
+    "trait": "yield",
+    "scenario": "ENV",
+    "target_environment": "FPWW028",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 900,
+      "materials": 276,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 272,
+        "FPWW022": 272,
+        "FPWW032": 35,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 103,
+      "materials": 32,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 31,
+        "FPWW022": 31,
+        "FPWW032": 5,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 39,
+      "materials": 39,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 39
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 3,
+      "materials": 3,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 3
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 3
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "afb12c05853ba14cbd1b0d8d741ea2ff74e828cc13166737069ab9eda499d1a9",
+      "validation": "35329dfcf3e3486010a5fc8b42637deaf1824a6ca1ff4c6c8fffa02a5ddd1bb8",
+      "test": "eb03d936ae5110eb02b3dd707b0e15860837c82c507cd8c281319a1566b6ee25"
+    },
+    "deterministic_content_hash": "5b1dc612ba5bce6d6bdc4e6284e9ef3f996c61063eff374ce49ecc15090c361a",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "50dfe7c8b1c30a8e64e65494b39078ea06fea4c1709ba3b7920222e39814f75b"
+    }
+  },
+  "wheat_preparation/cv_splits/yield/env/FPWW032/split_summary.json": {
+    "task_id": "yield_env_FPWW032",
+    "trait": "yield",
+    "scenario": "ENV",
+    "target_environment": "FPWW032",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 905,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 273,
+        "FPWW022": 273,
+        "FPWW028": 38,
+        "FPWW033": 45
+      }
+    },
+    "validation": {
+      "records": 100,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW028": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 36,
+      "materials": 36,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 36
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 4,
+      "materials": 4,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 4
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 4
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "852b3dd217447ad112eff57af24ab3cafcadbd60366eafbb816f35435e528adc",
+      "validation": "21cc86431f71f0769ce32b4d98fcdd3c37fed0f0818dd800a4d6a36bde50e7f5",
+      "test": "985ea795c8481ae85187e4e85d25fd3def63ef5c0b2094ce5df51f21332c5d99"
+    },
+    "deterministic_content_hash": "edb9e47ee111409ae0a51e4803503e3d41f43250d358f401d31fbbebfb0bb5c1",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "0a8c3af4f3e5dfa179f311116fe6db1fadd115d4ecf611c08335e143d97a6ec3"
+    }
+  },
+  "wheat_preparation/cv_splits/yield/env/FPWW033/split_summary.json": {
+    "task_id": "yield_env_FPWW033",
+    "trait": "yield",
+    "scenario": "ENV",
+    "target_environment": "FPWW033",
+    "seed": 3407,
+    "definition": "seen genotypes in one unseen environment",
+    "train": {
+      "records": 896,
+      "materials": 277,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 276,
+        "FPWW018": 273,
+        "FPWW022": 273,
+        "FPWW028": 38,
+        "FPWW032": 36
+      }
+    },
+    "validation": {
+      "records": 99,
+      "materials": 31,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 31,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW028": 4,
+        "FPWW032": 4
+      }
+    },
+    "test": {
+      "records": 43,
+      "materials": 43,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 43
+      }
+    },
+    "excluded_unseen_genotypes": {
+      "records": 7,
+      "materials": 7,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 7
+      }
+    },
+    "exclusion_reasons": {
+      "held_out_for_grouped_validation": 7
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "5f7cef774eb9cbbc807c7614ee9ce3d3ef8dcd4dea02dccfd5ca0835b3a30147",
+      "validation": "5fc7314641567651c6e07d259e88fcbae31ddbd4bfc0111ba9ff5960581a2214",
+      "test": "9948e7ff5d62e937b1231c409a03c93a027e7cf05e0ba3b1ea90083e81dde7c8"
+    },
+    "deterministic_content_hash": "bd74c82df322a16d66e1f42c318f979e9005a2d2dd03710005de1fa7d3c22308",
+    "archived_excluded_partition_sha256": {
+      "excluded_unseen_genotypes": "ac753af112336d0c5b05b67166dd220960e9f8f17bc87378772d0fd19ea04d78"
+    }
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW012/fold_00/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW012_fold_00",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 0,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 438,
+      "materials": 182,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 181,
+        "FPWW022": 181,
+        "FPWW028": 27,
+        "FPWW032": 21,
+        "FPWW033": 28
+      }
+    },
+    "validation": {
+      "records": 50,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 21,
+        "FPWW022": 21,
+        "FPWW028": 3,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 103,
+      "materials": 103,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 103
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "4fdbb81e10a677bc297e1caf1b49aa0fb82faae8dad12f80239c40640d289f05",
+      "validation": "6cbafaec8c020578cb00703ca24f8255a26858d93b8668ea7cd545c27b621ac5",
+      "test": "2ae99dd8208c2dd936273f569f56cf047462a8cc8435537905cd1934d9e7d23d"
+    },
+    "deterministic_content_hash": "f17cdffe12bc9673807d2f055f0de1849d194674c97ea5d4e54a01678b123440"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW012/fold_01/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW012_fold_01",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 1,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 447,
+      "materials": 184,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 182,
+        "FPWW022": 182,
+        "FPWW028": 26,
+        "FPWW032": 25,
+        "FPWW033": 32
+      }
+    },
+    "validation": {
+      "records": 49,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 20,
+        "FPWW022": 20,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "a15f3ea262887128912fabeab278d3f504dc8adabfb18db0f0f73f5e1c0bffd8",
+      "validation": "ebdfd4ad4da983409d122d8d7417c7f6d1ac8a37e9b4f91bc98fc872a706d0ba",
+      "test": "4aef0d0042188beb167c748d3866a851ec0da9655a005e035512ecfaa49ba4f5"
+    },
+    "deterministic_content_hash": "5fae9e333ce8dcad8b721a943bde23d7978343fca52ce408ad6fd29c8454f169"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW012/fold_02/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW012_fold_02",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW012",
+    "fold": 2,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 448,
+      "materials": 185,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 184,
+        "FPWW022": 184,
+        "FPWW028": 23,
+        "FPWW032": 26,
+        "FPWW033": 31
+      }
+    },
+    "validation": {
+      "records": 46,
+      "materials": 19,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW018": 18,
+        "FPWW022": 18,
+        "FPWW028": 2,
+        "FPWW032": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 102,
+      "materials": 102,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW012": 102
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "b966319fa7a7275c0825b377c7c50aec210a24f0f2d92e4eb983bb8426ac83ac",
+      "validation": "3cc8cbcf1cfc4a16fa862734d6164469eb866064cb3f012025004c22c4af22e6",
+      "test": "113976bb0a4bf2d2dac0d24d1dd5e4f0ece68f3277de36a0458823841663642c"
+    },
+    "deterministic_content_hash": "81cb2351a3739deaf708ce5454f9b614f8ebd70e375bd46af665a4b8952f935a"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW018/fold_00/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW018_fold_00",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 0,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 446,
+      "materials": 187,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 186,
+        "FPWW022": 182,
+        "FPWW028": 25,
+        "FPWW032": 23,
+        "FPWW033": 30
+      }
+    },
+    "validation": {
+      "records": 49,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 20,
+        "FPWW022": 20,
+        "FPWW028": 4,
+        "FPWW032": 2,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "1b05485f34b2ac307ce488f78e2208ec451ba31f75f77059621e3014f0971634",
+      "validation": "456d0d237156f266a093a2b8253bee5057344f51012fb36060e8a70edb178b6a",
+      "test": "55666d6a45984bd192da4da42f6e3f5c65b861db38d597641b84ec378f97c570"
+    },
+    "deterministic_content_hash": "1653c9f650c27b2724b93ab4ec7e7f3222a02b406223b0869be50f3f0044183f"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW018/fold_01/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW018_fold_01",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 1,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 457,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW022": 182,
+        "FPWW028": 28,
+        "FPWW032": 29,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW022": 20,
+        "FPWW028": 2,
+        "FPWW032": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "e29350c936c0b7c86c49e6fa95afc09ebcaa323125649c9ea8c16ad991c40955",
+      "validation": "b267c29dcda6b91da441a50f536deb25d2dc3140b8695b4fbd7d925333df786f",
+      "test": "db6fc33cb8548644c096ecd685cde951dc860a1334fa913b16268dabc315f715"
+    },
+    "deterministic_content_hash": "857e89e2046be881f774ad6090a0c8c9d64221663fce410ab5f4185895612ff1"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW018/fold_02/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW018_fold_02",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW018",
+    "fold": 2,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 446,
+      "materials": 189,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 189,
+        "FPWW022": 185,
+        "FPWW028": 24,
+        "FPWW032": 20,
+        "FPWW033": 28
+      }
+    },
+    "validation": {
+      "records": 43,
+      "materials": 18,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 17,
+        "FPWW022": 17,
+        "FPWW028": 1,
+        "FPWW032": 4,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW018": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "db8c23bde4a7ab3e513e348b9044c0aea20cb0b86ae6d9a15954780e8e098be4",
+      "validation": "d325867c4ac99a504176e27a0534a351fe4f04c21af69f4e04c842a3f294fa28",
+      "test": "376c1b384aa27f60a8f3ff894f05928af6ff11bbf36fe0489a57c46996ecb358"
+    },
+    "deterministic_content_hash": "7b4a9dce7754ee531d2826fa038dfb83e8a10236d34f36301450b3e87673f125"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW022/fold_00/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW022_fold_00",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 0,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 449,
+      "materials": 186,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 185,
+        "FPWW018": 181,
+        "FPWW028": 25,
+        "FPWW032": 25,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 51,
+      "materials": 21,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 21,
+        "FPWW018": 21,
+        "FPWW028": 3,
+        "FPWW032": 2,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "f516db8a6f7ae5c644b22beed423d84f8379fc992cfc46dd2d4c2074fe92a6bd",
+      "validation": "c7ddb4e8005e3a12f47cd99efbf77975244adbe642bca0c1825997582d556be6",
+      "test": "cff9b2cf219c14be2ed5af55a054172128340390aa06308db1e19b9c635b9f98"
+    },
+    "deterministic_content_hash": "e18e054ea8108b857465bb698ca60fc4dca3ae1bf3d92139e66f0e8f5c82db22"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW022/fold_01/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW022_fold_01",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 1,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 449,
+      "materials": 187,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 186,
+        "FPWW018": 182,
+        "FPWW028": 24,
+        "FPWW032": 27,
+        "FPWW033": 30
+      }
+    },
+    "validation": {
+      "records": 49,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 20,
+        "FPWW018": 20,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "963c82c64efc16a632d08a12055b1ccaa42af3becfc0651074b5df246a13ddaa",
+      "validation": "bd92121952936190706313d5dc7433dd24ce2e11349c659a14594484d41efc91",
+      "test": "d7027f1d348af0e90a0bd840672cd403e984e2bdb2e44842f224c2ba9aa09b41"
+    },
+    "deterministic_content_hash": "7ca6a118e3e00f9e383b8e96a521548981e19a531f6af44c721d7db6b70e9a5f"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW022/fold_02/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW022_fold_02",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW022",
+    "fold": 2,
+    "seed": 3407,
+    "status": "standard",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 446,
+      "materials": 187,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 186,
+        "FPWW018": 183,
+        "FPWW028": 26,
+        "FPWW032": 22,
+        "FPWW033": 29
+      }
+    },
+    "validation": {
+      "records": 48,
+      "materials": 20,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 20,
+        "FPWW018": 19,
+        "FPWW028": 3,
+        "FPWW032": 3,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 101,
+      "materials": 101,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW022": 101
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "28482f0700c1f978d264893cd3e9cf316d9326fcbac8bddb9fc764d1d06da61c",
+      "validation": "b96731326ef20eb9c0ca672b2da52124d96b67d218c7fc537428ddb7989cb616",
+      "test": "4ec4061588ddbe17b6df5b4fb00d48bddfb134041cd5997d4f42100e3cc58d21"
+    },
+    "deterministic_content_hash": "bf048757381bdc8b0822df336cd7825fa81b718e389bb62d65542d296ded3145"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW028/fold_00/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW028_fold_00",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 0,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 849,
+      "materials": 264,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW032": 30,
+        "FPWW033": 35
+      }
+    },
+    "validation": {
+      "records": 96,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW032": 4,
+        "FPWW033": 5
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "918502949ecf5f2c9db219e51e4f22381a5e55ad4d1eb90df27730fdee2e3d2a",
+      "validation": "1ee0c9850f032d8f03f2521c852b2f7e6d8f0c88dcd079904c7e7bc388921d65",
+      "test": "fb89f4dad9bffc549d99a94c07f37878e38549bb2bab7b2ba6db4fb2194257e1"
+    },
+    "deterministic_content_hash": "aebbea76cd2cdaf4b70cd92b7961069ca2c916ac4cdce152866e5f9a1e154e93"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW028/fold_01/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW028_fold_01",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 1,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 848,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 260,
+        "FPWW022": 260,
+        "FPWW032": 29,
+        "FPWW033": 35
+      }
+    },
+    "validation": {
+      "records": 94,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "f0969c0669bda46d4b01b03afaf76e8fce9586ca078efb77819904313997e567",
+      "validation": "324ea598c4a148790e862cf1ebe2927922c4d46586c8a1c656992ef59b3ebbda",
+      "test": "022675f8361cbf24bbdfc09be67635ee35b9364913a08396d440b7c3a1aca108"
+    },
+    "deterministic_content_hash": "531817b6693d23287a28cbdc551ad342a721bdd1ae1dad62fb6900d4d96e47fe"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW028/fold_02/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW028_fold_02",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW028",
+    "fold": 2,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 853,
+      "materials": 264,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 263,
+        "FPWW018": 259,
+        "FPWW022": 259,
+        "FPWW032": 32,
+        "FPWW033": 40
+      }
+    },
+    "validation": {
+      "records": 97,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW032": 3,
+        "FPWW033": 4
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW028": 14
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "8d4e51794b349957f96900a0fb715c11e435efab6828ef4f314cc54957959d72",
+      "validation": "c122e2210db764e797402e3c8face18c4cc06b1b3d6bb23e6d2ee25635cb4dff",
+      "test": "b7f157ef5f2c2ab03b037966ce4899b0d20a68216d893cfb2d0739e9d3811912"
+    },
+    "deterministic_content_hash": "2eb9866bda73614254d1ff7ddd064a587b3be2909deb15e7f91840811e69bfc8"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW032/fold_00/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW032_fold_00",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 0,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 851,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 265,
+        "FPWW018": 261,
+        "FPWW022": 261,
+        "FPWW028": 31,
+        "FPWW033": 33
+      }
+    },
+    "validation": {
+      "records": 94,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 14,
+      "materials": 14,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 14
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "fedc6907fb33768b55c5ef42e2ec4e98a5548f9b13d9e05fe3dc0ca1d349bd35",
+      "validation": "fad7eaa3600b6ff05b3a7ed2feada20e1d1a88b70045fd42aaf4aa1841e7f273",
+      "test": "75399a4553523a151a29ecf46180cadc1d48a40b698f3b946f7587493cf91e43"
+    },
+    "deterministic_content_hash": "6799be63675358a88bd0171638dde7650ce0f9adf7ef0c94bdfded9bdc6cd182"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW032/fold_01/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW032_fold_01",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 1,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 854,
+      "materials": 265,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 264,
+        "FPWW018": 262,
+        "FPWW022": 262,
+        "FPWW028": 32,
+        "FPWW033": 34
+      }
+    },
+    "validation": {
+      "records": 95,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "8b9f5ab161ec6acd11ce15a13abdd54e6c03c4ac728f94a9eef3c37bf2c67dec",
+      "validation": "636947a0494407020e036efc124a75f74d4f795d9ad3c54935de9a0fd8f3d870",
+      "test": "9b6a4541dc12e84b598ef26ca37d3660514ca14768d904b223bfbc2ff23cb446"
+    },
+    "deterministic_content_hash": "e430a3d869ec06b5deb25cda4ea073b1a131ffb063106c5c2e63067a7d509025"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW032/fold_02/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW032_fold_02",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW032",
+    "fold": 2,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 853,
+      "materials": 266,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 265,
+        "FPWW018": 261,
+        "FPWW022": 261,
+        "FPWW028": 32,
+        "FPWW033": 34
+      }
+    },
+    "validation": {
+      "records": 94,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW033": 3
+      }
+    },
+    "test": {
+      "records": 13,
+      "materials": 13,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW032": 13
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "92198157d065f263e0fa5c2bd87fea81ffb4b205a049b0b74c8976ed07e9cdf1",
+      "validation": "88d6df7b395920edbdf2730408a9ea1430ed7e6ef5bb355280f8ba7c0da2e82e",
+      "test": "34436865dc413dbb0b8ab213e36d1dc42252428130e85f2feb8aaaa3584d6f26"
+    },
+    "deterministic_content_hash": "c1a821f9a46d9504126825e5ce0e02b4550af61b1f2f0f6569ba3d5ee5aa2324"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW033/fold_00/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW033_fold_00",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 0,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 831,
+      "materials": 261,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 261,
+        "FPWW018": 258,
+        "FPWW022": 258,
+        "FPWW028": 30,
+        "FPWW032": 24
+      }
+    },
+    "validation": {
+      "records": 95,
+      "materials": 30,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 30,
+        "FPWW018": 30,
+        "FPWW022": 30,
+        "FPWW028": 2,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "390953017a8410f766071b03ba249f0ee58a226c6e50cea5b82498cb9456d2fd",
+      "validation": "2f48be4da233aa83ddf32e761ba257870c81979017dcda322dc65d4bb676a618",
+      "test": "498ed3dbe1900085e785a16d6a94f4c19055a176abd11dd96ba3f9094bdfaff8"
+    },
+    "deterministic_content_hash": "b380857ee9b745bb1a8270150ce91859ccd3be0ef2bc4da61427be9187670f01"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW033/fold_01/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW033_fold_01",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 1,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 834,
+      "materials": 263,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 262,
+        "FPWW018": 258,
+        "FPWW022": 258,
+        "FPWW028": 30,
+        "FPWW032": 26
+      }
+    },
+    "validation": {
+      "records": 93,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 29,
+        "FPWW018": 29,
+        "FPWW022": 29,
+        "FPWW028": 4,
+        "FPWW032": 2
+      }
+    },
+    "test": {
+      "records": 16,
+      "materials": 16,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 16
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "ae4862fd3a4adf083c970b4d37b326d2cf7f224f6bbe12d589e712cc149980c7",
+      "validation": "fa079d4a6df8aaa2f0a1111e0d82bf7571228e1895e2f3c770f65713306fa050",
+      "test": "539968154b2799fe92e9bef336b5095ed7f5971e4f8d8c5561d0225627e1a787"
+    },
+    "deterministic_content_hash": "e7821c47404c1eb10eaedf4599f3fc37a78db435d1b01ee039198db067f407eb"
+  },
+  "wheat_preparation/cv_splits/yield/g_and_e/FPWW033/fold_02/split_summary.json": {
+    "task_id": "yield_g_and_e_FPWW033_fold_02",
+    "trait": "yield",
+    "scenario": "G_AND_E",
+    "target_environment": "FPWW033",
+    "fold": 2,
+    "seed": 3407,
+    "status": "low_sample_12_to_19",
+    "definition": "unseen genotype group in one unseen environment",
+    "train": {
+      "records": 829,
+      "materials": 262,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 262,
+        "FPWW018": 258,
+        "FPWW022": 258,
+        "FPWW028": 29,
+        "FPWW032": 22
+      }
+    },
+    "validation": {
+      "records": 91,
+      "materials": 29,
+      "environments": 5,
+      "records_by_environment": {
+        "FPWW012": 28,
+        "FPWW018": 28,
+        "FPWW022": 28,
+        "FPWW028": 4,
+        "FPWW032": 3
+      }
+    },
+    "test": {
+      "records": 17,
+      "materials": 17,
+      "environments": 1,
+      "records_by_environment": {
+        "FPWW033": 17
+      }
+    },
+    "old_split_used": false,
+    "file_sha256": {
+      "train": "32181a1b6b1f6a1d31f1fa6f97ba298440e25b7a094799343be3823801a0bd55",
+      "validation": "0431734fdd82aeefd7f5e3c327b047a297a0219de22fcacac8348f0f4fa81f1a",
+      "test": "9c5c9f7005cd641034a6a9198029e75cfd691e65ef3ba546e4f2fe3136f31884"
+    },
+    "deterministic_content_hash": "aa6a5f1bfe10d09c7a18eedfe324ddb5c2e46ddaa92d47efe46f01d7cdd4e4c3"
+  }
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use GEPNet, please cite the associated article and this software release."
+title: "GEPNet: genotype-by-environment prediction and interpretation workflows"
+type: software
+version: 1.2.0
+date-released: 2026-09-17
+authors:
+  - name: "BIMSA-TSTA"
+repository-code: "https://github.com/BIMSA-TSTA/GEPNet"
+url: "https://github.com/BIMSA-TSTA/GEPNet"
+license: MIT
+keywords:
+  - genotype-by-environment interaction
+  - genomic prediction
+  - deep learning
+  - wheat
+  - maize

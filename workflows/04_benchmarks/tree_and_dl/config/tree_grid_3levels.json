@@ -1,0 +1,54 @@
+{
+  "schema": "tree_grid_3levels_v1",
+  "seed": 3407,
+  "note": "Three-gear (low / mid / high) grids for the four tree baselines. The MID level of every parameter equals the published production value, so gear=mid reproduces the paper's baseline settings exactly.",
+  "selection": {
+    "metric": "validation MacroPCC",
+    "definition": "unweighted mean of per-environment PCC on the inner_validation split (validation_group_metrics.csv -> pcc.mean())",
+    "never_use": "target_test / final2022 predictions are NOT used for selection",
+    "tie_break": "prefer mid gear, then the lexicographically first combo id"
+  },
+  "models": {
+    "lightgbm": {
+      "wrapper_names": ["lightgbm", "LightGBM", "lgb"],
+      "grid": {
+        "n_estimators": [300, 600, 1200],
+        "learning_rate": [0.01, 0.03, 0.1],
+        "num_leaves": [15, 31, 63]
+      },
+      "fixed": {"subsample": 0.8, "colsample_bytree": 0.8}
+    },
+    "xgboost": {
+      "wrapper_names": ["xgboost", "XGBoost", "xgb"],
+      "grid": {
+        "n_estimators": [300, 600, 1200],
+        "learning_rate": [0.01, 0.03, 0.1],
+        "max_depth": [4, 6, 8]
+      },
+      "fixed": {"subsample": 0.8, "colsample_bytree": 0.8, "objective": "reg:squarederror"}
+    },
+    "random_forest": {
+      "wrapper_names": ["random_forest", "RF", "rf"],
+      "grid": {
+        "n_estimators": [200, 400, 800],
+        "max_features": [0.3, 0.5, 0.8],
+        "min_samples_leaf": [1, 2, 4]
+      },
+      "fixed": {}
+    },
+    "hist_gradient_boosting": {
+      "wrapper_names": ["hist_gradient_boosting", "HistGBDT", "histgb"],
+      "grid": {
+        "max_iter": [200, 300, 600],
+        "learning_rate": [0.03, 0.05, 0.1],
+        "l2_regularization": [0, 1, 5]
+      },
+      "fixed": {}
+    }
+  },
+  "locked": {
+    "exgep": "PC = 764 and 5-fold stack are a hard contract (INFEASIBLE_PC764 rather than silent reduction); not searched. Its four base learners may still be run at any gear through src/models/exgep_style_grid.py --single-base-model.",
+    "geformer": "1024 tokens / lr 1e-4 / wd 5e-4 are user-locked (retuning_forbidden); not searched.",
+    "v15": "production configuration locked; not searched."
+  }
+}

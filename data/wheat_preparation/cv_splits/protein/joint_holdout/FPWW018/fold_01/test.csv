@@ -1,1 +1,0 @@
-sample_id,material_id,environment_id,trait,phenotype,n_replicates,phenotype_std,phenotype_min,phenotype_max,year,harvest_year,location,family_id,partition,scenario,task_id,fold,seed,genotype_seen_in_train,environment_seen_in_train
